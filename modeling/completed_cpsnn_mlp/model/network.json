@@ -1,0 +1,231 @@
+{
+ "name": "CPSNN weight-free shared-source gate MLP for MNIST",
+ "architecture": [
+  784,
+  256,
+  10
+ ],
+ "stream_length_L": 16,
+ "sequence": {
+  "type": "de Bruijn: 4-bit Fibonacci LFSR with NOR zero-state insertion, period 16",
+  "n_bits": 4,
+  "taps": [
+   4,
+   1
+  ],
+  "start_state": 1,
+  "states": [
+   1,
+   3,
+   7,
+   15,
+   14,
+   13,
+   10,
+   5,
+   11,
+   6,
+   12,
+   9,
+   2,
+   4,
+   8,
+   0
+  ],
+  "update": "fb = XOR over taps of state[tap-1], then XOR NOR(state[n-2:0]);  state <= {state[n-2:0], fb}",
+  "note": "any full-period sequence (e.g. a 4-bit counter) gives identical counts; this one is the requested de Bruijn"
+ },
+ "source": "R(t) = [s(t) < 8]  (probability 1/2, from the same state as the activations)",
+ "input_quantizer": "m0 = #{k in 0..15 : 255*(2k+1) < 32*pixel},  pixel = raw uint8 MNIST value, m0 in 0..16",
+ "B2S": "X_i(t) = [s(t) < m_i]",
+ "synapse": "z_ij(t) = TT[gate_ij][2*X_i(t) + R(t)]",
+ "APC": "exact counter; c_j = sum over t = 0..15 and over the fan-in of z_ij(t)",
+ "hidden_neuron": "m_j = #{k : c_j >= T_jk} if dir = +1, #{k : c_j <= T_jk} if dir = -1  (layer0_thresholds.csv)",
+ "readout": "prediction = argmax_j c_j of the output layer, lowest index on ties",
+ "gates": {
+  "0": {
+   "name": "FALSE",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "function_of_x_with_shared_source": "-1",
+   "fraction_of_synapses": 0.06769521410579345
+  },
+  "1": {
+   "name": "AND",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "function_of_x_with_shared_source": "-ReLU(-x)",
+   "fraction_of_synapses": 0.05425948520151133
+  },
+  "2": {
+   "name": "X&~Y",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "function_of_x_with_shared_source": "ReLU(x)-1",
+   "fraction_of_synapses": 0.055504171914357685
+  },
+  "3": {
+   "name": "X",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "function_of_x_with_shared_source": "x",
+   "fraction_of_synapses": 0.05337393734256927
+  },
+  "4": {
+   "name": "~X&Y",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "function_of_x_with_shared_source": "ReLU(-x)-1",
+   "fraction_of_synapses": 0.05299019993702771
+  },
+  "5": {
+   "name": "Y",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "function_of_x_with_shared_source": "0",
+   "fraction_of_synapses": 0.06988448520151133
+  },
+  "6": {
+   "name": "XOR",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "function_of_x_with_shared_source": "|x|-1",
+   "fraction_of_synapses": 0.09341053998740555
+  },
+  "7": {
+   "name": "OR",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "function_of_x_with_shared_source": "ReLU(x)",
+   "fraction_of_synapses": 0.05509583595717884
+  },
+  "8": {
+   "name": "NOR",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "function_of_x_with_shared_source": "-ReLU(x)",
+   "fraction_of_synapses": 0.05500728117128464
+  },
+  "9": {
+   "name": "XNOR",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "function_of_x_with_shared_source": "1-|x|",
+   "fraction_of_synapses": 0.09192970717884132
+  },
+  "10": {
+   "name": "~Y",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "function_of_x_with_shared_source": "0",
+   "fraction_of_synapses": 0.06839873268261965
+  },
+  "11": {
+   "name": "X|~Y",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    1,
+    1
+   ],
+   "function_of_x_with_shared_source": "1-ReLU(-x)",
+   "fraction_of_synapses": 0.05303447732997481
+  },
+  "12": {
+   "name": "~X",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "function_of_x_with_shared_source": "-x",
+   "fraction_of_synapses": 0.05425948520151133
+  },
+  "13": {
+   "name": "~X|Y",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "function_of_x_with_shared_source": "1-ReLU(x)",
+   "fraction_of_synapses": 0.05453498897984887
+  },
+  "14": {
+   "name": "NAND",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "function_of_x_with_shared_source": "ReLU(-x)",
+   "fraction_of_synapses": 0.05161760075566751
+  },
+  "15": {
+   "name": "TRUE",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "function_of_x_with_shared_source": "+1",
+   "fraction_of_synapses": 0.06900385705289673
+  }
+ },
+ "accuracy_on_10000_test_images": {
+  "bit_level_de_bruijn_L16": 0.9746999740600586,
+  "float_analytic_hard_gates": 0.9739999771118164
+ },
+ "trained_from": {
+  "checkpoint": "results/gates/mnist_Gshr_h256_s0_hft3_is0.3_lr0.02.pt",
+  "command": ".venv/bin/python experiments/train_gates.py --source shr --epochs 10 --hard_ft 3 --init_std 0.3 --lr 0.02"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "ckpt": "results/vgg16/probes/pA3_actq_best.pt",
+ "split": "val",
+ "images": 5000,
+ "hard": 0.457,
+ "hard_bn": 0.457,
+ "hard_bn_q": 0.4486,
+ "deploy": 0.4486,
+ "hard_bnq_q": 0.4606,
+ "deploy_bnq": 0.4606
+}

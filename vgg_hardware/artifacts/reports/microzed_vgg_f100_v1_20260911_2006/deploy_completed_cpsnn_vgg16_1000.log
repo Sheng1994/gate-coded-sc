@@ -1,0 +1,49 @@
+best STE epoch 29
+=== 1 export /Users/sheng/Downloads/vgg/cpsnn/modeling/results/vgg16/cifar_Gshr_vgg16_s0_hft5_is2_lr0.005_ep29.pt -> ../modeling/completed_cpsnn_vgg16
+BN statistics re-estimated under the hard gates on 10240 training images
+float analytic 0.8157   closed form / bit level de Bruijn L=16 0.8010   (4 images re-run on bits: equal)
+written: {'cifar_test_raw.npz': 28246210, 'golden_all_L16.npz': 194433, 'golden_layers_first32_L16.npz': 3037522} [1006s]
+=== 2 Verilator, 20 images
+fixture: 20 images, batch 2, packets 7.95 MB, activation words 18432, layers checked 20 images -> build/fixture_completed_cpsnn_vgg16
+images 20/20  batch cycles 30492438 (1524621 per image)  packet wait 2661738 cycles  wall 30502718 cycles
+ddr beats 9940641 (79 MB)  axi error 0
+checked: layer words 228480 (0 bad)  OUT counts 200 (0 bad)  pred 0 bad
+PASS tb_vgg_top N=20
+=== 3 board bundle, 1000 images
+board bundle (1000 images) -> build/board
+synced -> sheng@build-host:/home/sheng/Work/cpsnn_vgg/artifacts/board
+=== 4 board
+=== reboot
+reboot; rc=$?; echo __SCNN_UART_DONE__:$rc
+Broadcast message from root@going down for reboot NOW!
+INIT: Switching to runlevel: 6
+INIT: Sending processes the TERM signal
+root@zynq:~# 
+INIT: Stopping Dropbear SSH server: stopped /usr/sbin/dropbear (pid 871)
+dropbear.
+Stopping tcf-agent: OK
+Deconfiguring network interfaces... done.
+Sending all processes the TERM signal...
+timeout waiting for __SCNN_UART_DONE__
+=== login
+['root@zynq:~# ', 'root@zynq:~#']
+=== program PL
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported soft debug core(s) in it.
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported soft debug core(s) in it.
+DONE_STATUS 1
+programmed /home/sheng/Work/cpsnn_vgg/artifacts/reports/microzed_vgg_f100_v1_20260911_2006/cpsnn_vgg.bit
+=== bundle
+bundle: files to upload: golden.bin
+gates.bin
+upload golden.bin (44000 bytes)
+upload gates.bin (7952384 bytes)
+bundle: all 6 files match the host (sha256)
+=== run
+sh /run/run_vgg.sh; rc=$?; echo __SCNN_UART_DONE__:$rc
+capability 0x56473162 (VG16, batch 2), 14 layers
+gate packets: 7.95 MB at 0x30000000 in 91 ms
+1000 images: 15112.8 ms wall (66.17 img/s end to end)
+accelerator: 1000 images, 1511234119 batch cycles = 15.11 ms/img at 100 MHz (66.17 img/s); waited 119699119 cycles (7.9%) for packets; 497025024 DDR beats = 3976.2 MB (263 MB/s); axi error 0
+accuracy 806/1000 = 80.60%   predictions differing from golden: 0   count vectors differing: 0
+__SCNN_UART_DONE__:0
+deploy exit 0

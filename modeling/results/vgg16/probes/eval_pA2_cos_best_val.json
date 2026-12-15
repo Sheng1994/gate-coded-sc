@@ -1,0 +1,11 @@
+{
+ "ckpt": "results/vgg16/probes/pA2_cos_best.pt",
+ "split": "val",
+ "images": 5000,
+ "hard": 0.4272,
+ "hard_bn": 0.4272,
+ "hard_bn_q": 0.408,
+ "deploy": 0.408,
+ "hard_bnq_q": 0.4228,
+ "deploy_bnq": 0.4228
+}

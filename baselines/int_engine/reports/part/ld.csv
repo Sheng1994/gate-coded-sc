@@ -1,0 +1,9 @@
+part,lut_sites,ff,carry4
+accumulator,1089.0,1104,320
+addr_control,379.0,268,32
+input_regs,1.0,2128,0
+pool_write,720.0,469,16
+readout,101.5,219,3
+reduction,2048.0,1184,352
+syn_lane,5922.0,2560,0
+threshold,929.5,1072,192

@@ -1,0 +1,37 @@
+=== reboot
+reboot; rc=$?; echo __SCNN_UART_DONE__:$rc
+
+Broadcast message from root@�+��down for reboot NOW!
+INIT: Switching to runlevel: 6
+__
+INIT: Sending processes the TERM signal
+root@zynq:~# 
+INIT: Stopping Dropbear SSH server: stopped /usr/sbin/dropbear (pid 871)
+dropbear.
+Stopping tcf-agent: OK
+Deconfiguring network interfaces... done.
+Sending all processes the TERM signal...
+timeout waiting for __SCNN_UART_DONE__
+=== login
+['root@zynq:~# ', 'root@zynq:~#']
+=== program PL
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported soft debug core(s) in it.
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported soft debug core(s) in it.
+DONE_STATUS 1
+programmed /home/sheng/Work/cpsnn_vgg/artifacts/reports/microzed_vgg_f100_v1_20260911_2006/cpsnn_vgg.bit
+=== bundle
+bundle: files to upload: desc.bin
+golden.bin
+gates.bin
+upload desc.bin (512 bytes)
+upload golden.bin (44000 bytes)
+upload gates.bin (10442752 bytes)
+bundle: all 6 files match the host (sha256)
+=== run
+sh /run/run_vgg.sh; rc=$?; echo __SCNN_UART_DONE__:$rc
+capability 0x56473162 (VG16, batch 2), 16 layers
+gate packets: 10.44 MB at 0x30000000 in 119 ms
+1000 images: 16673.6 ms wall (59.97 img/s end to end)
+accelerator: 1000 images, 1667323907 batch cycles = 16.67 ms/img at 100 MHz (59.98 img/s); waited 254665907 cycles (15.3%) for packets; 652673024 DDR beats = 5221.4 MB (313 MB/s); axi error 0
+accuracy 916/1000 = 91.60%   predictions differing from golden: 0   count vectors differing: 0
+__SCNN_UART_DONE__:0

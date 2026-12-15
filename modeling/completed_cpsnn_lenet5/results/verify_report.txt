@@ -1,0 +1,30 @@
+images checked: 10000   accuracy of the reference model: 0.9896   (network.json: 0.9896 on 10000)
+field                                   values checked  mismatches
+m0                                           7,840,000           0
+pred                                            10,000           0
+C1_count                                    47,040,000           0
+C1_level                                    47,040,000           0
+C3_count                                    16,000,000           0
+C3_level                                    16,000,000           0
+C5_count                                     1,200,000           0
+C5_level                                     1,200,000           0
+F6_count                                       840,000           0
+F6_level                                       840,000           0
+OUT_count                                      100,000           0
+x_bits                                     125,440,000           0
+C1_in_bits (first 100, per clock)            1,254,400           0
+C1_apc (first 100, per clock)                7,526,400           0
+C3_in_bits (first 100, per clock)            1,881,600           0
+C3_apc (first 100, per clock)                2,560,000           0
+C5_in_bits (first 100, per clock)              640,000           0
+C5_apc (first 100, per clock)                  192,000           0
+F6_in_bits (first 100, per clock)              192,000           0
+F6_apc (first 100, per clock)                  134,400           0
+OUT_in_bits (first 100, per clock)             134,400           0
+OUT_apc (first 100, per clock)                  16,000           0
+C1 synapse bits (first 10)                  18,816,000           0
+C3 synapse bits (first 10)                  38,400,000           0
+C5 synapse bits (first 10)                   7,680,000           0
+F6 synapse bits (first 10)                   1,612,800           0
+OUT synapse bits (first 10)                    134,400           0
+TOTAL MISMATCHES: 0   [98s]

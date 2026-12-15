@@ -1,0 +1,11 @@
+{
+ "ckpt": "results/vgg16/probes/pC0_gumbel_best.pt",
+ "split": "val",
+ "images": 5000,
+ "hard": 0.3532,
+ "hard_bn": 0.3532,
+ "hard_bn_q": 0.3432,
+ "deploy": 0.3434,
+ "hard_bnq_q": 0.3552,
+ "deploy_bnq": 0.3534
+}

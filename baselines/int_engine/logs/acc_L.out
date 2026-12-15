@@ -1,0 +1,16 @@
+Running as unit: acc_L.scope; invocation ID: e6715442863a491e84d54c24aac7e4e3
+INT3 gptq: exact integer accuracy 92.40% (test_a 92.08, test_b 92.72)  |OUT| max 4110  [718s]
+INT3 gptq: exact integer accuracy 90.71% (test_a 90.66, test_b 90.76)  |OUT| max 1372  [710s]
+INT3 gptq: exact integer accuracy 92.28% (test_a 92.14, test_b 92.42)  |OUT| max 2714  [683s]
+INT3 gptq: exact integer accuracy 92.81% (test_a 92.58, test_b 93.04)  |OUT| max 6877  [836s]
+INT3 gptq: exact integer accuracy 92.81% (test_a 92.46, test_b 93.16)  |OUT| max 8186  [842s]
+INT3 gptq: exact integer accuracy 93.02% (test_a 92.74, test_b 93.30)  |OUT| max 9534  [891s]
+INT3 gptq: exact integer accuracy 93.13% (test_a 92.76, test_b 93.50)  |OUT| max 11031  [615s]
+INT4 gptq: exact integer accuracy 92.85% (test_a 92.72, test_b 92.98)  |OUT| max 7548  [732s]
+INT4 gptq: exact integer accuracy 91.17% (test_a 91.00, test_b 91.34)  |OUT| max 2555  [725s]
+INT4 gptq: exact integer accuracy 92.70% (test_a 92.34, test_b 93.06)  |OUT| max 4998  [723s]
+INT4 gptq: exact integer accuracy 93.14% (test_a 92.76, test_b 93.52)  |OUT| max 12614  [885s]
+INT4 gptq: exact integer accuracy 93.20% (test_a 92.90, test_b 93.50)  |OUT| max 15330  [856s]
+INT4 gptq: exact integer accuracy 93.48% (test_a 93.02, test_b 93.94)  |OUT| max 17847  [884s]
+INT4 gptq: exact integer accuracy 93.35% (test_a 92.94, test_b 93.76)  |OUT| max 20413  [642s]
+ACC_L DONE

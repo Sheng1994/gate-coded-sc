@@ -1,0 +1,11 @@
+{
+ "ckpt": "results/vgg16/probes/pB1_cutout_best.pt",
+ "split": "val",
+ "images": 5000,
+ "hard": 0.414,
+ "hard_bn": 0.414,
+ "hard_bn_q": 0.3926,
+ "deploy": 0.3928,
+ "hard_bnq_q": 0.411,
+ "deploy_bnq": 0.411
+}

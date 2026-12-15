@@ -1,0 +1,14 @@
+#!/bin/sh
+# CPSNN power measurement hook (added to the PetaLinux ramdisk as /etc/init.d/autorun-sd, linked from
+# /etc/rc5.d/S98autorun).  Mounts the SD card's FAT partition read-only (safe to cut the power at any time) and, only if
+# /mnt/sdboot/autorun/enable exists, starts /mnt/sdboot/autorun/run.sh in the background.  Without that file the
+# partition is unmounted again and the board boots exactly as before.
+mkdir -p /mnt/sdboot
+mount -t vfat -o ro /dev/mmcblk0p1 /mnt/sdboot 2>/dev/null
+if [ -f /mnt/sdboot/autorun/enable ] && [ -f /mnt/sdboot/autorun/run.sh ]; then
+    echo "autorun-sd: starting /mnt/sdboot/autorun/run.sh"
+    sh /mnt/sdboot/autorun/run.sh > /run/autorun.log 2>&1 &
+else
+    umount /mnt/sdboot 2>/dev/null
+fi
+exit 0

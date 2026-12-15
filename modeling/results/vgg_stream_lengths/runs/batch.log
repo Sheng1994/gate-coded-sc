@@ -1,0 +1,11 @@
+  consistency: {'hardq_vs_exact_levels': 37, 'hardq_vs_exact_out_counts': 16, 'hardq_vs_exact_predictions': 0}   [integer checks 37s]
+  15239872 gate configurations; usage FALSE 22.9% TRUE 16.0% Y 12.2% ~X|Y 7.6% NOR 7.4% X&~Y 5.8% OR 5.7% ~X 5.3% X 4.7% ~X&Y 3.4% NAND 3.3% X|~Y 2.6% AND 2.5% XNOR 0.4% XOR 0.3%
+  consistency: {'hardq_vs_exact_levels': 0, 'hardq_vs_exact_out_counts': 0, 'hardq_vs_exact_predictions': 0}   [integer checks 28s]
+  15239872 gate configurations; usage FALSE 23.0% TRUE 16.1% Y 12.2% ~X|Y 7.7% NOR 7.3% X&~Y 5.8% OR 5.5% ~X 5.3% X 4.6% ~X&Y 3.3% NAND 3.3% X|~Y 2.6% AND 2.5% XNOR 0.4% XOR 0.4%
+  consistency: {'hardq_vs_exact_levels': 0, 'hardq_vs_exact_out_counts': 0, 'hardq_vs_exact_predictions': 0}   [integer checks 25s]
+  15239872 gate configurations; usage FALSE 22.9% TRUE 16.1% Y 12.5% ~X|Y 7.5% NOR 7.4% X&~Y 5.7% OR 5.6% ~X 5.2% X 4.6% ~X&Y 3.3% NAND 3.2% X|~Y 2.6% AND 2.5% XNOR 0.4% XOR 0.4%
+  consistency: {'hardq_vs_exact_levels': 2069, 'hardq_vs_exact_out_counts': 475, 'hardq_vs_exact_predictions': 0}   [integer checks 23s]
+  15239872 gate configurations; usage FALSE 23.2% TRUE 16.3% Y 12.0% ~X|Y 7.6% NOR 7.3% X&~Y 5.7% OR 5.5% ~X 5.2% X 4.6% ~X&Y 3.3% NAND 3.2% X|~Y 2.6% AND 2.5% XNOR 0.4% XOR 0.4%
+  consistency: {'hardq_vs_exact_levels': 0, 'hardq_vs_exact_out_counts': 0, 'hardq_vs_exact_predictions': 0}   [integer checks 27s]
+  15239872 gate configurations; usage FALSE 23.2% TRUE 16.3% Y 12.8% NOR 7.2% ~X|Y 7.2% X&~Y 5.5% OR 5.5% ~X 5.3% X 4.7% ~X&Y 3.3% NAND 3.2% X|~Y 2.6% AND 2.4% XNOR 0.4% XOR 0.3%
+finished

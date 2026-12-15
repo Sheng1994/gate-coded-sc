@@ -1,0 +1,12 @@
+part xc7z020clg400-1
+top cpsnn_vgg_axil_top
+period_ns 7.0
+generic P=16
+stage route
+lut ?
+lutram 3065
+ff 17996
+dsp 0
+bram36 92
+wns_ns 0.057
+fmax_mhz 144.030

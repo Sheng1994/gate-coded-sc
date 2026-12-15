@@ -1,0 +1,1036 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite ENTERPRISE license has been detected. Your current license is active and will expire on 06-oct-2026.
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Fri Sep 25 00:47:41 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source fpga/microzed/synth_ooc.tcl -notrace
+OOC synth: top=cpsnn_vgg_axil_top list=fpga/vgg_axil_top.f (12 files) part=xc7z020clg400-1 period=7.0ns
+Command: synth_design -top cpsnn_vgg_axil_top -part xc7z020clg400-1 -mode out_of_context -include_dirs /home/sheng/Work/cpsnn_vgg/rtl -flatten_hierarchy none -directive Default -generic P=64
+INFO: [Vivado_Tcl 97-130] Option flatten_hierarchy used for synth_design is: none
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-86] Your Synthesis license expires in 11 day(s)
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 6 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 14944
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 2463.613 ; gain = 516.062 ; free physical = 21047 ; free virtual = 33262
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'cpsnn_vgg_axil_top' [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_axil_top.v:8]
+	Parameter P bound to: 64 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'cpsnn_vgg_core' [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_core.v:4]
+	Parameter BATCH bound to: 2 - type: integer 
+	Parameter ADDR_WIDTH bound to: 32 - type: integer 
+	Parameter MAX_OUTSTANDING bound to: 4 - type: integer 
+	Parameter P bound to: 64 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'cpsnn_quantizer' [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_quantizer.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'cpsnn_quantizer' (0#1) [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_quantizer.v:3]
+INFO: [Synth 8-6157] synthesizing module 'cpsnn_lane_mem' [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_lane_mem.v:9]
+	Parameter WORDS bound to: 1024 - type: integer 
+	Parameter LANES bound to: 32 - type: integer 
+	Parameter LANE_BITS bound to: 64 - type: integer 
+	Parameter REG_ADDR bound to: 1 - type: integer 
+	Parameter REG_WRITE bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'cpsnn_lane_mem' (0#1) [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_lane_mem.v:9]
+INFO: [Synth 8-6157] synthesizing module 'cpsnn_lane_mem__parameterized0' [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_lane_mem.v:9]
+	Parameter WORDS bound to: 32 - type: integer 
+	Parameter LANES bound to: 32 - type: integer 
+	Parameter LANE_BITS bound to: 18 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'cpsnn_lane_mem__parameterized0' (0#1) [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_lane_mem.v:9]
+INFO: [Synth 8-6157] synthesizing module 'cpsnn_vgg_act_mem' [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_act_mem.v:9]
+	Parameter WORDS bound to: 24576 - type: integer 
+	Parameter ADDR_W bound to: 15 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'cpsnn_vgg_act_mem' (0#1) [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_act_mem.v:9]
+INFO: [Synth 8-6157] synthesizing module 'cpsnn_vgg_engine' [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_engine.v:23]
+	Parameter ACT_ADDR bound to: 15 - type: integer 
+	Parameter P bound to: 64 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'debruijn4' [/home/sheng/Work/cpsnn_vgg/rtl/debruijn4.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'debruijn4' (0#1) [/home/sheng/Work/cpsnn_vgg/rtl/debruijn4.v:5]
+INFO: [Synth 8-6157] synthesizing module 'cpsnn_gate_pair' [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_gate_pair.v:13]
+	Parameter Q bound to: 256 - type: integer 
+	Parameter W bound to: 9 - type: integer 
+	Parameter SEG bound to: 64 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'RAM32M' [/opt/AMD/2026.1/Vivado/scripts/rt/data/unisim_comp.v:159528]
+	Parameter INIT_A bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter INIT_B bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter INIT_C bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+	Parameter INIT_D bound to: 64'b0000000000000000000000000000000000000000000000000000000000000000 
+INFO: [Synth 8-6155] done synthesizing module 'RAM32M' (0#1) [/opt/AMD/2026.1/Vivado/scripts/rt/data/unisim_comp.v:159528]
+INFO: [Synth 8-6157] synthesizing module 'cpsnn_popcount' [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_popcount.v:6]
+	Parameter N bound to: 256 - type: integer 
+	Parameter W bound to: 9 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'cpsnn_popcount' (0#1) [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_popcount.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'cpsnn_gate_pair' (0#1) [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_gate_pair.v:13]
+INFO: [Synth 8-6157] synthesizing module 'cpsnn_threshold_serial' [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_threshold_serial.v:7]
+	Parameter W bound to: 17 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'cpsnn_threshold_serial' (0#1) [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_threshold_serial.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'cpsnn_vgg_engine' (0#1) [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_engine.v:23]
+INFO: [Synth 8-6157] synthesizing module 'cpsnn_vgg_fetcher' [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_fetcher.v:11]
+	Parameter ADDR_WIDTH bound to: 32 - type: integer 
+	Parameter P bound to: 64 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'cpsnn_vgg_fetcher' (0#1) [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_fetcher.v:11]
+INFO: [Synth 8-6157] synthesizing module 'cpsnn_axi4_reader' [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_axi4_reader.v:6]
+	Parameter ADDR_WIDTH bound to: 32 - type: integer 
+	Parameter MAX_OUTSTANDING bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'cpsnn_axi4_reader' (0#1) [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_axi4_reader.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'cpsnn_vgg_core' (0#1) [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_core.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'cpsnn_vgg_axil_top' (0#1) [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_axil_top.v:8]
+WARNING: [Synth 8-6014] Unused sequential element acc_reg was removed.  [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_popcount.v:26]
+WARNING: [Synth 8-6014] Unused sequential element v_d4_reg was removed.  [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_engine.v:164]
+WARNING: [Synth 8-6014] Unused sequential element w_d4_reg was removed.  [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_engine.v:165]
+WARNING: [Synth 8-6014] Unused sequential element thr_b_d_reg was removed.  [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_engine.v:238]
+WARNING: [Synth 8-6014] Unused sequential element nb_reg was removed.  [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_engine.v:338]
+WARNING: [Synth 8-6014] Unused sequential element nyo_reg was removed.  [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_engine.v:338]
+WARNING: [Synth 8-6014] Unused sequential element nxo_reg was removed.  [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_engine.v:338]
+WARNING: [Synth 8-6014] Unused sequential element ns_reg was removed.  [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_engine.v:338]
+WARNING: [Synth 8-6014] Unused sequential element nib_reg was removed.  [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_engine.v:338]
+WARNING: [Synth 8-6014] Unused sequential element w_d1_reg was removed.  [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_engine.v:165]
+WARNING: [Synth 8-3936] Found unconnected internal register 'a_ib_reg' and it is trimmed from '8' to '5' bits. [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_engine.v:128]
+WARNING: [Synth 8-7129] Port req_bytes[2] in module cpsnn_axi4_reader is either unconnected or has no load
+WARNING: [Synth 8-7129] Port req_bytes[1] in module cpsnn_axi4_reader is either unconnected or has no load
+WARNING: [Synth 8-7129] Port req_bytes[0] in module cpsnn_axi4_reader is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wstrb[3] in module cpsnn_vgg_axil_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wstrb[2] in module cpsnn_vgg_axil_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wstrb[1] in module cpsnn_vgg_axil_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wstrb[0] in module cpsnn_vgg_axil_top is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2768.121 ; gain = 820.570 ; free physical = 20295 ; free virtual = 32532
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2768.121 ; gain = 820.570 ; free physical = 20289 ; free virtual = 32530
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2768.121 ; gain = 820.570 ; free physical = 20289 ; free virtual = 32530
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.26 ; elapsed = 00:00:00.27 . Memory (MB): peak = 2768.121 ; gain = 0.000 ; free physical = 20262 ; free virtual = 32505
+INFO: [Netlist 29-17] Analyzing 2752 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/sheng/Work/cpsnn_vgg/artifacts/reports/ooc_array_P64_20260925_004738/ooc.xdc]
+Finished Parsing XDC File [/home/sheng/Work/cpsnn_vgg/artifacts/reports/ooc_array_P64_20260925_004738/ooc.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/sheng/Work/cpsnn_vgg/artifacts/reports/ooc_array_P64_20260925_004738/ooc.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/cpsnn_vgg_axil_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/cpsnn_vgg_axil_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2980.828 ; gain = 0.000 ; free physical = 20100 ; free virtual = 32346
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 2752 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 2752 instances
+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 3     
+	   2 Input   21 Bit       Adders := 2     
+	   2 Input   17 Bit       Adders := 64    
+	   2 Input   15 Bit       Adders := 2     
+	   3 Input   15 Bit       Adders := 2     
+	   2 Input   12 Bit       Adders := 1     
+	   3 Input   10 Bit       Adders := 2     
+	  11 Input    9 Bit       Adders := 64    
+	   2 Input    8 Bit       Adders := 14    
+	   2 Input    7 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 1     
+	   4 Input    5 Bit       Adders := 705   
+	   2 Input    5 Bit       Adders := 130   
+	  16 Input    5 Bit       Adders := 3     
+	   2 Input    4 Bit       Adders := 81    
+	   4 Input    4 Bit       Adders := 2     
+	   6 Input    3 Bit       Adders := 2752  
+	   2 Input    3 Bit       Adders := 2     
+	   2 Input    2 Bit       Adders := 2     
++---XORs : 
+	   3 Input      1 Bit         XORs := 128   
++---Registers : 
+	             4096 Bit    Registers := 1     
+	              320 Bit    Registers := 1     
+	              256 Bit    Registers := 64    
+	              170 Bit    Registers := 1     
+	               80 Bit    Registers := 21    
+	               64 Bit    Registers := 132   
+	               32 Bit    Registers := 11    
+	               31 Bit    Registers := 129   
+	               27 Bit    Registers := 1     
+	               24 Bit    Registers := 1     
+	               23 Bit    Registers := 1     
+	               21 Bit    Registers := 3     
+	               18 Bit    Registers := 66    
+	               17 Bit    Registers := 129   
+	               16 Bit    Registers := 2     
+	               15 Bit    Registers := 11    
+	               13 Bit    Registers := 3     
+	               12 Bit    Registers := 1     
+	               10 Bit    Registers := 130   
+	                9 Bit    Registers := 64    
+	                8 Bit    Registers := 19    
+	                7 Bit    Registers := 1     
+	                5 Bit    Registers := 900   
+	                4 Bit    Registers := 218   
+	                3 Bit    Registers := 2816  
+	                2 Bit    Registers := 15    
+	                1 Bit    Registers := 247   
++---RAMs : 
+	             640K Bit	(8192 X 80 bit)          RAMs := 3     
+	              64K Bit	(1024 X 64 bit)          RAMs := 64    
+	               2K Bit	(16 X 174 bit)          RAMs := 1     
+	              576 Bit	(32 X 18 bit)          RAMs := 64    
++---Muxes : 
+	   2 Input   80 Bit        Muxes := 1     
+	   3 Input   80 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 6     
+	   3 Input   21 Bit        Muxes := 2     
+	   2 Input   17 Bit        Muxes := 3     
+	   2 Input   15 Bit        Muxes := 3     
+	   2 Input    8 Bit        Muxes := 12    
+	   6 Input    8 Bit        Muxes := 4     
+	   6 Input    7 Bit        Muxes := 1     
+	   6 Input    6 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 64    
+	   2 Input    4 Bit        Muxes := 9     
+	   6 Input    4 Bit        Muxes := 2     
+	   3 Input    4 Bit        Muxes := 1     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 1     
+	   6 Input    2 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 15    
+	   8 Input    2 Bit        Muxes := 2     
+	   3 Input    2 Bit        Muxes := 4     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 378   
+	   6 Input    1 Bit        Muxes := 18    
+	   3 Input    1 Bit        Muxes := 26    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port s_axi_wstrb[3] in module cpsnn_vgg_axil_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wstrb[2] in module cpsnn_vgg_axil_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wstrb[1] in module cpsnn_vgg_axil_top is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_wstrb[0] in module cpsnn_vgg_axil_top is either unconnected or has no load
+INFO: [Synth 8-3886] merging instance 'pair[4].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[4].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[4].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[4].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[4].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[4].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[4].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[4].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[4].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[4].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[9].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[9].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[9].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[9].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[9].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[9].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[9].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[9].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[9].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[9].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[3].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[3].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[3].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[3].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[3].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[3].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[3].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[3].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[3].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[3].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[11].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[11].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[11].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[11].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[11].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[11].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[11].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[11].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[11].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[11].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[12].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[12].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[12].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[12].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[12].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[12].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[12].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[12].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[12].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[12].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[17].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[17].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[17].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[17].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[17].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[17].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[17].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[17].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[17].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[17].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[19].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[19].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[19].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[19].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[19].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[19].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[19].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[19].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[19].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[19].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[20].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[20].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[20].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[20].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[20].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[20].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[20].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[20].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[20].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[20].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[25].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[25].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[25].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[25].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[25].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[25].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[25].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[25].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[25].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[25].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[27].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[27].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[27].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[27].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[27].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[27].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[27].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[27].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[27].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[27].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[1].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[1].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[1].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[1].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[1].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[1].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[1].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[1].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[1].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[1].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[28].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[28].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[28].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[28].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[28].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[28].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[28].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[28].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[28].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[28].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[0].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[0].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[0].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[0].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[0].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[0].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[0].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[0].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[0].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[0].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[8].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[8].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[8].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[8].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[8].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[8].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[8].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[8].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[8].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[8].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[16].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[16].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[16].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[16].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[16].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[16].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[16].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[16].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[16].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[16].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[24].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[24].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[24].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[24].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[24].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[24].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[24].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[24].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[24].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[24].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[5].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[5].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[5].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[5].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[5].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[5].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[5].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[5].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[5].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[5].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[7].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[7].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[7].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[7].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[7].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[7].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[7].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[7].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[7].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[7].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[13].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[13].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[13].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[13].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[13].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[13].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[13].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[13].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[13].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[13].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[15].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[15].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[15].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[15].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[15].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[15].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[15].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[15].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[15].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[15].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[21].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[21].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[21].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[21].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[21].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[21].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[21].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[21].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[21].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[21].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[23].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[23].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[23].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[23].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[23].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[23].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[23].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[23].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[23].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[23].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[29].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[29].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[29].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[29].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[29].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[29].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[29].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[29].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[29].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[29].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[31].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[31].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[31].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[31].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[31].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[31].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[31].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[31].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[31].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[31].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[2].u_pair/u_pc1/s1_reg[43][0]' (FD) to 'pair[2].u_pair/u_pc1/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[2].u_pair/u_pc1/s1_reg[43][1]' (FD) to 'pair[2].u_pair/u_pc1/s1_reg[43][2]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[2].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3886] merging instance 'pair[2].u_pair/u_pc0/s1_reg[43][0]' (FD) to 'pair[2].u_pair/u_pc0/s1_reg[43][1]'
+INFO: [Synth 8-3886] merging instance 'pair[2].u_pair/u_pc0/s1_reg[43][1]' (FD) to 'pair[2].u_pair/u_pc0/s1_reg[43][2]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[2].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[6].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[6].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[10].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[10].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[14].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[14].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[18].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[18].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[22].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[22].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[26].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[26].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[30].u_pair /u_pc1/\s1_reg[43][2] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pair[30].u_pair /u_pc0/\s1_reg[43][2] )
+INFO: [Synth 8-4471] merging register 'ob_reg[7:0]' into 'ob_reg[7:0]' [/home/sheng/Work/cpsnn_vgg/rtl/cpsnn_vgg_engine.v:315]
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\a_cg_reg[7] )
+INFO: [Synth 8-4652] Swapped enable and write-enable on 20 RAM instances of RAM bank[2].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 20 RAM instances of RAM bank[1].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 20 RAM instances of RAM bank[0].mem_reg to conserve power
+WARNING: [Synth 8-7129] Port req_bytes[2] in module cpsnn_axi4_reader is either unconnected or has no load
+WARNING: [Synth 8-7129] Port req_bytes[1] in module cpsnn_axi4_reader is either unconnected or has no load
+WARNING: [Synth 8-7129] Port req_bytes[0] in module cpsnn_axi4_reader is either unconnected or has no load
+WARNING: [Synth 8-7129] Port req_bytes[2] in module cpsnn_axi4_reader__1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port req_bytes[1] in module cpsnn_axi4_reader__1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port req_bytes[0] in module cpsnn_axi4_reader__1 is either unconnected or has no load
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[0].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[1].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[2].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[3].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[4].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[5].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[6].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[7].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[8].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[9].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[10].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[11].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[12].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[13].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[14].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[15].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[16].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[17].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[18].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[19].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[20].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[21].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[22].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[23].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[24].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[25].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[26].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[27].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[28].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[29].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[30].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[31].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[0].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[1].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[2].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[3].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[4].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[5].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[6].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[7].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[8].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[9].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[10].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[11].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[12].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[13].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[14].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[15].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[16].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[17].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[18].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[19].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[20].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[21].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[22].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[23].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[24].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[25].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[26].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[27].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[28].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[29].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[30].mem_reg to conserve power
+INFO: [Synth 8-4652] Swapped enable and write-enable on 2 RAM instances of RAM lane[31].mem_reg to conserve power
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_fetch/\gate_beats_reg[20] )
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:09 ; elapsed = 00:01:11 . Memory (MB): peak = 3029.641 ; gain = 1082.090 ; free physical = 8041 ; free virtual = 20217
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-5835] Resources of type BRAM have been overutilized. Used = 376, Available = 280. Will try to implement using LUT-RAM. 
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++------------+------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object       | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|u_act       | bank[2].mem_reg  | 8 K x 80(READ_FIRST)   | W |   | 8 K x 80(WRITE_FIRST)  |   | R | Port A and B     | 0      | 20     | 
+|u_act       | bank[1].mem_reg  | 8 K x 80(READ_FIRST)   | W |   | 8 K x 80(WRITE_FIRST)  |   | R | Port A and B     | 0      | 20     | 
+|u_act       | bank[0].mem_reg  | 8 K x 80(READ_FIRST)   | W |   | 8 K x 80(WRITE_FIRST)  |   | R | Port A and B     | 0      | 20     | 
+|u_gates1    | lane[24].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates1    | lane[25].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates1    | lane[26].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates1    | lane[27].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates1    | lane[28].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates1    | lane[29].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates1    | lane[30].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates1    | lane[31].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[0].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[1].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[2].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[3].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[4].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[5].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[6].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[7].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[8].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[9].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[10].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[11].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[12].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[13].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[14].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[15].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[16].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[17].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[18].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[19].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[20].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[21].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[22].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[23].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[24].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[25].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[26].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[27].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[28].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[29].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[30].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[31].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
++------------+------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++---------------------+------------------+-----------+----------------------+---------------+
+|Module Name          | RTL Object       | Inference | Size (Depth x Width) | Primitives    | 
++---------------------+------------------+-----------+----------------------+---------------+
+|cpsnn_vgg_core__GCB0 | res_fifo_reg     | Implied   | 16 x 174             | RAM32M x 29   | 
+|u_thr1               | lane[0].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[1].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[2].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[3].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[4].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[5].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[6].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[7].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[8].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[9].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[10].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[11].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[12].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[13].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[14].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[15].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[16].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[17].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[18].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[19].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[20].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[21].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[22].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[23].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[24].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[25].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[26].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[27].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[28].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[29].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[30].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[31].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[0].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[1].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[2].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[3].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[4].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[5].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[6].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[7].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[8].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[9].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[10].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[11].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[12].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[13].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[14].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[15].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[16].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[17].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[18].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[19].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[20].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[21].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[22].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[23].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[24].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[25].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[26].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[27].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[28].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[29].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[30].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[31].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_core/i_1/u_gates1  | lane[0].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[1].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[2].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[3].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[4].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[5].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[6].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[7].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[8].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[9].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[10].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[11].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[12].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[13].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[14].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[15].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[16].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[17].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[18].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[19].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[20].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[21].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[22].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[23].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
++---------------------+------------------+-----------+----------------------+---------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:45 ; elapsed = 00:01:20 . Memory (MB): peak = 3143.719 ; gain = 1196.168 ; free physical = 8538 ; free virtual = 20727
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:03:14 ; elapsed = 00:01:50 . Memory (MB): peak = 3480.383 ; gain = 1532.832 ; free physical = 6817 ; free virtual = 19039
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++------------+------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object       | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|u_act       | bank[2].mem_reg  | 8 K x 80(READ_FIRST)   | W |   | 8 K x 80(WRITE_FIRST)  |   | R | Port A and B     | 0      | 20     | 
+|u_act       | bank[1].mem_reg  | 8 K x 80(READ_FIRST)   | W |   | 8 K x 80(WRITE_FIRST)  |   | R | Port A and B     | 0      | 20     | 
+|u_act       | bank[0].mem_reg  | 8 K x 80(READ_FIRST)   | W |   | 8 K x 80(WRITE_FIRST)  |   | R | Port A and B     | 0      | 20     | 
+|u_gates1    | lane[24].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates1    | lane[25].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates1    | lane[26].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates1    | lane[27].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates1    | lane[28].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates1    | lane[29].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates1    | lane[30].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates1    | lane[31].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[0].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[1].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[2].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[3].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[4].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[5].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[6].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[7].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[8].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[9].mem_reg  | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[10].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[11].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[12].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[13].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[14].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[15].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[16].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[17].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[18].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[19].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[20].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[21].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[22].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[23].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[24].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[25].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[26].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[27].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[28].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[29].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[30].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
+|u_gates0    | lane[31].mem_reg | 1 K x 64(READ_FIRST)   | W |   | 1 K x 64(WRITE_FIRST)  |   | R | Port A and B     | 0      | 2      | 
++------------+------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping Report
++---------------------+------------------+-----------+----------------------+---------------+
+|Module Name          | RTL Object       | Inference | Size (Depth x Width) | Primitives    | 
++---------------------+------------------+-----------+----------------------+---------------+
+|cpsnn_vgg_core__GCB0 | res_fifo_reg     | Implied   | 16 x 174             | RAM32M x 29   | 
+|u_thr1               | lane[0].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[1].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[2].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[3].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[4].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[5].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[6].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[7].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[8].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[9].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[10].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[11].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[12].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[13].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[14].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[15].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[16].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[17].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[18].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[19].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[20].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[21].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[22].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[23].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[24].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[25].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[26].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[27].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[28].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[29].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[30].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr1               | lane[31].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[0].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[1].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[2].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[3].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[4].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[5].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[6].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[7].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[8].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[9].mem_reg  | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[10].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[11].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[12].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[13].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[14].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[15].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[16].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[17].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[18].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[19].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[20].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[21].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[22].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[23].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[24].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[25].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[26].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[27].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[28].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[29].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[30].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_thr0               | lane[31].mem_reg | Implied   | 32 x 18              | RAM32M x 3    | 
+|u_core/i_1/u_gates1  | lane[0].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[1].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[2].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[3].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[4].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[5].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[6].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[7].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[8].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[9].mem_reg  | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[10].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[11].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[12].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[13].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[14].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[15].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[16].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[17].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[18].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[19].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[20].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[21].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[22].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
+|u_core/i_1/u_gates1  | lane[23].mem_reg | Implied   | 1 K x 64             | RAM64M x 352  | 
++---------------------+------------------+-----------+----------------------+---------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_9 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_10 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_11 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_12 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_13 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_14 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_15 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_16 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_17 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_18 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[2].mem_reg_19 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_9 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_10 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_11 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_12 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_13 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_14 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_15 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_16 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_17 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_18 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[1].mem_reg_19 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_9 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_10 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_11 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_12 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_13 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_14 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_15 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_16 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_17 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_18 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_0/u_act/bank[0].mem_reg_19 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[24].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[24].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[25].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[25].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[26].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[26].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[27].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[27].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[28].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[28].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[29].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[29].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[30].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[30].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[31].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates1/lane[31].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[0].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[0].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[1].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[1].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[2].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[2].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[3].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[3].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[4].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[4].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[5].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[5].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[6].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[6].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[7].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[7].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[8].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[8].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[9].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[9].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[10].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[10].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[11].mem_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_core/i_1/u_gates0/lane[11].mem_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Common 17-14] Message 'Synth 8-7052' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:03:24 ; elapsed = 00:02:04 . Memory (MB): peak = 3492.309 ; gain = 1544.758 ; free physical = 11939 ; free virtual = 24162
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:03:30 ; elapsed = 00:02:11 . Memory (MB): peak = 3492.309 ; gain = 1544.758 ; free physical = 11987 ; free virtual = 24214
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:03:31 ; elapsed = 00:02:11 . Memory (MB): peak = 3492.309 ; gain = 1544.758 ; free physical = 11988 ; free virtual = 24215
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:03:37 ; elapsed = 00:02:17 . Memory (MB): peak = 3492.309 ; gain = 1544.758 ; free physical = 11959 ; free virtual = 24186
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++-----------------+---------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name      | RTL Name      | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++-----------------+---------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|cpsnn_vgg_engine | ok_d4_reg     | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|cpsnn_vgg_engine | gw_slot_reg   | 4      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|cpsnn_vgg_engine | v_pipe_reg[3] | 4      | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|cpsnn_vgg_engine | f_pipe_reg[3] | 4      | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|cpsnn_vgg_engine | l_pipe_reg[3] | 4      | 1     | YES          | NO                 | YES               | 1      | 0       | 
++-----------------+---------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |  1385|
+|2     |LUT1     |   221|
+|3     |LUT2     |  2090|
+|4     |LUT3     |  3724|
+|5     |LUT4     |  9438|
+|6     |LUT5     |  4176|
+|7     |LUT6     | 31697|
+|8     |MUXF7    |  3463|
+|9     |MUXF8    |  1702|
+|10    |RAM32M   |  2973|
+|11    |RAM64M   |  8064|
+|12    |RAM64X1D |   384|
+|13    |RAMB36E1 |   140|
+|15    |SRL16E   |     5|
+|16    |FDRE     | 53105|
+|17    |FDSE     |   137|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:03:37 ; elapsed = 00:02:18 . Memory (MB): peak = 3492.309 ; gain = 1544.758 ; free physical = 11953 ; free virtual = 24180
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 145 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:03:29 ; elapsed = 00:02:13 . Memory (MB): peak = 3492.309 ; gain = 1307.254 ; free physical = 19147 ; free virtual = 31375
+Synthesis Optimization Complete : Time (s): cpu = 00:03:37 ; elapsed = 00:02:19 . Memory (MB): peak = 3492.309 ; gain = 1544.758 ; free physical = 19152 ; free virtual = 31368
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.54 ; elapsed = 00:00:00.54 . Memory (MB): peak = 3492.309 ; gain = 0.000 ; free physical = 19117 ; free virtual = 31333
+INFO: [Netlist 29-17] Analyzing 18111 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 3 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/sheng/Work/cpsnn_vgg/artifacts/reports/ooc_array_P64_20260925_004738/ooc.xdc]
+Finished Parsing XDC File [/home/sheng/Work/cpsnn_vgg/artifacts/reports/ooc_array_P64_20260925_004738/ooc.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3688.621 ; gain = 0.000 ; free physical = 18829 ; free virtual = 31045
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 11421 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 2973 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 8064 instances
+  RAM64X1D => RAM64X1D (RAMD64E(x2)): 384 instances
+
+Synth Design complete | Checksum: 7b0f7edd
+INFO: [Common 17-83] Releasing license: Synthesis
+391 Infos, 128 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:03:54 ; elapsed = 00:02:36 . Memory (MB): peak = 3688.656 ; gain = 1909.715 ; free physical = 18828 ; free virtual = 31045
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 8155.808; main = 2506.924; forked = 6446.147
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 17213.270; main = 3688.625; forked = 14187.547
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.45 ; elapsed = 00:00:00.11 . Memory (MB): peak = 3736.637 ; gain = 0.000 ; free physical = 18788 ; free virtual = 31030
+INFO: [Common 17-1381] The checkpoint '/home/sheng/Work/cpsnn_vgg/artifacts/reports/ooc_array_P64_20260925_004738/post_synth.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:14 ; elapsed = 00:00:08 . Memory (MB): peak = 3736.637 ; gain = 47.980 ; free physical = 18713 ; free virtual = 30953
+SANITY engine_lane_ffs 16384
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 6 CPUs
+WARNING: [Timing 38-242] The property HD.CLK_SRC of clock port "s_axi_aclk" is not set. In out-of-context mode, this prevents timing estimation for clock delay/skew
+Resolution: Set the HD.CLK_SRC property of the out-of-context port to the location of the clock buffer instance in the top-level design
+report_timing_summary: Time (s): cpu = 00:00:58 ; elapsed = 00:00:18 . Memory (MB): peak = 3736.637 ; gain = 0.000 ; free physical = 18752 ; free virtual = 30995
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 6 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 10 -nworst 1 -delay_type max -sort_by group.
+SUMMARY part xc7z020clg400-1
+SUMMARY top cpsnn_vgg_axil_top
+SUMMARY period_ns 7.0
+SUMMARY generic P=64
+SUMMARY stage synth
+SUMMARY lut 92032
+SUMMARY lutram 44921
+SUMMARY ff 53242
+SUMMARY dsp 0
+SUMMARY bram36 140
+SUMMARY wns_ns 0.158
+SUMMARY fmax_mhz 146.156
+OOC synth done -> artifacts/reports/ooc_array_P64_20260925_004738
+INFO: [Common 17-206] Exiting Vivado at Fri Sep 25 00:50:56 2026...

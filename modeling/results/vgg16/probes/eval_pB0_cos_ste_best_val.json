@@ -1,0 +1,11 @@
+{
+ "ckpt": "results/vgg16/probes/pB0_cos_ste_best.pt",
+ "split": "val",
+ "images": 5000,
+ "hard": 0.4038,
+ "hard_bn": 0.4038,
+ "hard_bn_q": 0.3818,
+ "deploy": 0.3818,
+ "hard_bnq_q": 0.3922,
+ "deploy_bnq": 0.3922
+}

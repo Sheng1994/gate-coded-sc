@@ -1,0 +1,57 @@
+== int4
+SANITY engine_array_ffs 448
+SUMMARY part xc7z020clg400-1
+SUMMARY top cpsnn_vgg_axil_top
+SUMMARY period_ns 7.0
+SUMMARY generic P=32,ENGINE=2,WB=4
+SUMMARY stage route
+SUMMARY lut ?
+SUMMARY lutram 645
+SUMMARY ff 22330
+SUMMARY dsp 0
+SUMMARY bram36 124
+SUMMARY wns_ns 0.234
+SUMMARY fmax_mhz 147.798
+== int3
+SANITY engine_array_ffs 416
+SUMMARY part xc7z020clg400-1
+SUMMARY top cpsnn_vgg_axil_top
+SUMMARY period_ns 7.0
+SUMMARY generic P=32,ENGINE=2,WB=3
+SUMMARY stage route
+SUMMARY lut ?
+SUMMARY lutram 645
+SUMMARY ff 20029
+SUMMARY dsp 0
+SUMMARY bram36 124
+SUMMARY wns_ns 0.168
+SUMMARY fmax_mhz 146.370
+== ld
+SANITY engine_array_ffs 288
+SUMMARY part xc7z020clg400-1
+SUMMARY top cpsnn_vgg_axil_top
+SUMMARY period_ns 7.0
+SUMMARY generic P=32,ENGINE=1,WB=4
+SUMMARY stage route
+SUMMARY lut ?
+SUMMARY lutram 517
+SUMMARY ff 17947
+SUMMARY dsp 0
+SUMMARY bram36 124
+SUMMARY wns_ns 0.122
+SUMMARY fmax_mhz 145.391
+== gate
+SANITY engine_array_ffs 8192
+SUMMARY part xc7z020clg400-1
+SUMMARY top cpsnn_vgg_axil_top
+SUMMARY period_ns 7.0
+SUMMARY generic P=32,ENGINE=0,WB=4
+SUMMARY stage route
+SUMMARY lut ?
+SUMMARY lutram 6009
+SUMMARY ff 29266
+SUMMARY dsp 0
+SUMMARY bram36 124
+SUMMARY wns_ns 0.028
+SUMMARY fmax_mhz 143.431
+OOC DONE 20261123_194910

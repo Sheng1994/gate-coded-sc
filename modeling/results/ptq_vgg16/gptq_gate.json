@@ -1,0 +1,18 @@
+{
+ "args": {
+  "calib_samples": 4096,
+  "max_positions": 262144,
+  "damp": 0.01,
+  "data": "../../python_scnn/data",
+  "device": null,
+  "out": "results/ptq_vgg16"
+ },
+ "result": {
+  "method": "gptq on [a; b], ternary, gate codes",
+  "test": 90.10999798774719,
+  "test_a": 90.02000093460083,
+  "test_b": 90.20000100135803,
+  "cpc_hard_q": 90.10999798774719,
+  "seconds": 240.0
+ }
+}

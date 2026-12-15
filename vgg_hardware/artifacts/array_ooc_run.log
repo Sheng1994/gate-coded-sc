@@ -1,0 +1,44 @@
+synced -> sheng@build-host:/home/sheng/Work/cpsnn_vgg
+fetched -> /Users/sheng/Downloads/vgg/cpsnn/vgg_hardware/artifacts
+== P=16
+SANITY engine_lane_ffs 4096
+SUMMARY part xc7z020clg400-1
+SUMMARY top cpsnn_vgg_axil_top
+SUMMARY period_ns 7.0
+SUMMARY generic P=16
+SUMMARY stage route
+SUMMARY lut ?
+SUMMARY lutram 3065
+SUMMARY ff 17996
+SUMMARY dsp 0
+SUMMARY bram36 92
+SUMMARY wns_ns 0.057
+SUMMARY fmax_mhz 144.030
+== P=32
+SANITY engine_lane_ffs 8192
+SUMMARY part xc7z020clg400-1
+SUMMARY top cpsnn_vgg_axil_top
+SUMMARY period_ns 7.0
+SUMMARY generic P=32
+SUMMARY stage route
+SUMMARY lut ?
+SUMMARY lutram 6009
+SUMMARY ff 29256
+SUMMARY dsp 0
+SUMMARY bram36 124
+SUMMARY wns_ns 0.031
+SUMMARY fmax_mhz 143.493
+== P=64
+SANITY engine_lane_ffs 16384
+SUMMARY part xc7z020clg400-1
+SUMMARY top cpsnn_vgg_axil_top
+SUMMARY period_ns 7.0
+SUMMARY generic P=64
+SUMMARY stage synth
+SUMMARY lut 92032
+SUMMARY lutram 44921
+SUMMARY ff 53242
+SUMMARY dsp 0
+SUMMARY bram36 140
+SUMMARY wns_ns 0.158
+SUMMARY fmax_mhz 146.156

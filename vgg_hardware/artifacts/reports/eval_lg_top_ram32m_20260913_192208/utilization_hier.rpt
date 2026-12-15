@@ -1,0 +1,79 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sun Sep 13 19:23:52 2026
+| Host         : sheng-MS-7E06 running 64-bit Ubuntu 26.04 LTS
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file artifacts/reports/eval_lg_top_ram32m_20260913_192208/utilization_hier.rpt
+| Design       : lg_top_ram32m
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-------------------------------+-------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|            Instance           |       Module      | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++-------------------------------+-------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| lg_top_ram32m                 |             (top) |       9777 |       4273 |    5504 |    0 | 12522 |      0 |      0 |          0 |
+|   u                           |          lg_array |       9777 |       4273 |    5504 |    0 | 12522 |      0 |      0 |          0 |
+|     (u)                       |          lg_array |         44 |         44 |       0 |    0 |  5338 |      0 |      0 |          0 |
+|     lr.row[0].prim.u_row      |     lg_ram32m_row |        608 |        264 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[0].prim.u_row)  |     lg_ram32m_row |        344 |          0 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    | cpsnn_popcount_29 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     lr.row[10].prim.u_row     |   lg_ram32m_row_0 |        608 |        264 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[10].prim.u_row) |   lg_ram32m_row_0 |        344 |          0 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    | cpsnn_popcount_28 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     lr.row[11].prim.u_row     |   lg_ram32m_row_1 |        609 |        265 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[11].prim.u_row) |   lg_ram32m_row_1 |        345 |          1 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    | cpsnn_popcount_27 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     lr.row[12].prim.u_row     |   lg_ram32m_row_2 |        609 |        265 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[12].prim.u_row) |   lg_ram32m_row_2 |        345 |          1 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    | cpsnn_popcount_26 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     lr.row[13].prim.u_row     |   lg_ram32m_row_3 |        609 |        265 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[13].prim.u_row) |   lg_ram32m_row_3 |        344 |          0 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    | cpsnn_popcount_25 |        265 |        265 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     lr.row[14].prim.u_row     |   lg_ram32m_row_4 |        608 |        264 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[14].prim.u_row) |   lg_ram32m_row_4 |        344 |          0 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    | cpsnn_popcount_24 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     lr.row[15].prim.u_row     |   lg_ram32m_row_5 |        609 |        265 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[15].prim.u_row) |   lg_ram32m_row_5 |        345 |          1 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    | cpsnn_popcount_23 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     lr.row[1].prim.u_row      |   lg_ram32m_row_6 |        609 |        265 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[1].prim.u_row)  |   lg_ram32m_row_6 |        344 |          0 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    | cpsnn_popcount_22 |        265 |        265 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     lr.row[2].prim.u_row      |   lg_ram32m_row_7 |        608 |        264 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[2].prim.u_row)  |   lg_ram32m_row_7 |        344 |          0 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    | cpsnn_popcount_21 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     lr.row[3].prim.u_row      |   lg_ram32m_row_8 |        611 |        267 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[3].prim.u_row)  |   lg_ram32m_row_8 |        345 |          1 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    | cpsnn_popcount_20 |        266 |        266 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     lr.row[4].prim.u_row      |   lg_ram32m_row_9 |        608 |        264 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[4].prim.u_row)  |   lg_ram32m_row_9 |        344 |          0 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    | cpsnn_popcount_19 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     lr.row[5].prim.u_row      |  lg_ram32m_row_10 |        608 |        264 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[5].prim.u_row)  |  lg_ram32m_row_10 |        344 |          0 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    | cpsnn_popcount_18 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     lr.row[6].prim.u_row      |  lg_ram32m_row_11 |        608 |        264 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[6].prim.u_row)  |  lg_ram32m_row_11 |        344 |          0 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    | cpsnn_popcount_17 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     lr.row[7].prim.u_row      |  lg_ram32m_row_12 |        609 |        265 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[7].prim.u_row)  |  lg_ram32m_row_12 |        345 |          1 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    | cpsnn_popcount_16 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     lr.row[8].prim.u_row      |  lg_ram32m_row_13 |        608 |        264 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[8].prim.u_row)  |  lg_ram32m_row_13 |        344 |          0 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    | cpsnn_popcount_15 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     lr.row[9].prim.u_row      |  lg_ram32m_row_14 |        609 |        265 |     344 |    0 |   449 |      0 |      0 |          0 |
+|       (lr.row[9].prim.u_row)  |  lg_ram32m_row_14 |        344 |          0 |     344 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc                    |    cpsnn_popcount |        265 |        265 |       0 |    0 |   193 |      0 |      0 |          0 |
++-------------------------------+-------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

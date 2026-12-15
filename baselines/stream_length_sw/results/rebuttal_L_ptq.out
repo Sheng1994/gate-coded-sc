@@ -1,0 +1,37 @@
+ptq U16:
+FP32 teacher, input and activations on Ls=[16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16]: 92.61%
+int4     rtn+affine   test  92.91  test_a  92.76  test_b  93.06  (32.6s)
+int4     gptq+affine  test  92.97  test_a  92.76  test_b  93.18  (51.4s)
+int3     rtn+affine   test  91.81  test_a  91.74  test_b  91.88  (16.3s)
+int3     gptq+affine  test  92.68  test_a  92.42  test_b  92.94  (28.5s)
+ptq I16_8:
+FP32 teacher, input and activations on Ls=[16, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]: 91.75%
+int4     rtn+affine   test  92.51  test_a  92.42  test_b  92.60  (16.3s)
+int4     gptq+affine  test  92.79  test_a  92.76  test_b  92.82  (29.5s)
+int3     rtn+affine   test  91.64  test_a  91.48  test_b  91.80  (16.3s)
+int3     gptq+affine  test  92.28  test_a  92.16  test_b  92.40  (28.9s)
+ptq U8:
+FP32 teacher, input and activations on Ls=[8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]: 85.25%
+int4     rtn+affine   test  90.53  test_a  90.36  test_b  90.70  (16.3s)
+int4     gptq+affine  test  90.60  test_a  90.66  test_b  90.54  (28.5s)
+int3     rtn+affine   test  89.53  test_a  89.36  test_b  89.70  (16.3s)
+int3     gptq+affine  test  90.37  test_a  90.34  test_b  90.40  (28.7s)
+ptq I16_4:
+FP32 teacher, input and activations on Ls=[16, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]: 90.68%
+int4     rtn+affine   test  91.09  test_a  90.66  test_b  91.52  (16.3s)
+int4     gptq+affine  test  91.19  test_a  91.12  test_b  91.26  (28.3s)
+int3     rtn+affine   test  90.01  test_a  89.72  test_b  90.30  (16.3s)
+int3     gptq+affine  test  90.88  test_a  90.68  test_b  91.08  (28.9s)
+ptq U32:
+FP32 teacher, input and activations on Ls=[32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32]: 93.47%
+int4     rtn+affine   test  93.10  test_a  92.68  test_b  93.52  (16.3s)
+int4     gptq+affine  test  93.48  test_a  93.18  test_b  93.78  (28.5s)
+int3     rtn+affine   test  92.13  test_a  91.98  test_b  92.28  (16.3s)
+int3     gptq+affine  test  93.21  test_a  92.78  test_b  93.64  (28.3s)
+ptq I16_2:
+FP32 teacher, input and activations on Ls=[16, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]: 84.52%
+int4     rtn+affine   test  87.29  test_a  87.50  test_b  87.08  (16.3s)
+int4     gptq+affine  test  87.81  test_a  87.70  test_b  87.92  (28.7s)
+int3     rtn+affine   test  85.09  test_a  84.80  test_b  85.38  (16.3s)
+int3     gptq+affine  test  87.30  test_a  87.70  test_b  86.90  (28.5s)
+LANE ptq DONE

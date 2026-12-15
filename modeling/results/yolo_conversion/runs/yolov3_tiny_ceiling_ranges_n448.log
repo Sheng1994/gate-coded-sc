@@ -1,0 +1,15 @@
+yolov3_tiny_ceiling_ranges_n448: stage ceiling, 448 calibration + 64 holdout test2017 images (labels not used), 5000 val2017 images, device mps
+  17-level input + activations, zero level k = 1, range p0.9999: AP50 25.26  AP 10.85  AP75 7.73  APs/m/l 3.0/11.8/18.4  [5000 images, 184335 detections, 204s]
+  17-level input + activations, zero level k = 2, range p0.9999: AP50 24.36  AP 10.54  AP75 7.51  APs/m/l 3.2/11.3/17.6  [5000 images, 175180 detections, 292s]
+  17-level input + activations, zero level k = 3, range p0.9999: AP50 22.34  AP 9.45  AP75 6.63  APs/m/l 3.1/10.4/16.2  [5000 images, 151368 detections, 240s]
+  per-channel best k by activation MSE, range p0.9999 (layer: {k: channels}): {0: {1: 14, 3: 2}, 2: {1: 9, 3: 14, 2: 9}, 4: {2: 18, 1: 37, 3: 9}, 6: {2: 50, 3: 5, 1: 73}, 8: {1: 195, 2: 61}, 10: {1: 189, 2: 293, 3: 30}, 12: {1: 682, 2: 329, 3: 13}, 13: {1: 214, 2: 41, 3: 1}, 14: {1: 498, 2: 13, 3: 1}, 18: {1: 128}, 21: {1: 254, 2: 2}}
+  17-level input + activations, best k per channel: AP50 26.37  AP 11.41  AP75 8.27  APs/m/l 3.4/12.1/19.5  [5000 images, 208944 detections, 159s]
+  17-level input + activations, zero level k = 1, range max: AP50 16.10  AP 6.48  AP75 4.08  APs/m/l 1.7/7.8/11.2  [5000 images, 92401 detections, 157s]
+  17-level input + activations, zero level k = 2, range max: AP50 14.00  AP 5.48  AP75 3.32  APs/m/l 1.5/6.5/9.4  [5000 images, 78426 detections, 131s]
+  17-level input + activations, zero level k = 3, range max: AP50 11.69  AP 4.46  AP75 2.50  APs/m/l 1.2/5.5/7.4  [5000 images, 63338 detections, 130s]
+  17-level input + activations, zero level k = 1, range p0.999: AP50 27.68  AP 12.16  AP75 8.97  APs/m/l 3.5/12.4/20.8  [5000 images, 228509 detections, 120s]
+  17-level input + activations, zero level k = 2, range p0.999: AP50 27.50  AP 12.26  AP75 9.35  APs/m/l 3.6/12.5/21.3  [5000 images, 237113 detections, 135s]
+  17-level input + activations, zero level k = 3, range p0.999: AP50 27.33  AP 11.87  AP75 8.77  APs/m/l 3.6/12.1/20.6  [5000 images, 222004 detections, 112s]
+
+yolov3_tiny_ceiling_ranges_n448: act_q_k1_p0.9999 AP50 25.26 / AP 10.85  act_q_k2_p0.9999 AP50 24.36 / AP 10.54  act_q_k3_p0.9999 AP50 22.34 / AP 9.45  act_q_kbest AP50 26.37 / AP 11.41  act_q_k1_max AP50 16.10 / AP 6.48  act_q_k2_max AP50 14.00 / AP 5.48  act_q_k3_max AP50 11.69 / AP 4.46  act_q_k1_p0.999 AP50 27.68 / AP 12.16  act_q_k2_p0.999 AP50 27.50 / AP 12.26  act_q_k3_p0.999 AP50 27.33 / AP 11.87
+  total 1832s

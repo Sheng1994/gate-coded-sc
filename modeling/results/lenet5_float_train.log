@@ -1,0 +1,18 @@
+mnist_float_lenet5_s0  gate configurations=0  device=mps
+ep00 train=0.2084 acc=0.9787 [6s]
+ep01 train=0.0581 acc=0.9846 [11s]
+ep02 train=0.0417 acc=0.9843 [16s]
+ep03 train=0.0311 acc=0.9841 [21s]
+ep04 train=0.0221 acc=0.9865 [25s]
+ep05 train=0.0186 acc=0.9879 [30s]
+ep06 train=0.0127 acc=0.9900 [35s]
+ep07 train=0.0103 acc=0.9912 [40s]
+ep08 train=0.0068 acc=0.9908 [45s]
+ep09 train=0.0043 acc=0.9908 [50s]
+ep10 train=0.0031 acc=0.9913 [55s]
+ep11 train=0.0024 acc=0.9907 [60s]
+ep12 train=0.0020 acc=0.9911 [64s]
+ep13 train=0.0018 acc=0.9913 [69s]
+ep14 train=0.0017 acc=0.9913 [74s]
+final float accuracy 0.9913   saved ./results/lenet5/mnist_float_lenet5_s0.pt
+FLOAT_DONE

@@ -1,0 +1,495 @@
+{
+ "args": {
+  "model": "F",
+  "hidden": [
+   256
+  ],
+  "epochs": 5,
+  "batch": 128,
+  "lr": 0.002,
+  "lr_theta": null,
+  "theta_init": 0.0,
+  "reg_ternary": 0.0,
+  "positive": false,
+  "fashion": false,
+  "synthetic": false,
+  "subset": 20000,
+  "device": null,
+  "seed": 0,
+  "data": "./data",
+  "out": "./results"
+ },
+ "n_params": 1423626,
+ "epochs": [
+  {
+   "epoch": 0,
+   "train_loss": 2.2385591722488405,
+   "val_loss": 5.720536364746094,
+   "val_acc": 0.0974,
+   "headroom": 0.435079285103804,
+   "time": 78.38643598556519,
+   "corr": [
+    {
+     "layer": 0,
+     "c_mode": "learn",
+     "mean_abs_c": 0.024045875295996666,
+     "frac_near_m1": 0.0,
+     "frac_near_0": 0.9963030219078064,
+     "frac_near_p1": 0.0,
+     "hist": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      469.0,
+      92148.0,
+      107814.0,
+      273.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "theta_grad_norm": 0.2650436460971832,
+     "operator_hard_fraction": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "operator_mean_max_prob": 1.0,
+     "frac_w_saturated": 0.0
+    },
+    {
+     "layer": 1,
+     "c_mode": "learn",
+     "mean_abs_c": 0.01294475793838501,
+     "frac_near_m1": 0.0,
+     "frac_near_0": 1.0,
+     "frac_near_p1": 0.0,
+     "hist": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      762.0,
+      1798.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "theta_grad_norm": 1.814781904220581,
+     "operator_hard_fraction": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "operator_mean_max_prob": 1.0,
+     "frac_w_saturated": 0.0
+    }
+   ],
+   "theta_grad_norm_first_batch": [
+    0.2778632938861847,
+    2.823399782180786
+   ]
+  },
+  {
+   "epoch": 1,
+   "train_loss": 0.8788073230743408,
+   "val_loss": 7.507251928710938,
+   "val_acc": 0.0974,
+   "headroom": 0.3786157235781245,
+   "time": 274.031240940094,
+   "corr": [
+    {
+     "layer": 0,
+     "c_mode": "learn",
+     "mean_abs_c": 0.03064614348113537,
+     "frac_near_m1": 0.0,
+     "frac_near_0": 0.9781319499015808,
+     "frac_near_p1": 0.0,
+     "hist": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      2266.0,
+      88289.0,
+      108026.0,
+      2122.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "theta_grad_norm": 0.28967392444610596,
+     "operator_hard_fraction": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "operator_mean_max_prob": 1.0,
+     "frac_w_saturated": 0.0
+    },
+    {
+     "layer": 1,
+     "c_mode": "learn",
+     "mean_abs_c": 0.016138657927513123,
+     "frac_near_m1": 0.0,
+     "frac_near_0": 1.0,
+     "frac_near_p1": 0.0,
+     "hist": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      871.0,
+      1689.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "theta_grad_norm": 1.2726224660873413,
+     "operator_hard_fraction": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "operator_mean_max_prob": 1.0,
+     "frac_w_saturated": 0.0
+    }
+   ],
+   "theta_grad_norm_first_batch": [
+    0.12744666635990143,
+    1.1512700319290161
+   ]
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.6954214092731476,
+   "val_loss": 7.9075849609375,
+   "val_acc": 0.0974,
+   "headroom": 0.37572115869919037,
+   "time": 586.3961489200592,
+   "corr": [
+    {
+     "layer": 0,
+     "c_mode": "learn",
+     "mean_abs_c": 0.03385913744568825,
+     "frac_near_m1": 0.0,
+     "frac_near_0": 0.9638671875,
+     "frac_near_p1": 0.0,
+     "hist": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      9.0,
+      3467.0,
+      86008.0,
+      107444.0,
+      3762.0,
+      14.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "theta_grad_norm": 0.19551503658294678,
+     "operator_hard_fraction": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "operator_mean_max_prob": 1.0,
+     "frac_w_saturated": 0.0
+    },
+    {
+     "layer": 1,
+     "c_mode": "learn",
+     "mean_abs_c": 0.017707157880067825,
+     "frac_near_m1": 0.0,
+     "frac_near_0": 1.0,
+     "frac_near_p1": 0.0,
+     "hist": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      877.0,
+      1683.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "theta_grad_norm": 0.5976611375808716,
+     "operator_hard_fraction": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "operator_mean_max_prob": 1.0,
+     "frac_w_saturated": 0.0
+    }
+   ],
+   "theta_grad_norm_first_batch": [
+    0.09772972017526627,
+    0.6622362732887268
+   ]
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.6221653018951416,
+   "val_loss": 8.4639951171875,
+   "val_acc": 0.0974,
+   "headroom": 0.37426663310890873,
+   "time": 898.981164932251,
+   "corr": [
+    {
+     "layer": 0,
+     "c_mode": "learn",
+     "mean_abs_c": 0.03495672345161438,
+     "frac_near_m1": 0.0,
+     "frac_near_0": 0.9585409164428711,
+     "frac_near_p1": 0.0,
+     "hist": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      17.0,
+      3864.0,
+      85446.0,
+      106937.0,
+      4413.0,
+      27.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "theta_grad_norm": 0.2955026626586914,
+     "operator_hard_fraction": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "operator_mean_max_prob": 1.0,
+     "frac_w_saturated": 0.0
+    },
+    {
+     "layer": 1,
+     "c_mode": "learn",
+     "mean_abs_c": 0.018586764112114906,
+     "frac_near_m1": 0.0,
+     "frac_near_0": 1.0,
+     "frac_near_p1": 0.0,
+     "hist": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      901.0,
+      1659.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "theta_grad_norm": 1.6183710098266602,
+     "operator_hard_fraction": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "operator_mean_max_prob": 1.0,
+     "frac_w_saturated": 0.0
+    }
+   ],
+   "theta_grad_norm_first_batch": [
+    0.11232292652130127,
+    0.7619715929031372
+   ]
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.6192285563468933,
+   "val_loss": 8.56839697265625,
+   "val_acc": 0.0974,
+   "headroom": 0.3738915255656801,
+   "time": 1235.1585698127747,
+   "corr": [
+    {
+     "layer": 0,
+     "c_mode": "learn",
+     "mean_abs_c": 0.03512714058160782,
+     "frac_near_m1": 0.0,
+     "frac_near_0": 0.9575145244598389,
+     "frac_near_p1": 0.0,
+     "hist": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      21.0,
+      3944.0,
+      85234.0,
+      106943.0,
+      4534.0,
+      28.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "theta_grad_norm": 0.16765156388282776,
+     "operator_hard_fraction": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "operator_mean_max_prob": 1.0,
+     "frac_w_saturated": 0.0
+    },
+    {
+     "layer": 1,
+     "c_mode": "learn",
+     "mean_abs_c": 0.01870555244386196,
+     "frac_near_m1": 0.0,
+     "frac_near_0": 1.0,
+     "frac_near_p1": 0.0,
+     "hist": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      909.0,
+      1651.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "theta_grad_norm": 0.6346624493598938,
+     "operator_hard_fraction": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "operator_mean_max_prob": 1.0,
+     "frac_w_saturated": 0.0
+    }
+   ],
+   "theta_grad_norm_first_batch": [
+    0.14297500252723694,
+    1.2417943477630615
+   ]
+  }
+ ]
+}

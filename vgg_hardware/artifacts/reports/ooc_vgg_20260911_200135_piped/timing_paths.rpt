@@ -1,0 +1,684 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Fri Sep 11 20:03:26 2026
+| Host         : sheng-MS-7E06 running 64-bit Ubuntu 26.04 LTS
+| Command      : report_timing -sort_by group -max_paths 10 -path_type full -file artifacts/reports/ooc_vgg_20260911_200135_piped/timing_paths.rpt
+| Design       : cpsnn_vgg_axil_top
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.749ns  (required time - arrival time)
+  Source:                 u_core/u_eng/i_ib_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_core/u_eng/act_raddr_reg[13]/D
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             aclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (aclk rise@10.000ns - aclk rise@0.000ns)
+  Data Path Delay:        9.276ns  (logic 3.266ns (35.209%)  route 6.010ns (64.791%))
+  Logic Levels:           11  (CARRY4=4 LUT3=1 LUT4=1 LUT5=3 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.973     0.973    <hidden>
+                         FDRE                         0.000     0.973 r  u_core/u_eng/i_ib_reg[4]/C
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  u_core/u_eng/i_ib_reg[4]/Q
+                         net (fo=10, unplaced)        1.008     2.499    u_core/u_eng/ib[4]
+                         LUT6 (Prop_lut6_I0_O)        0.295     2.794 f  u_core/u_eng/ok_d2_reg_srl2_i_8/O
+                         net (fo=3, unplaced)         0.467     3.261    u_core/u_eng/ok_d2_reg_srl2_i_8_n_0
+                         LUT4 (Prop_lut4_I2_O)        0.124     3.385 f  u_core/u_eng/act_raddr[7]_i_41/O
+                         net (fo=5, unplaced)         0.930     4.315    u_core/u_eng/act_raddr[7]_i_41_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.124     4.439 r  u_core/u_eng/act_raddr[3]_i_21/O
+                         net (fo=4, unplaced)         0.443     4.882    u_core/u_eng/act_raddr[3]_i_21_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.124     5.006 r  u_core/u_eng/act_raddr[3]_i_14/O
+                         net (fo=1, unplaced)         0.639     5.645    u_core/u_eng/act_raddr[3]_i_14_n_0
+                         CARRY4 (Prop_carry4_DI[1]_O[2])
+                                                      0.566     6.211 r  u_core/u_eng/act_raddr_reg[3]_i_11/O[2]
+                         net (fo=7, unplaced)         0.940     7.151    u_core/u_eng/yy[2]
+                         LUT6 (Prop_lut6_I1_O)        0.301     7.452 r  u_core/u_eng/act_raddr[11]_i_13/O
+                         net (fo=4, unplaced)         0.473     7.925    u_core/u_eng/act_raddr[11]_i_13_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.116     8.041 r  u_core/u_eng/act_raddr[7]_i_12/O
+                         net (fo=2, unplaced)         0.460     8.501    u_core/u_eng/act_raddr[7]_i_12_n_0
+                         LUT3 (Prop_lut3_I2_O)        0.124     8.625 r  u_core/u_eng/act_raddr[7]_i_4/O
+                         net (fo=2, unplaced)         0.650     9.275    u_core/u_eng/act_raddr[7]_i_4_n_0
+                         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     9.795 r  u_core/u_eng/act_raddr_reg[7]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     9.795    u_core/u_eng/act_raddr_reg[7]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     9.912 r  u_core/u_eng/act_raddr_reg[11]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     9.912    u_core/u_eng/act_raddr_reg[11]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.337    10.249 r  u_core/u_eng/act_raddr_reg[14]_i_1/O[1]
+                         net (fo=1, unplaced)         0.000    10.249    u_core/u_eng/act_raddr0[13]
+                         FDRE                                         r  u_core/u_eng/act_raddr_reg[13]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)      10.000    10.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.924    10.924    <hidden>
+                         clock pessimism              0.000    10.924    <hidden>
+                         clock uncertainty           -0.035    10.889    <hidden>
+                         FDRE (Setup_fdre_C_D)        0.109    10.998    u_core/u_eng/act_raddr_reg[13]
+  -------------------------------------------------------------------
+                         required time                         10.998    <hidden>
+                         arrival time                         -10.249    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.749    <hidden>
+
+Slack (MET) :             0.830ns  (required time - arrival time)
+  Source:                 u_core/u_eng/i_ib_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_core/u_eng/act_raddr_reg[14]/D
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             aclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (aclk rise@10.000ns - aclk rise@0.000ns)
+  Data Path Delay:        9.195ns  (logic 3.185ns (34.638%)  route 6.010ns (65.362%))
+  Logic Levels:           11  (CARRY4=4 LUT3=1 LUT4=1 LUT5=3 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.973     0.973    <hidden>
+                         FDRE                         0.000     0.973 r  u_core/u_eng/i_ib_reg[4]/C
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  u_core/u_eng/i_ib_reg[4]/Q
+                         net (fo=10, unplaced)        1.008     2.499    u_core/u_eng/ib[4]
+                         LUT6 (Prop_lut6_I0_O)        0.295     2.794 f  u_core/u_eng/ok_d2_reg_srl2_i_8/O
+                         net (fo=3, unplaced)         0.467     3.261    u_core/u_eng/ok_d2_reg_srl2_i_8_n_0
+                         LUT4 (Prop_lut4_I2_O)        0.124     3.385 f  u_core/u_eng/act_raddr[7]_i_41/O
+                         net (fo=5, unplaced)         0.930     4.315    u_core/u_eng/act_raddr[7]_i_41_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.124     4.439 r  u_core/u_eng/act_raddr[3]_i_21/O
+                         net (fo=4, unplaced)         0.443     4.882    u_core/u_eng/act_raddr[3]_i_21_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.124     5.006 r  u_core/u_eng/act_raddr[3]_i_14/O
+                         net (fo=1, unplaced)         0.639     5.645    u_core/u_eng/act_raddr[3]_i_14_n_0
+                         CARRY4 (Prop_carry4_DI[1]_O[2])
+                                                      0.566     6.211 r  u_core/u_eng/act_raddr_reg[3]_i_11/O[2]
+                         net (fo=7, unplaced)         0.940     7.151    u_core/u_eng/yy[2]
+                         LUT6 (Prop_lut6_I1_O)        0.301     7.452 r  u_core/u_eng/act_raddr[11]_i_13/O
+                         net (fo=4, unplaced)         0.473     7.925    u_core/u_eng/act_raddr[11]_i_13_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.116     8.041 r  u_core/u_eng/act_raddr[7]_i_12/O
+                         net (fo=2, unplaced)         0.460     8.501    u_core/u_eng/act_raddr[7]_i_12_n_0
+                         LUT3 (Prop_lut3_I2_O)        0.124     8.625 r  u_core/u_eng/act_raddr[7]_i_4/O
+                         net (fo=2, unplaced)         0.650     9.275    u_core/u_eng/act_raddr[7]_i_4_n_0
+                         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     9.795 r  u_core/u_eng/act_raddr_reg[7]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     9.795    u_core/u_eng/act_raddr_reg[7]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     9.912 r  u_core/u_eng/act_raddr_reg[11]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     9.912    u_core/u_eng/act_raddr_reg[11]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.256    10.168 r  u_core/u_eng/act_raddr_reg[14]_i_1/O[2]
+                         net (fo=1, unplaced)         0.000    10.168    u_core/u_eng/act_raddr0[14]
+                         FDRE                                         r  u_core/u_eng/act_raddr_reg[14]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)      10.000    10.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.924    10.924    <hidden>
+                         clock pessimism              0.000    10.924    <hidden>
+                         clock uncertainty           -0.035    10.889    <hidden>
+                         FDRE (Setup_fdre_C_D)        0.109    10.998    u_core/u_eng/act_raddr_reg[14]
+  -------------------------------------------------------------------
+                         required time                         10.998    <hidden>
+                         arrival time                         -10.168    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.830    <hidden>
+
+Slack (MET) :             0.854ns  (required time - arrival time)
+  Source:                 u_core/u_eng/i_ib_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_core/u_eng/act_raddr_reg[12]/D
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             aclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (aclk rise@10.000ns - aclk rise@0.000ns)
+  Data Path Delay:        9.171ns  (logic 3.161ns (34.467%)  route 6.010ns (65.533%))
+  Logic Levels:           11  (CARRY4=4 LUT3=1 LUT4=1 LUT5=3 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.973     0.973    <hidden>
+                         FDRE                         0.000     0.973 r  u_core/u_eng/i_ib_reg[4]/C
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  u_core/u_eng/i_ib_reg[4]/Q
+                         net (fo=10, unplaced)        1.008     2.499    u_core/u_eng/ib[4]
+                         LUT6 (Prop_lut6_I0_O)        0.295     2.794 f  u_core/u_eng/ok_d2_reg_srl2_i_8/O
+                         net (fo=3, unplaced)         0.467     3.261    u_core/u_eng/ok_d2_reg_srl2_i_8_n_0
+                         LUT4 (Prop_lut4_I2_O)        0.124     3.385 f  u_core/u_eng/act_raddr[7]_i_41/O
+                         net (fo=5, unplaced)         0.930     4.315    u_core/u_eng/act_raddr[7]_i_41_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.124     4.439 r  u_core/u_eng/act_raddr[3]_i_21/O
+                         net (fo=4, unplaced)         0.443     4.882    u_core/u_eng/act_raddr[3]_i_21_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.124     5.006 r  u_core/u_eng/act_raddr[3]_i_14/O
+                         net (fo=1, unplaced)         0.639     5.645    u_core/u_eng/act_raddr[3]_i_14_n_0
+                         CARRY4 (Prop_carry4_DI[1]_O[2])
+                                                      0.566     6.211 r  u_core/u_eng/act_raddr_reg[3]_i_11/O[2]
+                         net (fo=7, unplaced)         0.940     7.151    u_core/u_eng/yy[2]
+                         LUT6 (Prop_lut6_I1_O)        0.301     7.452 r  u_core/u_eng/act_raddr[11]_i_13/O
+                         net (fo=4, unplaced)         0.473     7.925    u_core/u_eng/act_raddr[11]_i_13_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.116     8.041 r  u_core/u_eng/act_raddr[7]_i_12/O
+                         net (fo=2, unplaced)         0.460     8.501    u_core/u_eng/act_raddr[7]_i_12_n_0
+                         LUT3 (Prop_lut3_I2_O)        0.124     8.625 r  u_core/u_eng/act_raddr[7]_i_4/O
+                         net (fo=2, unplaced)         0.650     9.275    u_core/u_eng/act_raddr[7]_i_4_n_0
+                         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     9.795 r  u_core/u_eng/act_raddr_reg[7]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     9.795    u_core/u_eng/act_raddr_reg[7]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     9.912 r  u_core/u_eng/act_raddr_reg[11]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     9.912    u_core/u_eng/act_raddr_reg[11]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.232    10.144 r  u_core/u_eng/act_raddr_reg[14]_i_1/O[0]
+                         net (fo=1, unplaced)         0.000    10.144    u_core/u_eng/act_raddr0[12]
+                         FDRE                                         r  u_core/u_eng/act_raddr_reg[12]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)      10.000    10.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.924    10.924    <hidden>
+                         clock pessimism              0.000    10.924    <hidden>
+                         clock uncertainty           -0.035    10.889    <hidden>
+                         FDRE (Setup_fdre_C_D)        0.109    10.998    u_core/u_eng/act_raddr_reg[12]
+  -------------------------------------------------------------------
+                         required time                         10.998    <hidden>
+                         arrival time                         -10.144    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.854    <hidden>
+
+Slack (MET) :             0.866ns  (required time - arrival time)
+  Source:                 u_core/u_eng/i_ib_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_core/u_eng/act_raddr_reg[9]/D
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             aclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (aclk rise@10.000ns - aclk rise@0.000ns)
+  Data Path Delay:        9.159ns  (logic 3.149ns (34.381%)  route 6.010ns (65.619%))
+  Logic Levels:           10  (CARRY4=3 LUT3=1 LUT4=1 LUT5=3 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.973     0.973    <hidden>
+                         FDRE                         0.000     0.973 r  u_core/u_eng/i_ib_reg[4]/C
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  u_core/u_eng/i_ib_reg[4]/Q
+                         net (fo=10, unplaced)        1.008     2.499    u_core/u_eng/ib[4]
+                         LUT6 (Prop_lut6_I0_O)        0.295     2.794 f  u_core/u_eng/ok_d2_reg_srl2_i_8/O
+                         net (fo=3, unplaced)         0.467     3.261    u_core/u_eng/ok_d2_reg_srl2_i_8_n_0
+                         LUT4 (Prop_lut4_I2_O)        0.124     3.385 f  u_core/u_eng/act_raddr[7]_i_41/O
+                         net (fo=5, unplaced)         0.930     4.315    u_core/u_eng/act_raddr[7]_i_41_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.124     4.439 r  u_core/u_eng/act_raddr[3]_i_21/O
+                         net (fo=4, unplaced)         0.443     4.882    u_core/u_eng/act_raddr[3]_i_21_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.124     5.006 r  u_core/u_eng/act_raddr[3]_i_14/O
+                         net (fo=1, unplaced)         0.639     5.645    u_core/u_eng/act_raddr[3]_i_14_n_0
+                         CARRY4 (Prop_carry4_DI[1]_O[2])
+                                                      0.566     6.211 r  u_core/u_eng/act_raddr_reg[3]_i_11/O[2]
+                         net (fo=7, unplaced)         0.940     7.151    u_core/u_eng/yy[2]
+                         LUT6 (Prop_lut6_I1_O)        0.301     7.452 r  u_core/u_eng/act_raddr[11]_i_13/O
+                         net (fo=4, unplaced)         0.473     7.925    u_core/u_eng/act_raddr[11]_i_13_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.116     8.041 r  u_core/u_eng/act_raddr[7]_i_12/O
+                         net (fo=2, unplaced)         0.460     8.501    u_core/u_eng/act_raddr[7]_i_12_n_0
+                         LUT3 (Prop_lut3_I2_O)        0.124     8.625 r  u_core/u_eng/act_raddr[7]_i_4/O
+                         net (fo=2, unplaced)         0.650     9.275    u_core/u_eng/act_raddr[7]_i_4_n_0
+                         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     9.795 r  u_core/u_eng/act_raddr_reg[7]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     9.795    u_core/u_eng/act_raddr_reg[7]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.337    10.132 r  u_core/u_eng/act_raddr_reg[11]_i_1/O[1]
+                         net (fo=1, unplaced)         0.000    10.132    u_core/u_eng/act_raddr0[9]
+                         FDRE                                         r  u_core/u_eng/act_raddr_reg[9]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)      10.000    10.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.924    10.924    <hidden>
+                         clock pessimism              0.000    10.924    <hidden>
+                         clock uncertainty           -0.035    10.889    <hidden>
+                         FDRE (Setup_fdre_C_D)        0.109    10.998    u_core/u_eng/act_raddr_reg[9]
+  -------------------------------------------------------------------
+                         required time                         10.998    <hidden>
+                         arrival time                         -10.132    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.866    <hidden>
+
+Slack (MET) :             0.872ns  (required time - arrival time)
+  Source:                 u_core/u_eng/i_ib_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_core/u_eng/act_raddr_reg[11]/D
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             aclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (aclk rise@10.000ns - aclk rise@0.000ns)
+  Data Path Delay:        9.153ns  (logic 3.143ns (34.338%)  route 6.010ns (65.662%))
+  Logic Levels:           10  (CARRY4=3 LUT3=1 LUT4=1 LUT5=3 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.973     0.973    <hidden>
+                         FDRE                         0.000     0.973 r  u_core/u_eng/i_ib_reg[4]/C
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  u_core/u_eng/i_ib_reg[4]/Q
+                         net (fo=10, unplaced)        1.008     2.499    u_core/u_eng/ib[4]
+                         LUT6 (Prop_lut6_I0_O)        0.295     2.794 f  u_core/u_eng/ok_d2_reg_srl2_i_8/O
+                         net (fo=3, unplaced)         0.467     3.261    u_core/u_eng/ok_d2_reg_srl2_i_8_n_0
+                         LUT4 (Prop_lut4_I2_O)        0.124     3.385 f  u_core/u_eng/act_raddr[7]_i_41/O
+                         net (fo=5, unplaced)         0.930     4.315    u_core/u_eng/act_raddr[7]_i_41_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.124     4.439 r  u_core/u_eng/act_raddr[3]_i_21/O
+                         net (fo=4, unplaced)         0.443     4.882    u_core/u_eng/act_raddr[3]_i_21_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.124     5.006 r  u_core/u_eng/act_raddr[3]_i_14/O
+                         net (fo=1, unplaced)         0.639     5.645    u_core/u_eng/act_raddr[3]_i_14_n_0
+                         CARRY4 (Prop_carry4_DI[1]_O[2])
+                                                      0.566     6.211 r  u_core/u_eng/act_raddr_reg[3]_i_11/O[2]
+                         net (fo=7, unplaced)         0.940     7.151    u_core/u_eng/yy[2]
+                         LUT6 (Prop_lut6_I1_O)        0.301     7.452 r  u_core/u_eng/act_raddr[11]_i_13/O
+                         net (fo=4, unplaced)         0.473     7.925    u_core/u_eng/act_raddr[11]_i_13_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.116     8.041 r  u_core/u_eng/act_raddr[7]_i_12/O
+                         net (fo=2, unplaced)         0.460     8.501    u_core/u_eng/act_raddr[7]_i_12_n_0
+                         LUT3 (Prop_lut3_I2_O)        0.124     8.625 r  u_core/u_eng/act_raddr[7]_i_4/O
+                         net (fo=2, unplaced)         0.650     9.275    u_core/u_eng/act_raddr[7]_i_4_n_0
+                         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     9.795 r  u_core/u_eng/act_raddr_reg[7]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     9.795    u_core/u_eng/act_raddr_reg[7]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.331    10.126 r  u_core/u_eng/act_raddr_reg[11]_i_1/O[3]
+                         net (fo=1, unplaced)         0.000    10.126    u_core/u_eng/act_raddr0[11]
+                         FDRE                                         r  u_core/u_eng/act_raddr_reg[11]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)      10.000    10.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.924    10.924    <hidden>
+                         clock pessimism              0.000    10.924    <hidden>
+                         clock uncertainty           -0.035    10.889    <hidden>
+                         FDRE (Setup_fdre_C_D)        0.109    10.998    u_core/u_eng/act_raddr_reg[11]
+  -------------------------------------------------------------------
+                         required time                         10.998    <hidden>
+                         arrival time                         -10.126    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.872    <hidden>
+
+Slack (MET) :             0.888ns  (required time - arrival time)
+  Source:                 u_core/u_eng/i_ib_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_core/u_eng/ok_d2_reg_srl2/D
+                            (rising edge-triggered cell SRL16E clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             aclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (aclk rise@10.000ns - aclk rise@0.000ns)
+  Data Path Delay:        8.984ns  (logic 3.581ns (39.860%)  route 5.403ns (60.140%))
+  Logic Levels:           11  (CARRY4=4 LUT4=2 LUT5=4 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.973     0.973    <hidden>
+                         FDRE                         0.000     0.973 r  u_core/u_eng/i_ib_reg[4]/C
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  u_core/u_eng/i_ib_reg[4]/Q
+                         net (fo=10, unplaced)        1.008     2.499    u_core/u_eng/ib[4]
+                         LUT6 (Prop_lut6_I0_O)        0.295     2.794 f  u_core/u_eng/ok_d2_reg_srl2_i_8/O
+                         net (fo=3, unplaced)         0.467     3.261    u_core/u_eng/ok_d2_reg_srl2_i_8_n_0
+                         LUT4 (Prop_lut4_I2_O)        0.124     3.385 f  u_core/u_eng/act_raddr[7]_i_41/O
+                         net (fo=5, unplaced)         0.930     4.315    u_core/u_eng/act_raddr[7]_i_41_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.124     4.439 r  u_core/u_eng/act_raddr[3]_i_21/O
+                         net (fo=4, unplaced)         0.443     4.882    u_core/u_eng/act_raddr[3]_i_21_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.124     5.006 r  u_core/u_eng/act_raddr[3]_i_14/O
+                         net (fo=1, unplaced)         0.639     5.645    u_core/u_eng/act_raddr[3]_i_14_n_0
+                         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     6.165 r  u_core/u_eng/act_raddr_reg[3]_i_11/CO[3]
+                         net (fo=1, unplaced)         0.009     6.174    u_core/u_eng/act_raddr_reg[3]_i_11_n_0
+                         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.337     6.511 f  u_core/u_eng/act_raddr_reg[14]_i_13/O[1]
+                         net (fo=7, unplaced)         0.646     7.157    u_core/u_eng/yy[5]
+                         LUT5 (Prop_lut5_I0_O)        0.335     7.492 r  u_core/u_eng/ok_d2_reg_srl2_i_43/O
+                         net (fo=1, unplaced)         0.000     7.492    u_core/u_eng/ok_d2_reg_srl2_i_43_n_0
+                         CARRY4 (Prop_carry4_DI[2]_CO[3])
+                                                      0.432     7.924 r  u_core/u_eng/ok_d2_reg_srl2_i_32/CO[3]
+                         net (fo=1, unplaced)         0.009     7.933    u_core/u_eng/ok_d2_reg_srl2_i_32_n_0
+                         CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.281     8.214 r  u_core/u_eng/ok_d2_reg_srl2_i_18/CO[0]
+                         net (fo=1, unplaced)         0.470     8.684    u_core/u_eng/in_ok1
+                         LUT4 (Prop_lut4_I0_O)        0.367     9.051 f  u_core/u_eng/ok_d2_reg_srl2_i_5/O
+                         net (fo=1, unplaced)         0.449     9.500    u_core/u_eng/ok_d2_reg_srl2_i_5_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.124     9.624 r  u_core/u_eng/ok_d2_reg_srl2_i_1/O
+                         net (fo=1, unplaced)         0.333     9.957    u_core/u_eng/in_ok
+                         SRL16E                                       r  u_core/u_eng/ok_d2_reg_srl2/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)      10.000    10.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.924    10.924    <hidden>
+                         clock pessimism              0.000    10.924    <hidden>
+                         clock uncertainty           -0.035    10.889    <hidden>
+                         SRL16E (Setup_srl16e_CLK_D)
+                                                     -0.044    10.845    u_core/u_eng/ok_d2_reg_srl2
+  -------------------------------------------------------------------
+                         required time                         10.845    <hidden>
+                         arrival time                          -9.957    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.888    <hidden>
+
+Slack (MET) :             0.947ns  (required time - arrival time)
+  Source:                 u_core/u_eng/i_ib_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_core/u_eng/act_raddr_reg[10]/D
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             aclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (aclk rise@10.000ns - aclk rise@0.000ns)
+  Data Path Delay:        9.078ns  (logic 3.068ns (33.796%)  route 6.010ns (66.204%))
+  Logic Levels:           10  (CARRY4=3 LUT3=1 LUT4=1 LUT5=3 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.973     0.973    <hidden>
+                         FDRE                         0.000     0.973 r  u_core/u_eng/i_ib_reg[4]/C
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  u_core/u_eng/i_ib_reg[4]/Q
+                         net (fo=10, unplaced)        1.008     2.499    u_core/u_eng/ib[4]
+                         LUT6 (Prop_lut6_I0_O)        0.295     2.794 f  u_core/u_eng/ok_d2_reg_srl2_i_8/O
+                         net (fo=3, unplaced)         0.467     3.261    u_core/u_eng/ok_d2_reg_srl2_i_8_n_0
+                         LUT4 (Prop_lut4_I2_O)        0.124     3.385 f  u_core/u_eng/act_raddr[7]_i_41/O
+                         net (fo=5, unplaced)         0.930     4.315    u_core/u_eng/act_raddr[7]_i_41_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.124     4.439 r  u_core/u_eng/act_raddr[3]_i_21/O
+                         net (fo=4, unplaced)         0.443     4.882    u_core/u_eng/act_raddr[3]_i_21_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.124     5.006 r  u_core/u_eng/act_raddr[3]_i_14/O
+                         net (fo=1, unplaced)         0.639     5.645    u_core/u_eng/act_raddr[3]_i_14_n_0
+                         CARRY4 (Prop_carry4_DI[1]_O[2])
+                                                      0.566     6.211 r  u_core/u_eng/act_raddr_reg[3]_i_11/O[2]
+                         net (fo=7, unplaced)         0.940     7.151    u_core/u_eng/yy[2]
+                         LUT6 (Prop_lut6_I1_O)        0.301     7.452 r  u_core/u_eng/act_raddr[11]_i_13/O
+                         net (fo=4, unplaced)         0.473     7.925    u_core/u_eng/act_raddr[11]_i_13_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.116     8.041 r  u_core/u_eng/act_raddr[7]_i_12/O
+                         net (fo=2, unplaced)         0.460     8.501    u_core/u_eng/act_raddr[7]_i_12_n_0
+                         LUT3 (Prop_lut3_I2_O)        0.124     8.625 r  u_core/u_eng/act_raddr[7]_i_4/O
+                         net (fo=2, unplaced)         0.650     9.275    u_core/u_eng/act_raddr[7]_i_4_n_0
+                         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     9.795 r  u_core/u_eng/act_raddr_reg[7]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     9.795    u_core/u_eng/act_raddr_reg[7]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.256    10.051 r  u_core/u_eng/act_raddr_reg[11]_i_1/O[2]
+                         net (fo=1, unplaced)         0.000    10.051    u_core/u_eng/act_raddr0[10]
+                         FDRE                                         r  u_core/u_eng/act_raddr_reg[10]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)      10.000    10.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.924    10.924    <hidden>
+                         clock pessimism              0.000    10.924    <hidden>
+                         clock uncertainty           -0.035    10.889    <hidden>
+                         FDRE (Setup_fdre_C_D)        0.109    10.998    u_core/u_eng/act_raddr_reg[10]
+  -------------------------------------------------------------------
+                         required time                         10.998    <hidden>
+                         arrival time                         -10.051    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.947    <hidden>
+
+Slack (MET) :             0.971ns  (required time - arrival time)
+  Source:                 u_core/u_eng/i_ib_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_core/u_eng/act_raddr_reg[8]/D
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             aclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (aclk rise@10.000ns - aclk rise@0.000ns)
+  Data Path Delay:        9.054ns  (logic 3.044ns (33.621%)  route 6.010ns (66.380%))
+  Logic Levels:           10  (CARRY4=3 LUT3=1 LUT4=1 LUT5=3 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.973     0.973    <hidden>
+                         FDRE                         0.000     0.973 r  u_core/u_eng/i_ib_reg[4]/C
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  u_core/u_eng/i_ib_reg[4]/Q
+                         net (fo=10, unplaced)        1.008     2.499    u_core/u_eng/ib[4]
+                         LUT6 (Prop_lut6_I0_O)        0.295     2.794 f  u_core/u_eng/ok_d2_reg_srl2_i_8/O
+                         net (fo=3, unplaced)         0.467     3.261    u_core/u_eng/ok_d2_reg_srl2_i_8_n_0
+                         LUT4 (Prop_lut4_I2_O)        0.124     3.385 f  u_core/u_eng/act_raddr[7]_i_41/O
+                         net (fo=5, unplaced)         0.930     4.315    u_core/u_eng/act_raddr[7]_i_41_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.124     4.439 r  u_core/u_eng/act_raddr[3]_i_21/O
+                         net (fo=4, unplaced)         0.443     4.882    u_core/u_eng/act_raddr[3]_i_21_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.124     5.006 r  u_core/u_eng/act_raddr[3]_i_14/O
+                         net (fo=1, unplaced)         0.639     5.645    u_core/u_eng/act_raddr[3]_i_14_n_0
+                         CARRY4 (Prop_carry4_DI[1]_O[2])
+                                                      0.566     6.211 r  u_core/u_eng/act_raddr_reg[3]_i_11/O[2]
+                         net (fo=7, unplaced)         0.940     7.151    u_core/u_eng/yy[2]
+                         LUT6 (Prop_lut6_I1_O)        0.301     7.452 r  u_core/u_eng/act_raddr[11]_i_13/O
+                         net (fo=4, unplaced)         0.473     7.925    u_core/u_eng/act_raddr[11]_i_13_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.116     8.041 r  u_core/u_eng/act_raddr[7]_i_12/O
+                         net (fo=2, unplaced)         0.460     8.501    u_core/u_eng/act_raddr[7]_i_12_n_0
+                         LUT3 (Prop_lut3_I2_O)        0.124     8.625 r  u_core/u_eng/act_raddr[7]_i_4/O
+                         net (fo=2, unplaced)         0.650     9.275    u_core/u_eng/act_raddr[7]_i_4_n_0
+                         CARRY4 (Prop_carry4_DI[1]_CO[3])
+                                                      0.520     9.795 r  u_core/u_eng/act_raddr_reg[7]_i_1/CO[3]
+                         net (fo=1, unplaced)         0.000     9.795    u_core/u_eng/act_raddr_reg[7]_i_1_n_0
+                         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.232    10.027 r  u_core/u_eng/act_raddr_reg[11]_i_1/O[0]
+                         net (fo=1, unplaced)         0.000    10.027    u_core/u_eng/act_raddr0[8]
+                         FDRE                                         r  u_core/u_eng/act_raddr_reg[8]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)      10.000    10.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.924    10.924    <hidden>
+                         clock pessimism              0.000    10.924    <hidden>
+                         clock uncertainty           -0.035    10.889    <hidden>
+                         FDRE (Setup_fdre_C_D)        0.109    10.998    u_core/u_eng/act_raddr_reg[8]
+  -------------------------------------------------------------------
+                         required time                         10.998    <hidden>
+                         arrival time                         -10.027    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.971    <hidden>
+
+Slack (MET) :             1.094ns  (required time - arrival time)
+  Source:                 u_core/u_eng/i_ib_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_core/u_eng/act_raddr_reg[7]/D
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             aclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (aclk rise@10.000ns - aclk rise@0.000ns)
+  Data Path Delay:        8.931ns  (logic 2.921ns (32.706%)  route 6.010ns (67.294%))
+  Logic Levels:           9  (CARRY4=2 LUT3=1 LUT4=1 LUT5=3 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.973     0.973    <hidden>
+                         FDRE                         0.000     0.973 r  u_core/u_eng/i_ib_reg[4]/C
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  u_core/u_eng/i_ib_reg[4]/Q
+                         net (fo=10, unplaced)        1.008     2.499    u_core/u_eng/ib[4]
+                         LUT6 (Prop_lut6_I0_O)        0.295     2.794 f  u_core/u_eng/ok_d2_reg_srl2_i_8/O
+                         net (fo=3, unplaced)         0.467     3.261    u_core/u_eng/ok_d2_reg_srl2_i_8_n_0
+                         LUT4 (Prop_lut4_I2_O)        0.124     3.385 f  u_core/u_eng/act_raddr[7]_i_41/O
+                         net (fo=5, unplaced)         0.930     4.315    u_core/u_eng/act_raddr[7]_i_41_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.124     4.439 r  u_core/u_eng/act_raddr[3]_i_21/O
+                         net (fo=4, unplaced)         0.443     4.882    u_core/u_eng/act_raddr[3]_i_21_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.124     5.006 r  u_core/u_eng/act_raddr[3]_i_14/O
+                         net (fo=1, unplaced)         0.639     5.645    u_core/u_eng/act_raddr[3]_i_14_n_0
+                         CARRY4 (Prop_carry4_DI[1]_O[2])
+                                                      0.566     6.211 r  u_core/u_eng/act_raddr_reg[3]_i_11/O[2]
+                         net (fo=7, unplaced)         0.940     7.151    u_core/u_eng/yy[2]
+                         LUT6 (Prop_lut6_I1_O)        0.301     7.452 r  u_core/u_eng/act_raddr[11]_i_13/O
+                         net (fo=4, unplaced)         0.473     7.925    u_core/u_eng/act_raddr[11]_i_13_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.116     8.041 r  u_core/u_eng/act_raddr[7]_i_12/O
+                         net (fo=2, unplaced)         0.460     8.501    u_core/u_eng/act_raddr[7]_i_12_n_0
+                         LUT3 (Prop_lut3_I2_O)        0.124     8.625 r  u_core/u_eng/act_raddr[7]_i_4/O
+                         net (fo=2, unplaced)         0.650     9.275    u_core/u_eng/act_raddr[7]_i_4_n_0
+                         CARRY4 (Prop_carry4_DI[1]_O[3])
+                                                      0.629     9.904 r  u_core/u_eng/act_raddr_reg[7]_i_1/O[3]
+                         net (fo=1, unplaced)         0.000     9.904    u_core/u_eng/act_raddr0[7]
+                         FDRE                                         r  u_core/u_eng/act_raddr_reg[7]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)      10.000    10.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.924    10.924    <hidden>
+                         clock pessimism              0.000    10.924    <hidden>
+                         clock uncertainty           -0.035    10.889    <hidden>
+                         FDRE (Setup_fdre_C_D)        0.109    10.998    u_core/u_eng/act_raddr_reg[7]
+  -------------------------------------------------------------------
+                         required time                         10.998    <hidden>
+                         arrival time                          -9.904    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  1.094    <hidden>
+
+Slack (MET) :             1.157ns  (required time - arrival time)
+  Source:                 u_core/u_eng/i_ib_reg[4]/C
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_core/u_eng/act_raddr_reg[6]/D
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             aclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (aclk rise@10.000ns - aclk rise@0.000ns)
+  Data Path Delay:        8.868ns  (logic 2.858ns (32.228%)  route 6.010ns (67.772%))
+  Logic Levels:           9  (CARRY4=2 LUT3=1 LUT4=1 LUT5=3 LUT6=2)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.973     0.973    <hidden>
+                         FDRE                         0.000     0.973 r  u_core/u_eng/i_ib_reg[4]/C
+                         FDRE (Prop_fdre_C_Q)         0.518     1.491 f  u_core/u_eng/i_ib_reg[4]/Q
+                         net (fo=10, unplaced)        1.008     2.499    u_core/u_eng/ib[4]
+                         LUT6 (Prop_lut6_I0_O)        0.295     2.794 f  u_core/u_eng/ok_d2_reg_srl2_i_8/O
+                         net (fo=3, unplaced)         0.467     3.261    u_core/u_eng/ok_d2_reg_srl2_i_8_n_0
+                         LUT4 (Prop_lut4_I2_O)        0.124     3.385 f  u_core/u_eng/act_raddr[7]_i_41/O
+                         net (fo=5, unplaced)         0.930     4.315    u_core/u_eng/act_raddr[7]_i_41_n_0
+                         LUT5 (Prop_lut5_I2_O)        0.124     4.439 r  u_core/u_eng/act_raddr[3]_i_21/O
+                         net (fo=4, unplaced)         0.443     4.882    u_core/u_eng/act_raddr[3]_i_21_n_0
+                         LUT5 (Prop_lut5_I0_O)        0.124     5.006 r  u_core/u_eng/act_raddr[3]_i_14/O
+                         net (fo=1, unplaced)         0.639     5.645    u_core/u_eng/act_raddr[3]_i_14_n_0
+                         CARRY4 (Prop_carry4_DI[1]_O[2])
+                                                      0.566     6.211 r  u_core/u_eng/act_raddr_reg[3]_i_11/O[2]
+                         net (fo=7, unplaced)         0.940     7.151    u_core/u_eng/yy[2]
+                         LUT6 (Prop_lut6_I1_O)        0.301     7.452 r  u_core/u_eng/act_raddr[11]_i_13/O
+                         net (fo=4, unplaced)         0.473     7.925    u_core/u_eng/act_raddr[11]_i_13_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.116     8.041 r  u_core/u_eng/act_raddr[7]_i_12/O
+                         net (fo=2, unplaced)         0.460     8.501    u_core/u_eng/act_raddr[7]_i_12_n_0
+                         LUT3 (Prop_lut3_I2_O)        0.124     8.625 r  u_core/u_eng/act_raddr[7]_i_4/O
+                         net (fo=2, unplaced)         0.650     9.275    u_core/u_eng/act_raddr[7]_i_4_n_0
+                         CARRY4 (Prop_carry4_DI[1]_O[2])
+                                                      0.566     9.841 r  u_core/u_eng/act_raddr_reg[7]_i_1/O[2]
+                         net (fo=1, unplaced)         0.000     9.841    u_core/u_eng/act_raddr0[6]
+                         FDRE                                         r  u_core/u_eng/act_raddr_reg[6]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)      10.000    10.000 r  <hidden>
+                         propagated clock network latency
+                                                      0.924    10.924    <hidden>
+                         clock pessimism              0.000    10.924    <hidden>
+                         clock uncertainty           -0.035    10.889    <hidden>
+                         FDRE (Setup_fdre_C_D)        0.109    10.998    u_core/u_eng/act_raddr_reg[6]
+  -------------------------------------------------------------------
+                         required time                         10.998    <hidden>
+                         arrival time                          -9.841    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  1.157    <hidden>
+
+
+
+

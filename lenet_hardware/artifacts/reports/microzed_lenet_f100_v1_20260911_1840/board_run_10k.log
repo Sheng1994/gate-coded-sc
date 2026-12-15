@@ -1,0 +1,33 @@
+=== bundle
+upload model.bin
+upload labels.bin
+upload golden.bin
+upload images.bin
+upload driver
+sh /run/lst.sh; rc=$?; echo __SCNN_UART_DONE__:$rc
+drwxr-xr-x    2 root     root          4096 Jan  1 00:05 .
+drwxr-xr-x    9 root     root          4096 Jan  1 00:01 ..
+-rwxr-xr-x    1 root     root        494036 Jan  1 00:05 cpsnn_run_arm
+-rwxr-xr-x    1 root     root        260365 Jan  1 00:05 cpsnn_run_arm.gz
+-rwxr-xr-x    1 root     root        220000 Jan  1 00:02 golden.bin
+-rwxr-xr-x    1 root     root        154947 Jan  1 00:02 golden.bin.gz
+-rwxr-xr-x    1 root     root       7840000 Jan  1 00:05 images.bin
+-rwxr-xr-x    1 root     root       1602041 Jan  1 00:05 images.bin.gz
+-rwxr-xr-x    1 root     root         10000 Jan  1 00:02 labels.bin
+-rwxr-xr-x    1 root     root          4506 Jan  1 00:02 labels.bin.gz
+-rwxr-xr-x    1 root     root         57004 Jan  1 00:02 model.bin
+-rwxr-xr-x    1 root     root         36955 Jan  1 00:02 model.bin.gz
+1819b37e89723ca1def2f6951c690c133a513ff735662176e9fc24660c53c3ec  golden.bin
+6d87418db22cc8025d05968bec9bd5c3932904b23485740db143a061a2c9d161  images.bin
+ddeff807876a9661a1110d45c266c86239a3a1b7d37da0c3716a7a683c852ff5  labels.bin
+ea5fd142ab167ceb47e5cd9101989780d4cb6717d5e8d1a043702cba1e124862  model.bin
+4c5fcd4dab95e9471c57c089a4f83f72f0abd770afc55ef7b6ee639e2fb0a62b  cpsnn_run_arm
+__SCNN_UART_DONE__:0
+=== run
+sh /run/run_lenet.sh; rc=$?; echo __SCNN_UART_DONE__:$rc
+capability 0x4c4e3501 (LN5 v1)
+model: 14239 words in 2.8 ms
+10000 images: 415.6 ms wall (24060 img/s end to end)
+accelerator: 10000 images, 41446641 busy cycles = 41.4 us/img at 100 MHz (24127 img/s while busy)
+accuracy 9896/10000 = 98.96%   predictions differing from golden: 0   count vectors differing: 0
+__SCNN_UART_DONE__:0

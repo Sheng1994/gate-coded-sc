@@ -1,0 +1,11 @@
+Running as unit: pwr_int4.scope; invocation ID: 04b225d68015434fa8e1d18b608fc01b
+images 2/2  batch cycles 1549887 (774943 per image)  packet wait 153531 cycles  wall 1558085 cycles
+checked: layer words 22976 (0 bad)  OUT counts 20 (0 bad)  pred 0 bad
+PASS tb_vgg_top N=2
+wrote build/vls_int4/fixed.saif
+POWER | Total On-Chip Power (W)  | 1.044                     |
+POWER | Dynamic (W)              | 0.916                     |
+POWER | Device Static (W)        | 0.128                     |
+POWER 1.3 Confidence Level
+--- Unmatched simulation nets ---
+--- Unmatched design nets ---

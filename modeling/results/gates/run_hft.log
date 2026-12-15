@@ -1,0 +1,115 @@
+G-shr  synapses=203264  choices/synapse=16 (4.00 bits)  device=mps
+ep00 tau=1.000 train=0.2755 soft_acc=0.9581 hard_acc=0.5271 maxp=0.14 changed=[0.57 0.72] [10s]  L0: 0=0.15, |x|-1=0.09, 1-|x|=0.09, +1=0.07 | L1: -x=0.16, x=0.16, -ReLU(x)=0.14, -ReLU(-x)=0.11
+ep01 tau=0.607 train=0.0923 soft_acc=0.9691 hard_acc=0.3923 maxp=0.28 changed=[0.64 0.77] [21s]  L0: 0=0.15, |x|-1=0.09, 1-|x|=0.09, +1=0.07 | L1: x=0.15, -x=0.15, |x|-1=0.13, -ReLU(x)=0.12
+ep02 tau=0.368 train=0.0414 soft_acc=0.9700 hard_acc=0.8314 maxp=0.52 changed=[0.67 0.79] [32s]  L0: 0=0.14, |x|-1=0.09, 1-|x|=0.09, +1=0.07 | L1: -x=0.15, x=0.15, |x|-1=0.13, -ReLU(x)=0.12
+ep03 tau=0.224 train=0.0148 soft_acc=0.9750 hard_acc=0.9200 maxp=0.72 changed=[0.68 0.79] [43s]  L0: 0=0.14, |x|-1=0.09, 1-|x|=0.09, +1=0.07 | L1: -x=0.15, x=0.15, |x|-1=0.13, -ReLU(x)=0.12
+ep04 tau=0.136 train=0.0044 soft_acc=0.9749 hard_acc=0.9589 maxp=0.83 changed=[0.68 0.79] [54s]  L0: 0=0.14, |x|-1=0.09, 1-|x|=0.09, +1=0.07 | L1: -x=0.15, x=0.15, |x|-1=0.13, -ReLU(x)=0.12
+ep05 tau=0.082 train=0.0036 soft_acc=0.9751 hard_acc=0.9651 maxp=0.90 changed=[0.68 0.79] [65s]  L0: 0=0.14, |x|-1=0.09, 1-|x|=0.09, +1=0.07 | L1: -x=0.15, x=0.15, |x|-1=0.13, -ReLU(x)=0.12
+ep06 tau=0.050 train=0.0029 soft_acc=0.9736 hard_acc=0.9680 maxp=0.94 changed=[0.69 0.79] [77s]  L0: 0=0.14, |x|-1=0.09, 1-|x|=0.09, +1=0.07 | L1: -x=0.15, x=0.15, |x|-1=0.13, -ReLU(x)=0.12
+ep07 STE tau=0.050 train=0.0026 soft_acc=0.9744 hard_acc=0.9744 maxp=1.00 changed=[0.69 0.79] [89s]  L0: 0=0.14, |x|-1=0.09, 1-|x|=0.09, +1=0.07 | L1: -x=0.15, x=0.15, |x|-1=0.13, -ReLU(x)=0.12
+ep08 STE tau=0.050 train=0.0026 soft_acc=0.9752 hard_acc=0.9752 maxp=1.00 changed=[0.69 0.79] [96s]  L0: 0=0.14, |x|-1=0.09, 1-|x|=0.09, +1=0.07 | L1: -x=0.15, x=0.15, |x|-1=0.13, -ReLU(x)=0.12
+ep09 STE tau=0.050 train=0.0035 soft_acc=0.9740 hard_acc=0.9740 maxp=1.00 changed=[0.69 0.79] [103s]  L0: 0=0.14, |x|-1=0.09, 1-|x|=0.09, +1=0.07 | L1: -x=0.15, x=0.15, |x|-1=0.13, -ReLU(x)=0.12
+final hard (deployed) accuracy 0.9740   saved ./results/gates/mnist_Gshr_h256_s0_hft3_is0.3_lr0.02.json
+G-ind  synapses=203264  choices/synapse=16 (4.00 bits)  device=mps
+ep00 tau=1.000 train=0.2950 soft_acc=0.9562 hard_acc=0.4129 maxp=0.13 changed=[0.48 0.66] [7s]  L0: 0=0.27, (x-1)/2=0.12, (x+1)/2=0.12, (1-x)/2=0.12 | L1: x=0.25, -x=0.25, 0=0.12, (-x-1)/2=0.12
+ep01 tau=0.607 train=0.1086 soft_acc=0.9674 hard_acc=0.4079 maxp=0.23 changed=[0.54 0.71] [14s]  L0: 0=0.28, (x-1)/2=0.11, (-x-1)/2=0.11, (x+1)/2=0.11 | L1: x=0.25, -x=0.24, 0=0.22, (-x-1)/2=0.10
+ep02 tau=0.368 train=0.0553 soft_acc=0.9674 hard_acc=0.7026 maxp=0.42 changed=[0.58 0.73] [20s]  L0: 0=0.28, (x-1)/2=0.11, (-x-1)/2=0.11, (x+1)/2=0.11 | L1: 0=0.26, x=0.25, -x=0.24, (-x-1)/2=0.08
+ep03 tau=0.224 train=0.0231 soft_acc=0.9759 hard_acc=0.8905 maxp=0.60 changed=[0.59 0.73] [27s]  L0: 0=0.28, (x-1)/2=0.11, (-x-1)/2=0.11, (x+1)/2=0.11 | L1: 0=0.26, x=0.24, -x=0.23, (-x-1)/2=0.08
+ep04 tau=0.136 train=0.0111 soft_acc=0.9770 hard_acc=0.9404 maxp=0.74 changed=[0.59 0.73] [34s]  L0: 0=0.28, (x-1)/2=0.11, (-x-1)/2=0.11, (x+1)/2=0.11 | L1: 0=0.26, x=0.24, -x=0.23, (-x-1)/2=0.08
+ep05 tau=0.082 train=0.0084 soft_acc=0.9767 hard_acc=0.9634 maxp=0.84 changed=[0.59 0.73] [41s]  L0: 0=0.28, (x-1)/2=0.11, (-x-1)/2=0.11, (x+1)/2=0.11 | L1: 0=0.26, x=0.24, -x=0.23, (-x-1)/2=0.08
+ep06 tau=0.050 train=0.0089 soft_acc=0.9765 hard_acc=0.9693 maxp=0.90 changed=[0.59 0.73] [50s]  L0: 0=0.28, (x-1)/2=0.11, (-x-1)/2=0.11, (x+1)/2=0.11 | L1: 0=0.26, x=0.24, -x=0.23, (-x-1)/2=0.08
+ep07 STE tau=0.050 train=0.0072 soft_acc=0.9767 hard_acc=0.9767 maxp=1.00 changed=[0.59 0.73] [60s]  L0: 0=0.27, (x-1)/2=0.11, (-x-1)/2=0.11, (x+1)/2=0.11 | L1: 0=0.26, x=0.24, -x=0.23, (-x-1)/2=0.08
+ep08 STE tau=0.050 train=0.0071 soft_acc=0.9768 hard_acc=0.9768 maxp=1.00 changed=[0.59 0.73] [70s]  L0: 0=0.27, (x-1)/2=0.11, (-x-1)/2=0.11, (x+1)/2=0.11 | L1: 0=0.26, x=0.24, -x=0.23, (-x-1)/2=0.08
+ep09 STE tau=0.050 train=0.0077 soft_acc=0.9760 hard_acc=0.9760 maxp=1.00 changed=[0.59 0.73] [79s]  L0: 0=0.27, (x-1)/2=0.11, (-x-1)/2=0.11, (x+1)/2=0.11 | L1: 0=0.26, x=0.24, -x=0.23, (-x-1)/2=0.08
+final hard (deployed) accuracy 0.9760   saved ./results/gates/mnist_Gind_h256_s0_hft3_is0.3_lr0.02.json
+G-mix  synapses=203264  choices/synapse=32 (5.00 bits)  device=mps
+ep00 tau=1.000 train=0.2829 soft_acc=0.9464 hard_acc=0.4055 maxp=0.08 changed=[0.57 0.76] [12s]  L0: 0=0.19, |x|-1=0.07, 1-|x|=0.07, +1=0.07 | L1: x=0.19, -x=0.18, -ReLU(x)=0.11, -ReLU(-x)=0.11
+ep01 tau=0.607 train=0.0956 soft_acc=0.9676 hard_acc=0.4689 maxp=0.18 changed=[0.64 0.81] [23s]  L0: 0=0.20, |x|-1=0.08, 1-|x|=0.07, +1=0.07 | L1: x=0.19, -x=0.18, 0=0.11, -ReLU(x)=0.10
+ep02 tau=0.368 train=0.0438 soft_acc=0.9691 hard_acc=0.8768 maxp=0.40 changed=[0.68 0.84] [34s]  L0: 0=0.19, |x|-1=0.07, 1-|x|=0.07, +1=0.06 | L1: x=0.19, -x=0.19, 0=0.14, |x|-1=0.11
+ep03 tau=0.224 train=0.0145 soft_acc=0.9741 hard_acc=0.8868 maxp=0.62 changed=[0.69 0.85] [44s]  L0: 0=0.19, |x|-1=0.07, 1-|x|=0.07, -1=0.06 | L1: x=0.19, -x=0.19, 0=0.14, |x|-1=0.11
+ep04 tau=0.136 train=0.0047 soft_acc=0.9758 hard_acc=0.9506 maxp=0.77 changed=[0.69 0.85] [53s]  L0: 0=0.19, 1-|x|=0.07, |x|-1=0.07, -1=0.06 | L1: -x=0.19, x=0.19, 0=0.14, |x|-1=0.11
+ep05 tau=0.082 train=0.0033 soft_acc=0.9750 hard_acc=0.9644 maxp=0.86 changed=[0.70 0.85] [63s]  L0: 0=0.19, 1-|x|=0.07, |x|-1=0.07, -1=0.06 | L1: x=0.19, -x=0.19, 0=0.14, |x|-1=0.11
+ep06 tau=0.050 train=0.0026 soft_acc=0.9748 hard_acc=0.9702 maxp=0.91 changed=[0.70 0.85] [72s]  L0: 0=0.19, 1-|x|=0.07, |x|-1=0.07, -1=0.06 | L1: -x=0.19, x=0.19, 0=0.14, |x|-1=0.11
+ep07 STE tau=0.050 train=0.0023 soft_acc=0.9761 hard_acc=0.9761 maxp=1.00 changed=[0.70 0.85] [86s]  L0: 0=0.19, 1-|x|=0.07, |x|-1=0.07, -1=0.06 | L1: -x=0.19, x=0.19, 0=0.14, |x|-1=0.11
+ep08 STE tau=0.050 train=0.0032 soft_acc=0.9752 hard_acc=0.9752 maxp=1.00 changed=[0.70 0.85] [102s]  L0: 0=0.19, 1-|x|=0.07, |x|-1=0.07, -1=0.06 | L1: -x=0.19, x=0.19, 0=0.14, |x|-1=0.11
+ep09 STE tau=0.050 train=0.0030 soft_acc=0.9749 hard_acc=0.9749 maxp=1.00 changed=[0.70 0.85] [118s]  L0: 0=0.19, 1-|x|=0.07, |x|-1=0.07, -1=0.06 | L1: -x=0.19, x=0.19, 0=0.14, |x|-1=0.11
+final hard (deployed) accuracy 0.9749   saved ./results/gates/mnist_Gmix_h256_s0_hft3_is0.3_lr0.02.json
+G-shr  synapses=203264  choices/synapse=16 (4.00 bits)  device=mps
+ep00 tau=1.000 train=0.5140 soft_acc=0.9114 hard_acc=0.8765 maxp=1.00 changed=[0.00 0.80] [8s]  L0: 0=0.13, 1-ReLU(x)=0.06, ReLU(-x)-1=0.06, -x=0.06 | L1: -x=0.19, x=0.19, 0=0.11, 1-|x|=0.10
+ep01 tau=0.607 train=0.2937 soft_acc=0.9227 hard_acc=0.8900 maxp=1.00 changed=[0.00 0.85] [15s]  L0: 0=0.13, 1-ReLU(x)=0.06, ReLU(-x)-1=0.06, -x=0.06 | L1: x=0.17, 0=0.16, -x=0.16, |x|-1=0.12
+ep02 tau=0.368 train=0.2693 soft_acc=0.9222 hard_acc=0.8917 maxp=1.00 changed=[0.00 0.87] [23s]  L0: 0=0.13, 1-ReLU(x)=0.06, ReLU(-x)-1=0.06, -x=0.06 | L1: 0=0.18, -x=0.15, x=0.15, |x|-1=0.13
+ep03 tau=0.224 train=0.2550 soft_acc=0.9259 hard_acc=0.9229 maxp=1.00 changed=[0.00 0.88] [31s]  L0: 0=0.13, 1-ReLU(x)=0.06, ReLU(-x)-1=0.06, -x=0.06 | L1: 0=0.18, x=0.14, -x=0.14, |x|-1=0.13
+ep04 tau=0.136 train=0.2490 soft_acc=0.9271 hard_acc=0.9263 maxp=1.00 changed=[0.00 0.88] [39s]  L0: 0=0.13, 1-ReLU(x)=0.06, ReLU(-x)-1=0.06, -x=0.06 | L1: 0=0.18, x=0.14, -x=0.14, |x|-1=0.12
+ep05 tau=0.082 train=0.2461 soft_acc=0.9276 hard_acc=0.9275 maxp=1.00 changed=[0.00 0.88] [46s]  L0: 0=0.13, 1-ReLU(x)=0.06, ReLU(-x)-1=0.06, -x=0.06 | L1: 0=0.18, x=0.14, -x=0.14, |x|-1=0.12
+ep06 tau=0.050 train=0.2443 soft_acc=0.9268 hard_acc=0.9269 maxp=1.00 changed=[0.00 0.88] [54s]  L0: 0=0.13, 1-ReLU(x)=0.06, ReLU(-x)-1=0.06, -x=0.06 | L1: 0=0.18, x=0.14, -x=0.14, |x|-1=0.12
+ep07 STE tau=0.050 train=0.2419 soft_acc=0.9291 hard_acc=0.9291 maxp=1.00 changed=[0.00 0.88] [61s]  L0: 0=0.13, 1-ReLU(x)=0.06, ReLU(-x)-1=0.06, -x=0.06 | L1: 0=0.18, x=0.14, -x=0.14, |x|-1=0.12
+ep08 STE tau=0.050 train=0.2416 soft_acc=0.9279 hard_acc=0.9279 maxp=1.00 changed=[0.00 0.88] [69s]  L0: 0=0.13, 1-ReLU(x)=0.06, ReLU(-x)-1=0.06, -x=0.06 | L1: 0=0.18, x=0.14, -x=0.14, |x|-1=0.12
+ep09 STE tau=0.050 train=0.2426 soft_acc=0.9269 hard_acc=0.9269 maxp=1.00 changed=[0.00 0.88] [77s]  L0: 0=0.13, 1-ReLU(x)=0.06, ReLU(-x)-1=0.06, -x=0.06 | L1: 0=0.18, x=0.14, -x=0.14, |x|-1=0.12
+final hard (deployed) accuracy 0.9269   saved ./results/gates/mnist_Gshr_h256_s0_frzhard_hft3_is0.3_lr0.02.json
+analytic (hard gates) acc on 2000: 0.9730
+rng=iid  L=   16  acc=0.7835  agree-with-analytic=0.7985
+rng=iid  L=   32  acc=0.8650  agree-with-analytic=0.8770
+rng=iid  L=   64  acc=0.9130  agree-with-analytic=0.9280
+rng=iid  L=  128  acc=0.9440  agree-with-analytic=0.9570
+rng=iid  L=  256  acc=0.9615  agree-with-analytic=0.9825
+rng=iid  L=  512  acc=0.9700  agree-with-analytic=0.9890
+rng=iid  L= 1024  acc=0.9720  agree-with-analytic=0.9900
+rng=lds  L=   16  acc=0.9735  agree-with-analytic=0.9985
+rng=lds  L=   32  acc=0.9730  agree-with-analytic=1.0000
+rng=lds  L=   64  acc=0.9730  agree-with-analytic=0.9990
+rng=lds  L=  128  acc=0.9720  agree-with-analytic=0.9990
+rng=lds  L=  256  acc=0.9730  agree-with-analytic=1.0000
+rng=lds  L=  512  acc=0.9730  agree-with-analytic=1.0000
+rng=lds  L= 1024  acc=0.9730  agree-with-analytic=1.0000
+rng=lfsr  L=   16  acc=0.9400  agree-with-analytic=0.9545
+rng=lfsr  L=   32  acc=0.9680  agree-with-analytic=0.9880
+rng=lfsr  L=   64  acc=0.9755  agree-with-analytic=0.9965
+rng=lfsr  L=  128  acc=0.9760  agree-with-analytic=0.9960
+rng=lfsr  L=  256  acc=0.9740  agree-with-analytic=0.9970
+rng=lfsr  L=  512  acc=0.9730  agree-with-analytic=0.9990
+rng=lfsr  L= 1024  acc=0.9725  agree-with-analytic=0.9995
+analytic (hard gates) acc on 2000: 0.9685
+rng=iid  L=   16  acc=0.9320  agree-with-analytic=0.9460
+rng=iid  L=   32  acc=0.9510  agree-with-analytic=0.9715
+rng=iid  L=   64  acc=0.9640  agree-with-analytic=0.9825
+rng=iid  L=  128  acc=0.9685  agree-with-analytic=0.9915
+rng=iid  L=  256  acc=0.9680  agree-with-analytic=0.9895
+rng=iid  L=  512  acc=0.9660  agree-with-analytic=0.9955
+rng=iid  L= 1024  acc=0.9690  agree-with-analytic=0.9955
+rng=lds  L=   16  acc=0.9670  agree-with-analytic=0.9905
+rng=lds  L=   32  acc=0.9680  agree-with-analytic=0.9965
+rng=lds  L=   64  acc=0.9685  agree-with-analytic=0.9945
+rng=lds  L=  128  acc=0.9690  agree-with-analytic=0.9960
+rng=lds  L=  256  acc=0.9690  agree-with-analytic=0.9985
+rng=lds  L=  512  acc=0.9690  agree-with-analytic=0.9985
+rng=lds  L= 1024  acc=0.9690  agree-with-analytic=0.9990
+rng=lfsr  L=   16  acc=0.9660  agree-with-analytic=0.9895
+rng=lfsr  L=   32  acc=0.9685  agree-with-analytic=0.9935
+rng=lfsr  L=   64  acc=0.9690  agree-with-analytic=0.9965
+rng=lfsr  L=  128  acc=0.9700  agree-with-analytic=0.9970
+rng=lfsr  L=  256  acc=0.9690  agree-with-analytic=0.9985
+rng=lfsr  L=  512  acc=0.9685  agree-with-analytic=1.0000
+rng=lfsr  L= 1024  acc=0.9690  agree-with-analytic=0.9995
+analytic (hard gates) acc on 2000: 0.9715
+rng=iid  L=   16  acc=0.7715  agree-with-analytic=0.7860
+rng=iid  L=   32  acc=0.8625  agree-with-analytic=0.8710
+rng=iid  L=   64  acc=0.9065  agree-with-analytic=0.9155
+rng=iid  L=  128  acc=0.9425  agree-with-analytic=0.9550
+rng=iid  L=  256  acc=0.9580  agree-with-analytic=0.9780
+rng=iid  L=  512  acc=0.9655  agree-with-analytic=0.9870
+rng=iid  L= 1024  acc=0.9700  agree-with-analytic=0.9940
+rng=lds  L=   16  acc=0.9690  agree-with-analytic=0.9935
+rng=lds  L=   32  acc=0.9725  agree-with-analytic=0.9960
+rng=lds  L=   64  acc=0.9730  agree-with-analytic=0.9985
+rng=lds  L=  128  acc=0.9725  agree-with-analytic=0.9990
+rng=lds  L=  256  acc=0.9715  agree-with-analytic=0.9990
+rng=lds  L=  512  acc=0.9715  agree-with-analytic=1.0000
+rng=lds  L= 1024  acc=0.9715  agree-with-analytic=0.9990
+rng=lfsr  L=   16  acc=0.9335  agree-with-analytic=0.9485
+rng=lfsr  L=   32  acc=0.9630  agree-with-analytic=0.9850
+rng=lfsr  L=   64  acc=0.9710  agree-with-analytic=0.9935
+rng=lfsr  L=  128  acc=0.9715  agree-with-analytic=0.9955
+rng=lfsr  L=  256  acc=0.9725  agree-with-analytic=0.9980
+rng=lfsr  L=  512  acc=0.9720  agree-with-analytic=0.9985
+rng=lfsr  L= 1024  acc=0.9720  agree-with-analytic=0.9995
+HFT_DONE

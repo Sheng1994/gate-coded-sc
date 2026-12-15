@@ -1,0 +1,7 @@
+conv U16: exact 91.76%  exact_test_a 91.68%  exact_test_b 91.84%
+conv I16_8: exact 90.93%  exact_test_a 91.00%  exact_test_b 90.86%
+conv U8: exact 89.55%  exact_test_a 89.62%  exact_test_b 89.48%
+conv I16_4: exact 89.52%  exact_test_a 89.54%  exact_test_b 89.50%
+conv U32: exact 91.64%  exact_test_a 91.36%  exact_test_b 91.92%
+conv I16_2: exact 83.86%  exact_test_a 84.00%  exact_test_b 83.72%
+LANE conv DONE

@@ -1,0 +1,42 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Fri Sep 25 15:15:12 2026
+| Host         : sheng-MS-7E06 running 64-bit Ubuntu 26.04 LTS
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file artifacts/reports/ooc_array_ld_P16_20260925_151253/utilization_hier.rpt
+| Design       : cpsnn_vgg_axil_top
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------+-----------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|        Instance        |               Module              | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++------------------------+-----------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| cpsnn_vgg_axil_top     |                             (top) |       7932 |       7607 |     308 |   17 | 11053 |     92 |      0 |          0 |
+|   (cpsnn_vgg_axil_top) |                             (top) |        258 |        258 |       0 |    0 |   187 |      0 |      0 |          0 |
+|   u_core               |                    cpsnn_vgg_core |       7677 |       7352 |     308 |   17 | 10866 |     92 |      0 |          0 |
+|     (u_core)           |                    cpsnn_vgg_core |        989 |        873 |     116 |    0 |  3484 |      0 |      0 |          0 |
+|     eng_ld.u_eng       |               cpsnn_vgg_engine_ld |       6058 |       6041 |       0 |   17 |  4813 |      0 |      0 |          0 |
+|       (eng_ld.u_eng)   |               cpsnn_vgg_engine_ld |       5601 |       5584 |       0 |   17 |  4300 |      0 |      0 |          0 |
+|     u_act              |                 cpsnn_vgg_act_mem |         84 |         84 |       0 |    0 |   136 |     60 |      0 |          0 |
+|     u_fetch            |                 cpsnn_vgg_fetcher |        152 |        152 |       0 |    0 |   431 |      0 |      0 |          0 |
+|     u_gates0           |                 cpsnn_lane_mem__1 |          1 |          1 |       0 |    0 |   680 |     16 |      0 |          0 |
+|     u_gates1           |                    cpsnn_lane_mem |          1 |          1 |       0 |    0 |   680 |     16 |      0 |          0 |
+|     u_rd0              |              cpsnn_axi4_reader__1 |         94 |         94 |       0 |    0 |   177 |      0 |      0 |          0 |
+|     u_rd1              |                 cpsnn_axi4_reader |         94 |         94 |       0 |    0 |   177 |      0 |      0 |          0 |
+|     u_thr0             | cpsnn_lane_mem__parameterized0__1 |        100 |          4 |      96 |    0 |   144 |      0 |      0 |          0 |
+|     u_thr1             |    cpsnn_lane_mem__parameterized0 |        100 |          4 |      96 |    0 |   144 |      0 |      0 |          0 |
++------------------------+-----------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

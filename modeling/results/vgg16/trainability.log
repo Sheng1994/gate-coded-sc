@@ -1,0 +1,8 @@
+cifar_Gshr_vgg16_trainability  gate configurations=14715584  device=mps  batches/epoch=64
+ep00 train=2.3112 acc=0.1000 tau=1.000 hard_acc=0.1000 maxp=0.11 [79s]
+ep01 train=2.3116 acc=0.1000 tau=0.473 hard_acc=0.1000 maxp=0.17 [162s]
+ep02 train=2.3075 acc=0.1000 tau=0.224 hard_acc=0.1000 maxp=0.35 [244s]
+ep03 train=2.3044 acc=0.1000 tau=0.106 hard_acc=0.1000 maxp=0.62 [328s]
+ep04 train=2.3028 acc=0.1000 tau=0.050 hard_acc=0.1000 maxp=0.81 [412s]
+ep05 train=2.3025 acc=0.1000 STE tau=0.050 hard_acc=0.1000 maxp=1.00 [509s]
+final hard (deployed) accuracy 0.1000   saved ./results/vgg16/cifar_Gshr_vgg16_trainability.pt

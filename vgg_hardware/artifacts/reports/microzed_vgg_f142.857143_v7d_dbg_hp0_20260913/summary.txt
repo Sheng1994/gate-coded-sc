@@ -1,0 +1,13 @@
+part xc7z020clg400-1
+top cpsnn_vgg_axil_top
+freq_mhz 142.857143
+tag v7d_dbg_hp0_20260913
+lut 28072
+lutram 6065
+ff 30178
+dsp 0
+bram36 124
+wns_ns 0.036530
+whs_ns 0.013886
+tns_ns 0.000000
+status write_bitstream Complete!

@@ -1,0 +1,14 @@
+part xc7z020clg400-1
+top cpsnn_lenet_axil_top
+freq_mhz 142.857143
+tag v2d_physopt_20260913
+impl_strategy Performance_ExplorePostRoutePhysOpt
+lut 40807
+lutram 1523
+ff 57996
+dsp 0
+bram36 24
+wns_ns 0.110734
+whs_ns 0.014564
+tns_ns 0.000000
+status write_bitstream Complete!

@@ -1,0 +1,30 @@
+stage 1: 3125 length choices, FP teacher with every boundary on its levels, 5k test images (test_a) (8s)
+  FP32 98.64%   16 everywhere 98.46%   clocks 3792
+  one boundary changed, the others 16 (ceiling %):
+    boundary  L=2      L=4      L=8      L=16     L=32     
+    in C1     98.42    98.30    98.44    98.46    98.60    
+    in C3     88.32    97.26    98.20    98.46    98.60    
+    in C5     96.66    98.20    98.34    98.46    98.44    
+    in F6     98.36    98.24    98.40    98.46    98.44    
+    in OUT    98.36    98.40    98.44    98.46    98.46    
+  140 length choices cheaper than 16 everywhere within 0.15 pt of its ceiling; Pareto front:
+    2-16-8-16-32     clocks  2180 ( 57.5%)  ceiling 98.32%
+    4-16-8-4-32      clocks  2304 ( 60.8%)  ceiling 98.34%
+    2-16-16-16-2     clocks  2406 ( 63.4%)  ceiling 98.38%
+    2-16-16-16-16    clocks  2420 ( 63.8%)  ceiling 98.42%
+    8-16-16-16-4     clocks  2996 ( 79.0%)  ceiling 98.48%
+    8-16-32-16-8     clocks  3512 ( 92.6%)  ceiling 98.54%
+    8-16-32-16-16    clocks  3520 ( 92.8%)  ceiling 98.56%
+
+stage 2: layer_recon conversions, integer closed form on the 5k test images (test_a); all-16 98.06% (ceiling 98.46%), pass >= 98.01%
+  2-16-8-16-32     clocks  2180  ceiling 98.32%  converted 97.74%  fail  (25s)
+  4-16-8-4-32      clocks  2304  ceiling 98.34%  converted 97.96%  fail  (37s)
+  2-16-16-16-2     clocks  2406  ceiling 98.38%  converted 98.04%  PASS  (49s)
+
+stage 3: test_b and test (MNIST test set; test_b = the 5k images the search never saw; the full test set includes the search half), clock-by-clock check of every image
+  test_b 16-16-16-16-16   clocks  3792 (RTL bound 3792)  FP32 99.62%  ceiling 99.54%  exact 99.34%  deploy 99.34%  mismatches 0 of 65130000
+  test_b 2-16-16-16-2     clocks  2406 (RTL bound 3778)  FP32 99.62%  ceiling 99.20%  exact 99.34%  deploy 99.34%  mismatches 0 of 65130000
+  test   16-16-16-16-16   clocks  3792 (RTL bound 3792)  FP32 99.13%  ceiling 99.00%  exact 98.70%  deploy 98.70%  mismatches 0 of 130260000
+  test   2-16-16-16-2     clocks  2406 (RTL bound 3778)  FP32 99.13%  ceiling 98.79%  exact 98.69%  deploy 98.69%  mismatches 0 of 130260000
+
+total 268s

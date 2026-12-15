@@ -1,0 +1,101 @@
+H2_soft_recon_300_lr5e-2: method=soft_recon calibration images=1024 (labels not used)  soft device=mps
+FP32 99.13%   FP32 with 17-level input/activations 99.00%
+activation statistics of the teacher (levels at a = 1, calibration images):
+input     min=-1.000 max=+1.000 mean=-0.739 std=0.616 L0= 81.4% L16=  7.5% sat= 88.9% H=1.30b
+          hist% [81.4  1.1  0.8  0.7  0.7  0.6  0.6  0.6  0.7  0.6  0.6  0.7  0.7  0.7  0.9  1.1  7.5]
+C1_out    min=-0.999 max=+1.000 mean=+0.001 std=0.459 L0=  2.4% L16=  6.0% sat=  8.4% H=3.54b
+          hist% [ 2.4  2.4  1.9  1.6  1.7 11.0 11.5 21.8 12.3  2.5 12.4  2.2  2.3  2.5  2.4  3.1  6.0]
+C3_out    min=-0.998 max=+1.000 mean=+0.352 std=0.555 L0=  0.5% L16= 14.5% sat= 15.0% H=3.81b
+          hist% [ 0.5  1.9  2.7  3.2  3.9  4.3  4.8  4.7  4.6  4.9  5.4  5.9  6.5  8.1 10.0 14.2 14.5]
+C5_out    min=-1.000 max=+1.000 mean=+0.005 std=0.698 L0=  8.0% L16=  7.6% sat= 15.6% H=3.98b
+          hist% [ 8.0 10.6  7.3  5.7  4.8  4.1  3.7  3.5  3.5  3.7  3.8  4.2  4.9  5.9  7.4 11.1  7.6]
+F6_out    min=-1.000 max=+1.000 mean=-0.000 std=0.792 L0= 14.3% L16= 13.9% sat= 28.2% H=3.65b
+          hist% [14.3 14.4  6.7  4.1  3.1  2.4  2.0  1.9  1.8  1.9  2.1  2.5  3.1  4.2  7.0 14.4 13.9]
+
+[C1] fan-in 25, 6 outputs, 802816 calibration positions, input scale a=1
+    scale iter 1: mse=0.00948 nmse_z=0.0380 cos=0.9808 nmse_h=0.0526 s=[0.1544, 0.2422]
+    scale iter 2: mse=0.00916 nmse_z=0.0377 cos=0.9810 nmse_h=0.0531 s=[0.1485, 0.2422]
+    scale iter 3: mse=0.00951 nmse_z=0.0398 cos=0.9799 nmse_h=0.0572 s=[0.1414, 0.2456]
+    recon iter 1: 22 gate changes in 6 sweeps  mse=0.00568 nmse_z=0.0211 cos=0.9894 nmse_h=0.0277 s=[0.1512, 0.2422]
+    recon iter 2: 3 gate changes in 2 sweeps  mse=0.00557 nmse_z=0.0205 cos=0.9897 nmse_h=0.0268 s=[0.1500, 0.2422]
+    recon iter 3: 0 gate changes in 1 sweeps  mse=0.00557 nmse_z=0.0205 cos=0.9897 nmse_h=0.0268 s=[0.1500, 0.2422]
+    soft step    0 tau=1.000 recon=1.5806 (1-maxp)=0.502 argmax changes=0
+    soft step   75 tau=0.472 recon=0.0142 (1-maxp)=0.115 argmax changes=2
+    soft step  150 tau=0.222 recon=0.0140 (1-maxp)=0.095 argmax changes=5
+    soft step  225 tau=0.105 recon=0.0141 (1-maxp)=0.092 argmax changes=6
+    soft step  299 tau=0.050 recon=0.0150 (1-maxp)=0.087 argmax changes=7
+  final: mse=0.00546 nmse_z=0.0205 cos=0.9897 nmse_h=0.0256 s=[0.1494, 0.2560]
+
+[C3] fan-in 150, 16 outputs, 102400 calibration positions, input scale a=1
+    scale iter 1: mse=0.02792 nmse_z=0.0876 cos=0.9552 nmse_h=0.1081 s=[0.0792, 0.1102]
+    scale iter 2: mse=0.02794 nmse_z=0.0867 cos=0.9557 nmse_h=0.1047 s=[0.0774, 0.1200]
+    scale iter 3: mse=0.02789 nmse_z=0.0877 cos=0.9551 nmse_h=0.1053 s=[0.0746, 0.1215]
+    recon iter 1: 255 gate changes in 29 sweeps  mse=0.01442 nmse_z=0.0446 cos=0.9774 nmse_h=0.0538 s=[0.0793, 0.1196]
+    recon iter 2: 23 gate changes in 10 sweeps  mse=0.01416 nmse_z=0.0439 cos=0.9778 nmse_h=0.0527 s=[0.0793, 0.1196]
+    recon iter 3: 0 gate changes in 1 sweeps  mse=0.01416 nmse_z=0.0439 cos=0.9778 nmse_h=0.0527 s=[0.0793, 0.1196]
+    soft step    0 tau=1.000 recon=0.8603 (1-maxp)=0.502 argmax changes=0
+    soft step   75 tau=0.472 recon=0.0446 (1-maxp)=0.044 argmax changes=3
+    soft step  150 tau=0.222 recon=0.0456 (1-maxp)=0.022 argmax changes=14
+    soft step  225 tau=0.105 recon=0.0458 (1-maxp)=0.024 argmax changes=18
+    soft step  299 tau=0.050 recon=0.0467 (1-maxp)=0.020 argmax changes=17
+  final: mse=0.01456 nmse_z=0.0453 cos=0.9771 nmse_h=0.0543 s=[0.0787, 0.1198]
+
+[C5] fan-in 400, 120 outputs, 1024 calibration positions, input scale a=1
+    scale iter 1: mse=0.05525 nmse_z=0.0835 cos=0.9573 nmse_h=0.0924 s=[0.0686, 0.0972]
+    scale iter 2: mse=0.05562 nmse_z=0.0840 cos=0.9571 nmse_h=0.0927 s=[0.0689, 0.1122]
+    scale iter 3: mse=0.05708 nmse_z=0.0860 cos=0.9561 nmse_h=0.0947 s=[0.0689, 0.1247]
+    recon iter 1: 17175 gate changes in 50 sweeps  mse=0.02461 nmse_z=0.0372 cos=0.9812 nmse_h=0.0402 s=[0.0686, 0.0967]
+    recon iter 2: 1266 gate changes in 28 sweeps  mse=0.02440 nmse_z=0.0369 cos=0.9814 nmse_h=0.0399 s=[0.0686, 0.0963]
+    recon iter 3: 442 gate changes in 14 sweeps  mse=0.02433 nmse_z=0.0367 cos=0.9815 nmse_h=0.0397 s=[0.0686, 0.0956]
+    soft step    0 tau=1.000 recon=1.5303 (1-maxp)=0.502 argmax changes=0
+    soft step   75 tau=0.472 recon=0.0433 (1-maxp)=0.040 argmax changes=1
+    soft step  150 tau=0.222 recon=0.0457 (1-maxp)=0.002 argmax changes=93
+    soft step  225 tau=0.105 recon=0.0464 (1-maxp)=0.002 argmax changes=197
+    soft step  299 tau=0.050 recon=0.0424 (1-maxp)=0.000 argmax changes=215
+  final: mse=0.02482 nmse_z=0.0375 cos=0.9811 nmse_h=0.0395 s=[0.0683, 0.0945]
+
+[F6] fan-in 120, 84 outputs, 1024 calibration positions, input scale a=1
+    scale iter 1: mse=0.04836 nmse_z=0.0787 cos=0.9599 nmse_h=0.0668 s=[0.0779, 0.1208]
+    scale iter 2: mse=0.04889 nmse_z=0.0794 cos=0.9595 nmse_h=0.0670 s=[0.0683, 0.1290]
+    scale iter 3: mse=0.04974 nmse_z=0.0810 cos=0.9586 nmse_h=0.0689 s=[0.0702, 0.1326]
+    recon iter 1: 813 gate changes in 25 sweeps  mse=0.03057 nmse_z=0.0497 cos=0.9748 nmse_h=0.0415 s=[0.0799, 0.1198]
+    recon iter 2: 22 gate changes in 9 sweeps  mse=0.03044 nmse_z=0.0495 cos=0.9749 nmse_h=0.0413 s=[0.0799, 0.1198]
+    recon iter 3: 0 gate changes in 1 sweeps  mse=0.03044 nmse_z=0.0495 cos=0.9749 nmse_h=0.0413 s=[0.0799, 0.1198]
+    soft step    0 tau=1.000 recon=1.3920 (1-maxp)=0.502 argmax changes=0
+    soft step   75 tau=0.472 recon=0.0411 (1-maxp)=0.042 argmax changes=1
+    soft step  150 tau=0.222 recon=0.0422 (1-maxp)=0.012 argmax changes=196
+    soft step  225 tau=0.105 recon=0.0425 (1-maxp)=0.006 argmax changes=283
+    soft step  299 tau=0.050 recon=0.0457 (1-maxp)=0.000 argmax changes=303
+  final: mse=0.03151 nmse_z=0.0512 cos=0.9740 nmse_h=0.0391 s=[0.0799, 0.1166]
+
+[OUT] fan-in 84, 10 outputs, 1024 calibration positions, input scale a=1
+    scale iter 1: mse=0.77329 nmse_z=0.0298 cos=0.9850 s=[0.2500, 0.2500]
+    scale iter 2: mse=0.77188 nmse_z=0.0298 cos=0.9850 s=[0.2522, 0.2522]
+    scale iter 3: mse=0.76216 nmse_z=0.0294 cos=0.9852 s=[0.2526, 0.2526]
+    recon iter 1: 84 gate changes in 16 sweeps  mse=0.45786 nmse_z=0.0177 cos=0.9911 s=[0.2561, 0.2561]
+    recon iter 2: 15 gate changes in 6 sweeps  mse=0.45160 nmse_z=0.0174 cos=0.9913 s=[0.2577, 0.2577]
+    recon iter 3: 7 gate changes in 3 sweeps  mse=0.44991 nmse_z=0.0173 cos=0.9913 s=[0.2586, 0.2586]
+    soft step    0 tau=1.000 recon=0.3008 (1-maxp)=0.502 argmax changes=0
+    soft step   75 tau=0.472 recon=0.0165 (1-maxp)=0.042 argmax changes=0
+    soft step  150 tau=0.222 recon=0.0173 (1-maxp)=0.002 argmax changes=0
+    soft step  225 tau=0.105 recon=0.0169 (1-maxp)=0.001 argmax changes=2
+    soft step  299 tau=0.050 recon=0.0184 (1-maxp)=0.001 argmax changes=1
+  final: mse=0.45065 nmse_z=0.0174 cos=0.9913 s=[0.2587, 0.2587]
+
+activation statistics of the converted network (calibration images):
+input     min=-1.000 max=+1.000 mean=-0.739 std=0.616 L0= 81.4% L16=  7.5% sat= 88.9% H=1.30b
+          hist% [81.4  1.1  0.8  0.7  0.7  0.6  0.6  0.6  0.7  0.6  0.6  0.7  0.7  0.7  0.9  1.1  7.5]
+C1_out    min=-1.000 max=+1.000 mean=+0.002 std=0.458 L0=  2.2% L16=  6.0% sat=  8.2% H=3.53b
+          hist% [ 2.2  2.4  1.8  1.6  1.7 11.2 11.8 21.9 11.9  2.3 12.4  2.1  2.4  2.4  2.7  3.2  5.9]
+C3_out    min=-0.997 max=+1.000 mean=+0.339 std=0.551 L0=  0.4% L16= 13.0% sat= 13.4% H=3.83b
+          hist% [ 0.4  1.8  2.8  3.4  3.8  4.6  4.8  4.8  5.0  5.0  5.3  5.9  6.9  8.1 10.2 14.1 13.0]
+C5_out    min=-1.000 max=+1.000 mean=+0.004 std=0.694 L0=  7.5% L16=  7.3% sat= 14.9% H=3.98b
+          hist% [ 7.5 10.8  7.3  5.7  4.8  4.1  3.9  3.6  3.6  3.8  3.9  4.3  4.9  5.9  7.7 10.9  7.3]
+F6_out    min=-1.000 max=+0.999 mean=-0.001 std=0.788 L0= 13.3% L16= 12.8% sat= 26.1% H=3.66b
+          hist% [13.3 14.8  7.2  4.2  3.1  2.4  2.0  1.9  2.0  1.9  2.1  2.5  3.3  4.5  7.1 14.9 12.8]
+
+H2_soft_recon_300_lr5e-2
+  fp32 99.13%  fp32_act_q 99.00%  mapped_soft 98.47%  cpc_hard 98.74%  cpc_hard_q 98.83%  exact 98.83%  deploy 98.83%
+  consistency: {'exact_vs_deploy_values': 0, 'hardq_vs_exact_levels': 0, 'hardq_vs_exact_out_counts': 0, 'values_compared': 130260000, 'hardq_vs_exact_predictions': 0}   integer eval 80s
+  gate usage: X 13.8% ~X 13.4% FALSE 12.2% Y 8.0% TRUE 8.0% NOR 6.5% AND 6.4% NAND 6.0% OR 6.0% ~X&Y 5.6% X|~Y 4.8% X&~Y 3.8% ~X|Y 3.7% XOR 0.9% XNOR 0.8% ~Y 0.0%
+  total 109s

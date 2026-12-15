@@ -1,0 +1,9 @@
+part,lut_sites,ff,carry4
+accumulator,846.5,1102,320
+addr_control,342.5,223,36
+b2s_window,8338.0,2891,0
+pool_write,655.0,470,16
+readout,118.5,197,3
+reduction,8480.0,14368,96
+syn_lutram,5504.0,0,0
+threshold,926.5,1072,192

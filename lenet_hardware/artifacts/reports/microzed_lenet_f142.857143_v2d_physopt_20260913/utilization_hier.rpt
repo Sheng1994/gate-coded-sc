@@ -1,0 +1,67 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Mon Sep 14 00:27:37 2026
+| Host         : sheng-MS-7E06 running 64-bit Ubuntu 26.04 LTS
+| Command      : report_utilization -hierarchical -hierarchical_depth 5 -file artifacts/reports/microzed_lenet_f142.857143_v2d_physopt_20260913/utilization_hier.rpt
+| Design       : system_wrapper
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------------------+-----------------------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|            Instance            |                                 Module                                | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++--------------------------------+-----------------------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| system_wrapper                 |                                                                 (top) |      40807 |      39284 |    1458 |   65 | 57996 |     16 |     16 |          0 |
+|   system_i                     |                                                                system |      40807 |      39284 |    1458 |   65 | 57996 |     16 |     16 |          0 |
+|     accel                      |                                                        system_accel_0 |      40271 |      38806 |    1456 |    9 | 57262 |     16 |     16 |          0 |
+|       inst                     |                                                  cpsnn_lenet_axil_top |      40271 |      38806 |    1456 |    9 | 57262 |     16 |     16 |          0 |
+|         (inst)                 |                                                  cpsnn_lenet_axil_top |        230 |        230 |       0 |    0 |   693 |      0 |      0 |          0 |
+|         u_core                 |                                                      cpsnn_lenet_core |      40045 |      38580 |    1456 |    9 | 56569 |     16 |     16 |          0 |
+|           (u_core)             |                                                      cpsnn_lenet_core |        555 |        459 |      96 |    0 |    74 |      0 |      0 |          0 |
+|           imgbuf[0].u_img      |                                                     cpsnn_lane_mem__1 |        118 |          6 |     112 |    0 |   140 |      0 |      0 |          0 |
+|           imgbuf[1].u_img      |                                                        cpsnn_lane_mem |        118 |          6 |     112 |    0 |   140 |      0 |      0 |          0 |
+|           p1buf[0].chn[0].u_p1 |                                     cpsnn_lane_mem__parameterized0__1 |         61 |          5 |      56 |    0 |    70 |      0 |      0 |          0 |
+|           p1buf[0].chn[1].u_p1 |                                     cpsnn_lane_mem__parameterized0__2 |         60 |          4 |      56 |    0 |    70 |      0 |      0 |          0 |
+|           p1buf[0].chn[2].u_p1 |                                     cpsnn_lane_mem__parameterized0__3 |         63 |          7 |      56 |    0 |    70 |      0 |      0 |          0 |
+|           p1buf[0].chn[3].u_p1 |                                     cpsnn_lane_mem__parameterized0__4 |         62 |          6 |      56 |    0 |    70 |      0 |      0 |          0 |
+|           p1buf[0].chn[4].u_p1 |                                     cpsnn_lane_mem__parameterized0__5 |         61 |          5 |      56 |    0 |    70 |      0 |      0 |          0 |
+|           p1buf[0].chn[5].u_p1 |                                     cpsnn_lane_mem__parameterized0__6 |         63 |          7 |      56 |    0 |    70 |      0 |      0 |          0 |
+|           p1buf[1].chn[0].u_p1 |                                     cpsnn_lane_mem__parameterized0__7 |         61 |          5 |      56 |    0 |    70 |      0 |      0 |          0 |
+|           p1buf[1].chn[1].u_p1 |                                     cpsnn_lane_mem__parameterized0__8 |         60 |          4 |      56 |    0 |    70 |      0 |      0 |          0 |
+|           p1buf[1].chn[2].u_p1 |                                     cpsnn_lane_mem__parameterized0__9 |         63 |          7 |      56 |    0 |    70 |      0 |      0 |          0 |
+|           p1buf[1].chn[3].u_p1 |                                    cpsnn_lane_mem__parameterized0__10 |         62 |          6 |      56 |    0 |    70 |      0 |      0 |          0 |
+|           p1buf[1].chn[4].u_p1 |                                    cpsnn_lane_mem__parameterized0__11 |         61 |          5 |      56 |    0 |    70 |      0 |      0 |          0 |
+|           p1buf[1].chn[5].u_p1 |                                        cpsnn_lane_mem__parameterized0 |         63 |          7 |      56 |    0 |    70 |      0 |      0 |          0 |
+|           u_c1                 |                                                       cpsnn_c1_engine |       9146 |       9095 |      48 |    3 | 10293 |      0 |      0 |          0 |
+|           u_c3                 |                                                       cpsnn_c3_engine |      19580 |      19417 |     160 |    3 | 22040 |      0 |      0 |          0 |
+|           u_dma                |                                                       cpsnn_lenet_dma |        133 |        133 |       0 |    0 |   404 |      0 |      0 |          0 |
+|           u_fc                 |                                                       cpsnn_fc_engine |       9224 |       9221 |       0 |    3 | 22094 |     16 |     16 |          0 |
+|           u_rd                 |                                                     cpsnn_axi4_reader |         92 |         92 |       0 |    0 |   119 |      0 |      0 |          0 |
+|           u_wr                 |                                                     cpsnn_axi4_writer |         78 |         78 |       0 |    0 |   265 |      0 |      0 |          0 |
+|           u_y                  |                                     cpsnn_lane_mem__parameterized1__3 |         71 |          7 |      64 |    0 |    40 |      0 |      0 |          0 |
+|           u_z                  |                                        cpsnn_lane_mem__parameterized1 |         71 |          7 |      64 |    0 |    40 |      0 |      0 |          0 |
+|           xbuf[0].u_x          |                                     cpsnn_lane_mem__parameterized1__1 |         72 |          8 |      64 |    0 |    40 |      0 |      0 |          0 |
+|           xbuf[1].u_x          |                                     cpsnn_lane_mem__parameterized1__2 |         72 |          8 |      64 |    0 |    40 |      0 |      0 |          0 |
+|     gp_ic                      |                                                        system_gp_ic_0 |        406 |        351 |       0 |   55 |   493 |      0 |      0 |          0 |
+|       s00_couplers             |                                              s00_couplers_imp_1TFNUAB |        406 |        351 |       0 |   55 |   493 |      0 |      0 |          0 |
+|         auto_pc                |                                            system_gp_ic_imp_auto_pc_0 |        406 |        351 |       0 |   55 |   493 |      0 |      0 |          0 |
+|           inst                 |                 axi_protocol_converter_v2_1_38_axi_protocol_converter |        406 |        351 |       0 |   55 |   493 |      0 |      0 |          0 |
+|     hp_ic                      |                                                        system_hp_ic_0 |        118 |        116 |       2 |    0 |   208 |      0 |      0 |          0 |
+|       s00_couplers             |                                               s00_couplers_imp_2FEHNE |        118 |        116 |       2 |    0 |   208 |      0 |      0 |          0 |
+|         auto_pc                |                                            system_hp_ic_imp_auto_pc_0 |        118 |        116 |       2 |    0 |   208 |      0 |      0 |          0 |
+|           inst                 | axi_protocol_converter_v2_1_38_axi_protocol_converter__parameterized0 |        118 |        116 |       2 |    0 |   208 |      0 |      0 |          0 |
++--------------------------------+-----------------------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

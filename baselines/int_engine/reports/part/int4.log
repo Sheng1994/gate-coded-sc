@@ -1,0 +1,76 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite ENTERPRISE license has been detected. Your current license is active and will expire on 21-jan-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Mon Nov 23 21:05:01 2026
+# Process ID         : 223706
+# Current directory  : /home/sheng/Work/rebuttal1127/int_engine
+# Command line       : vivado -mode batch -nojournal -notrace -log reports/part/int4.log -source scripts/eng_part.tcl -tclargs reports/ooc_int4_P32_20261123_194910/post_route.dcp reports/part/int4.csv
+# Log file           : /home/sheng/Work/rebuttal1127/int_engine/reports/part/int4.log
+# Journal file       : 
+# Running On         : sheng-MS-7E06
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 26.04 LTS
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12700K
+# CPU Frequency      : 4397.647 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 20
+# Host memory        : 66111 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 74701 MB
+# Available Virtual  : 70370 MB
+#-----------------------------------------------------------
+source scripts/eng_part.tcl -notrace
+Command: open_checkpoint reports/ooc_int4_P32_20261123_194910/post_route.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 1452.727 ; gain = 8.906 ; free physical = 39437 ; free virtual = 66127
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+Netlist sorting complete. Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.08 . Memory (MB): peak = 1939.215 ; gain = 0.000 ; free physical = 37557 ; free virtual = 64247
+INFO: [Netlist 29-17] Analyzing 4691 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2052.746 ; gain = 3.000 ; free physical = 37185 ; free virtual = 63875
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Constraints 18-5170] The checkpoint was created with non-default parameter values which do not match the current Vivado settings.  Mismatching parameters are:
+  general.maxThreads
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2670.629 ; gain = 0.000 ; free physical = 35244 ; free virtual = 61934
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2670.629 ; gain = 0.000 ; free physical = 35243 ; free virtual = 61934
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2670.629 ; gain = 0.000 ; free physical = 35243 ; free virtual = 61934
+Read placeStorage: Time (s): cpu = 00:00:00.48 ; elapsed = 00:00:00.49 . Memory (MB): peak = 2719.246 ; gain = 48.617 ; free physical = 34710 ; free virtual = 61399
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2719.246 ; gain = 0.000 ; free physical = 34710 ; free virtual = 61399
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:00.49 ; elapsed = 00:00:00.16 . Memory (MB): peak = 2719.246 ; gain = 0.000 ; free physical = 34692 ; free virtual = 61382
+Read Physdb Files: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.7 . Memory (MB): peak = 2719.246 ; gain = 48.617 ; free physical = 34692 ; free virtual = 61382
+Restored from archive | CPU: 1.070000 secs | Memory: 37.523201 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.72 . Memory (MB): peak = 2719.246 ; gain = 54.555 ; free physical = 34692 ; free virtual = 61382
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2721.246 ; gain = 0.000 ; free physical = 34674 ; free virtual = 61364
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 157 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 157 instances
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2026.1 (64-bit) build 6511674
+INFO: [Runs 36-643] Strategy 'Vivado Advanced Implementation Defaults' used by Implementation Run impl_1 is not available in Vivado Implementation. Strategy 'Vivado Implementation Defaults' will be used instead
+INFO: [Runs 36-641] Report strategy 'Vivado Advanced Implementation Default Reports' used by Implementation Run impl_1 is not available in Vivado Implementation. Strategy 'Vivado Implementation Default Reports' will be used instead
+open_checkpoint: Time (s): cpu = 00:00:16 ; elapsed = 00:00:10 . Memory (MB): peak = 2744.121 ; gain = 1305.270 ; free physical = 34673 ; free virtual = 61363
+engine instance: u_core/eng_int.u_eng
+PART accumulator lut=1409.0 ff=1427 carry=384
+PART addr_control lut=384.0 ff=264 carry=32
+PART input_regs lut=1.0 ff=2272 carry=0
+PART pool_write lut=731.5 ff=468 carry=16
+PART readout lut=484.5 ff=450 carry=113
+PART reduction lut=3648.0 ff=1984 carry=512
+PART syn_lane lut=9728.0 ff=5120 carry=2560
+PART threshold lut=1057.0 ff=1232 carry=192
+LUT cells 24172 LUTRAM cells 25
+INFO: [Common 17-206] Exiting Vivado at Mon Nov 23 21:05:15 2026...

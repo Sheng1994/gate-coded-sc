@@ -1,0 +1,177 @@
+{
+ "checkpoint": "results/gates/mnist_Gshr_h256_s0_hft3_is0.3_lr0.02.pt",
+ "L": 64,
+ "n_bits": 6,
+ "source": "shared, R(t) = [s(t) < L/2]",
+ "gate_ids": {
+  "0": {
+   "name": "FALSE",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "1": {
+   "name": "AND",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  "2": {
+   "name": "X&~Y",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    1,
+    0
+   ]
+  },
+  "3": {
+   "name": "X",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  "4": {
+   "name": "~X&Y",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  "5": {
+   "name": "Y",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  "6": {
+   "name": "XOR",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    1,
+    0
+   ]
+  },
+  "7": {
+   "name": "OR",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    1,
+    1
+   ]
+  },
+  "8": {
+   "name": "NOR",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    0,
+    0
+   ]
+  },
+  "9": {
+   "name": "XNOR",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  "10": {
+   "name": "~Y",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    1,
+    0
+   ]
+  },
+  "11": {
+   "name": "X|~Y",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    1,
+    1
+   ]
+  },
+  "12": {
+   "name": "~X",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  "13": {
+   "name": "~X|Y",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    0,
+    1
+   ]
+  },
+  "14": {
+   "name": "NAND",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    1,
+    0
+   ]
+  },
+  "15": {
+   "name": "TRUE",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "rules": {
+  "B2S": "X_i(t) = [s(t) < m_i], m_i in 0..L",
+  "synapse": "z_ij(t) = TT[gate_ij][2*X_i(t) + R(t)]",
+  "APC": "c_j = sum over the L clocks and the fan-in of z_ij(t)",
+  "hidden neuron": "m_j = #{k: c_j >= T_jk} if dir=+1, #{k: c_j <= T_jk} if dir=-1",
+  "readout": "prediction = argmax_j c_j, first index on ties",
+  "input quantiser": "m0 = #{k : (k + 0.5)/L < (1 + x)/2}, x = normalised pixel in [-1, 1]",
+  "full-period sequence": "any order of all states 0..L-1 gives the same counts",
+  "plain LFSR": "states 1..L-1 plus the start state s0 again; golden s0 per layer and image in golden.npz"
+ },
+ "layers": [
+  {
+   "kind": "hidden",
+   "n_in": 784,
+   "n_out": 256
+  },
+  {
+   "kind": "readout",
+   "n_in": 256,
+   "n_out": 10
+  }
+ ],
+ "accuracy_full_period_10k": 0.9747999906539917,
+ "accuracy_lfsr_10k": 0.9747999906539917,
+ "float_analytic_10k": 0.9739999771118164
+}

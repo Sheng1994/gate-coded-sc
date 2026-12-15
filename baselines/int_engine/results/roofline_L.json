@@ -1,0 +1,119 @@
+{
+ "ddr_bytes_per_clk": 15.557277055332493,
+ "ddr_MBps": 2222.465928293634,
+ "packet_MB_per_img": 4.175872,
+ "layers": [
+  {
+   "name": "conv0",
+   "hw": 32,
+   "n_ib": 1,
+   "n_ob": 2,
+   "pkt": 8192
+  },
+  {
+   "name": "conv1",
+   "hw": 32,
+   "n_ib": 3,
+   "n_ob": 2,
+   "pkt": 16384
+  },
+  {
+   "name": "conv2",
+   "hw": 16,
+   "n_ib": 3,
+   "n_ob": 4,
+   "pkt": 16384
+  },
+  {
+   "name": "conv3",
+   "hw": 16,
+   "n_ib": 5,
+   "n_ob": 4,
+   "pkt": 24576
+  },
+  {
+   "name": "conv4",
+   "hw": 8,
+   "n_ib": 5,
+   "n_ob": 8,
+   "pkt": 24576
+  },
+  {
+   "name": "conv5",
+   "hw": 8,
+   "n_ib": 9,
+   "n_ob": 8,
+   "pkt": 40960
+  },
+  {
+   "name": "conv6",
+   "hw": 8,
+   "n_ib": 9,
+   "n_ob": 8,
+   "pkt": 40960
+  },
+  {
+   "name": "conv7",
+   "hw": 4,
+   "n_ib": 9,
+   "n_ob": 16,
+   "pkt": 40960
+  },
+  {
+   "name": "conv8",
+   "hw": 4,
+   "n_ib": 18,
+   "n_ob": 16,
+   "pkt": 77824
+  },
+  {
+   "name": "conv9",
+   "hw": 4,
+   "n_ib": 18,
+   "n_ob": 16,
+   "pkt": 77824
+  },
+  {
+   "name": "conv10",
+   "hw": 2,
+   "n_ib": 18,
+   "n_ob": 16,
+   "pkt": 77824
+  },
+  {
+   "name": "conv11",
+   "hw": 2,
+   "n_ib": 18,
+   "n_ob": 16,
+   "pkt": 77824
+  },
+  {
+   "name": "conv12",
+   "hw": 2,
+   "n_ib": 18,
+   "n_ob": 16,
+   "pkt": 77824
+  },
+  {
+   "name": "fc1",
+   "hw": 1,
+   "n_ib": 2,
+   "n_ob": 16,
+   "pkt": 12288
+  },
+  {
+   "name": "fc2",
+   "hw": 1,
+   "n_ib": 2,
+   "n_ob": 16,
+   "pkt": 12288
+  },
+  {
+   "name": "OUT",
+   "hw": 1,
+   "n_ib": 2,
+   "n_ob": 1,
+   "pkt": 12288
+  }
+ ]
+}

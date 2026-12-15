@@ -1,0 +1,18 @@
+mnist_Gshr_lenet5_s0_hft3_is0.3_lr0.02  gate configurations=61470  device=mps
+ep00 train=0.1959 acc=0.9803 tau=1.000 hard_acc=0.1105 maxp=0.14 [6s]
+ep01 train=0.0507 acc=0.9861 tau=0.762 hard_acc=0.2315 maxp=0.21 [12s]
+ep02 train=0.0331 acc=0.9877 tau=0.580 hard_acc=0.3347 maxp=0.32 [18s]
+ep03 train=0.0240 acc=0.9894 tau=0.442 hard_acc=0.4180 maxp=0.45 [24s]
+ep04 train=0.0170 acc=0.9899 tau=0.336 hard_acc=0.4806 maxp=0.61 [29s]
+ep05 train=0.0096 acc=0.9886 tau=0.256 hard_acc=0.7369 maxp=0.70 [35s]
+ep06 train=0.0084 acc=0.9895 tau=0.195 hard_acc=0.7823 maxp=0.77 [41s]
+ep07 train=0.0060 acc=0.9906 tau=0.149 hard_acc=0.8599 maxp=0.82 [47s]
+ep08 train=0.0071 acc=0.9882 tau=0.113 hard_acc=0.9536 maxp=0.86 [53s]
+ep09 train=0.0071 acc=0.9889 tau=0.086 hard_acc=0.9302 maxp=0.89 [59s]
+ep10 train=0.0065 acc=0.9897 tau=0.066 hard_acc=0.9608 maxp=0.92 [65s]
+ep11 train=0.0063 acc=0.9894 tau=0.050 hard_acc=0.9750 maxp=0.94 [70s]
+ep12 train=0.0066 acc=0.9892 STE tau=0.050 hard_acc=0.9892 maxp=1.00 [76s]
+ep13 train=0.0065 acc=0.9893 STE tau=0.050 hard_acc=0.9893 maxp=1.00 [82s]
+ep14 train=0.0066 acc=0.9899 STE tau=0.050 hard_acc=0.9899 maxp=1.00 [88s]
+final hard (deployed) accuracy 0.9899   saved ./results/lenet5/mnist_Gshr_lenet5_s0_hft3_is0.3_lr0.02.pt
+GATE_DONE

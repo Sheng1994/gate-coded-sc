@@ -1,0 +1,6 @@
+5-layer gate CNN init_std=0.3 ep0 tau=1.0 train=2.2305 hard_acc=0.1597
+5-layer gate CNN init_std=0.3 ep1 tau=0.3 train=1.9413 hard_acc=0.1375
+5-layer gate CNN init_std=0.3 ep2 tau=0.05 train=1.7025 hard_acc=0.3662
+5-layer gate CNN init_std=2.0 ep0 tau=1.0 train=1.9704 hard_acc=0.1045
+5-layer gate CNN init_std=2.0 ep1 tau=0.3 train=1.6516 hard_acc=0.1116
+5-layer gate CNN init_std=2.0 ep2 tau=0.05 train=1.4636 hard_acc=0.4861

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the paper."
+title: "Gate-Coded Stochastic Computing: artifact"
+authors:
+  - family-names: Lu
+    given-names: Sheng
+    orcid: "https://orcid.org/0009-0001-2570-0690"
+  - family-names: Pan
+    given-names: Chenyun
+    orcid: "https://orcid.org/0000-0001-9161-1728"
+license: MIT
+repository-code: "https://github.com/Sheng1994/gate-coded-sc"
+preferred-citation:
+  type: conference-paper
+  title: "Gate-Coded Stochastic Computing: FPGA Neural-Network Accelerators with Runtime-Programmable Logic-Gate Synapses"
+  authors:
+    - family-names: Lu
+      given-names: Sheng
+    - family-names: Pan
+      given-names: Chenyun
+  collection-title: "Proceedings of the 2027 ACM/SIGDA International Symposium on Field Programmable Gate Arrays (FPGA '27)"
+  publisher:
+    name: ACM
+  year: 2027
+  doi: "10.1145/3831584.3874721"

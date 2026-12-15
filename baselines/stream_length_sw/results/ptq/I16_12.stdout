@@ -1,0 +1,5 @@
+FP32 teacher, input and activations on Ls=[16, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12, 12]: 92.12%
+int4     rtn+affine   test  92.64  test_a  92.42  test_b  92.86  (16.3s)
+int4     gptq+affine  test  92.87  test_a  92.70  test_b  93.04  (28.6s)
+int3     rtn+affine   test  91.75  test_a  91.76  test_b  91.74  (16.3s)
+int3     gptq+affine  test  92.67  test_a  92.46  test_b  92.88  (28.4s)

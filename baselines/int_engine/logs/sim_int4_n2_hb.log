@@ -1,0 +1,154 @@
+heartbeat clk 20000 t=199995000 eng_state 3 busy 1 fetch_busy 0 layer 0 writes 1402 bad 0 got 011011000
+heartbeat clk 40000 t=399995000 eng_state 3 busy 1 fetch_busy 0 layer 0 writes 3902 bad 0 got 011011001
+heartbeat clk 60000 t=599995000 eng_state 3 busy 1 fetch_busy 0 layer 0 writes 6392 bad 0 got 011011010
+progress t=744465000 layer 0 batch 0 writes 8192 bad 0
+heartbeat clk 80000 t=799995000 eng_state 3 busy 1 fetch_busy 0 layer 1 writes 8248 bad 0 got 011011000
+heartbeat clk 100000 t=999995000 eng_state 3 busy 1 fetch_busy 0 layer 1 writes 8456 bad 0 got 011011001
+heartbeat clk 120000 t=1199995000 eng_state 3 busy 1 fetch_busy 0 layer 1 writes 8666 bad 0 got 011011010
+heartbeat clk 140000 t=1399995000 eng_state 3 busy 1 fetch_busy 0 layer 1 writes 8874 bad 0 got 011011000
+heartbeat clk 160000 t=1599995000 eng_state 3 busy 1 fetch_busy 0 layer 1 writes 9082 bad 0 got 011011001
+heartbeat clk 180000 t=1799995000 eng_state 3 busy 1 fetch_busy 0 layer 1 writes 9290 bad 0 got 011011010
+heartbeat clk 200000 t=1999995000 eng_state 3 busy 1 fetch_busy 0 layer 1 writes 9498 bad 0 got 011011000
+heartbeat clk 220000 t=2199995000 eng_state 3 busy 1 fetch_busy 0 layer 1 writes 9706 bad 0 got 011011001
+heartbeat clk 240000 t=2399995000 eng_state 3 busy 1 fetch_busy 0 layer 1 writes 9914 bad 0 got 011011010
+heartbeat clk 260000 t=2599995000 eng_state 3 busy 1 fetch_busy 0 layer 1 writes 10122 bad 0 got 011011000
+progress t=2712255000 layer 1 batch 0 writes 10240 bad 0
+heartbeat clk 280000 t=2799995000 eng_state 3 busy 1 fetch_busy 0 layer 2 writes 10604 bad 0 got 011011001
+heartbeat clk 300000 t=2999995000 eng_state 3 busy 1 fetch_busy 0 layer 2 writes 11434 bad 0 got 011011010
+heartbeat clk 320000 t=3199995000 eng_state 3 busy 1 fetch_busy 0 layer 2 writes 12266 bad 0 got 011011000
+heartbeat clk 340000 t=3399995000 eng_state 3 busy 1 fetch_busy 0 layer 2 writes 13096 bad 0 got 011011001
+heartbeat clk 360000 t=3599995000 eng_state 3 busy 1 fetch_busy 0 layer 2 writes 13926 bad 0 got 011011010
+progress t=3698685000 layer 2 batch 0 writes 14336 bad 0
+heartbeat clk 380000 t=3799995000 eng_state 3 busy 1 fetch_busy 0 layer 3 writes 14398 bad 0 got 011011000
+heartbeat clk 400000 t=3999995000 eng_state 3 busy 1 fetch_busy 0 layer 3 writes 14524 bad 0 got 011011001
+heartbeat clk 420000 t=4199995000 eng_state 3 busy 1 fetch_busy 0 layer 3 writes 14648 bad 0 got 011011010
+heartbeat clk 440000 t=4399995000 eng_state 3 busy 1 fetch_busy 0 layer 3 writes 14772 bad 0 got 011011000
+heartbeat clk 460000 t=4599995000 eng_state 3 busy 1 fetch_busy 0 layer 3 writes 14898 bad 0 got 011011001
+heartbeat clk 480000 t=4799995000 eng_state 3 busy 1 fetch_busy 0 layer 3 writes 15022 bad 0 got 011011010
+heartbeat clk 500000 t=4999995000 eng_state 3 busy 1 fetch_busy 0 layer 3 writes 15146 bad 0 got 011011000
+heartbeat clk 520000 t=5199995000 eng_state 3 busy 1 fetch_busy 0 layer 3 writes 15272 bad 0 got 011011001
+progress t=5340475000 layer 3 batch 0 writes 15360 bad 0
+heartbeat clk 540000 t=5399995000 eng_state 3 busy 1 fetch_busy 0 layer 4 writes 15506 bad 0 got 011011010
+heartbeat clk 560000 t=5599995000 eng_state 3 busy 1 fetch_busy 0 layer 4 writes 16002 bad 0 got 011011000
+heartbeat clk 580000 t=5799995000 eng_state 3 busy 1 fetch_busy 0 layer 4 writes 16498 bad 0 got 011011001
+heartbeat clk 600000 t=5999995000 eng_state 3 busy 1 fetch_busy 0 layer 4 writes 16994 bad 0 got 011011010
+progress t=6166425000 layer 4 batch 0 writes 17408 bad 0
+heartbeat clk 620000 t=6199995000 eng_state 3 busy 1 fetch_busy 0 layer 5 writes 17454 bad 0 got 011011000
+  layer 5 img 1 word 29: got 00800000000000000800 want 00400000000000000800
+  layer 5 img 1 word 127: got 28427180000000101800 want 28426180000000001800
+  layer 5 img 0 word 131: got 00820000600000000041 want 00820000400000000041
+  layer 5 img 0 word 195: got 20021000010000009020 want 18021000010000009020
+heartbeat clk 640000 t=6399995000 eng_state 3 busy 1 fetch_busy 0 layer 5 writes 17730 bad 4 got 011011001
+  layer 5 img 1 word 212: got 0100020c000000000000 want 0100018c000000000000
+  layer 5 img 1 word 252: got 00ca0000000004000041 want 00c80000000004000041
+  layer 5 img 0 word 362: got 000000800c0004000000 want 000000800c0002000000
+heartbeat clk 660000 t=6599995000 eng_state 3 busy 1 fetch_busy 0 layer 5 writes 18006 bad 7 got 011011010
+  layer 5 img 1 word 284: got 01800000080000008c00 want 01800000080000008800
+heartbeat clk 680000 t=6799995000 eng_state 3 busy 1 fetch_busy 0 layer 5 writes 18283 bad 9 got 011011000
+heartbeat clk 700000 t=6999995000 eng_state 3 busy 1 fetch_busy 0 layer 5 writes 18560 bad 13 got 011011001
+heartbeat clk 720000 t=7199995000 eng_state 3 busy 1 fetch_busy 0 layer 5 writes 18836 bad 20 got 011011010
+heartbeat clk 740000 t=7399995000 eng_state 3 busy 1 fetch_busy 0 layer 5 writes 19112 bad 20 got 011011000
+heartbeat clk 760000 t=7599995000 eng_state 3 busy 1 fetch_busy 0 layer 5 writes 19390 bad 24 got 011011001
+progress t=7647735000 layer 5 batch 0 writes 19456 bad 24
+  layer 6 img 0 word 0: got 294020000000c6200401 want 294020000000c6208401
+  layer 6 img 0 word 9: got 00020100002800000000 want 00020080002800000000
+  layer 6 img 0 word 10: got 11460000002800000000 want 09460000002800000000
+heartbeat clk 780000 t=7799995000 eng_state 3 busy 1 fetch_busy 0 layer 6 writes 19508 bad 30 got 011011010
+heartbeat clk 800000 t=7999995000 eng_state 3 busy 1 fetch_busy 0 layer 6 writes 19576 bad 34 got 011011000
+heartbeat clk 820000 t=8199995000 eng_state 3 busy 1 fetch_busy 0 layer 6 writes 19646 bad 43 got 011011001
+heartbeat clk 840000 t=8399995000 eng_state 3 busy 1 fetch_busy 1 layer 6 writes 19714 bad 48 got 011011010
+heartbeat clk 860000 t=8599995000 eng_state 3 busy 1 fetch_busy 1 layer 6 writes 19784 bad 55 got 011011000
+heartbeat clk 880000 t=8799995000 eng_state 3 busy 1 fetch_busy 0 layer 6 writes 19854 bad 64 got 011011001
+heartbeat clk 900000 t=8999995000 eng_state 3 busy 1 fetch_busy 0 layer 6 writes 19922 bad 70 got 011011010
+progress t=9129045000 layer 6 batch 0 writes 19968 bad 79
+  layer 7 img 0 word 22: got 00000000014800000000 want 00000000015000000000
+  layer 7 img 0 word 8: got 00040000000044000000 want 00020000000044000020
+  layer 7 img 0 word 24: got 08c00004002800000003 want 08800004002800000003
+heartbeat clk 920000 t=9199995000 eng_state 3 busy 1 fetch_busy 1 layer 7 writes 20064 bad 98 got 011011000
+heartbeat clk 940000 t=9399995000 eng_state 3 busy 1 fetch_busy 0 layer 7 writes 20338 bad 148 got 011011001
+heartbeat clk 960000 t=9599995000 eng_state 3 busy 1 fetch_busy 1 layer 7 writes 20608 bad 205 got 011011010
+heartbeat clk 980000 t=9799995000 eng_state 3 busy 1 fetch_busy 1 layer 7 writes 20882 bad 265 got 011011000
+progress t=9879795000 layer 7 batch 0 writes 20992 bad 284
+  layer 8 img 0 word 0: got 004001000000c0300020 want 004001800000c0300020
+  layer 8 img 0 word 18: got 0280008809000003a800 want 0280008808000003a800
+  layer 8 img 0 word 5: got 000c0000000080030002 want 000c00000000c0030002
+heartbeat clk 1000000 t=9999995000 eng_state 3 busy 1 fetch_busy 1 layer 8 writes 21070 bad 313 got 011011001
+heartbeat clk 1020000 t=10199995000 eng_state 3 busy 1 fetch_busy 1 layer 8 writes 21208 bad 345 got 011011010
+heartbeat clk 1040000 t=10399995000 eng_state 3 busy 1 fetch_busy 1 layer 8 writes 21346 bad 389 got 011011000
+heartbeat clk 1060000 t=10599995000 eng_state 3 busy 1 fetch_busy 0 layer 8 writes 21484 bad 414 got 011011001
+heartbeat clk 1080000 t=10799995000 eng_state 3 busy 1 fetch_busy 0 layer 8 writes 21622 bad 458 got 011011010
+heartbeat clk 1100000 t=10999995000 eng_state 3 busy 1 fetch_busy 0 layer 8 writes 21758 bad 494 got 011011000
+heartbeat clk 1120000 t=11199995000 eng_state 3 busy 1 fetch_busy 1 layer 8 writes 21896 bad 528 got 011011001
+progress t=11372685000 layer 8 batch 0 writes 22016 bad 563
+  layer 9 img 0 word 0: got 22004080200940108060 want 22004080200940110060
+  layer 9 img 0 word 4: got 4040200425380a100060 want 4040200405300a100060
+  layer 9 img 0 word 5: got 19003024000004208c02 want 19003024000004210c02
+heartbeat clk 1140000 t=11399995000 eng_state 3 busy 1 fetch_busy 1 layer 9 writes 22020 bad 566 got 011011010
+heartbeat clk 1160000 t=11599995000 eng_state 3 busy 1 fetch_busy 1 layer 9 writes 22054 bad 582 got 011011000
+heartbeat clk 1180000 t=11799995000 eng_state 3 busy 1 fetch_busy 0 layer 9 writes 22088 bad 597 got 011011001
+heartbeat clk 1200000 t=11999995000 eng_state 3 busy 1 fetch_busy 0 layer 9 writes 22122 bad 609 got 011011010
+heartbeat clk 1220000 t=12199995000 eng_state 3 busy 1 fetch_busy 0 layer 9 writes 22158 bad 629 got 011011000
+heartbeat clk 1240000 t=12399995000 eng_state 3 busy 1 fetch_busy 1 layer 9 writes 22192 bad 647 got 011011001
+heartbeat clk 1260000 t=12599995000 eng_state 3 busy 1 fetch_busy 1 layer 9 writes 22226 bad 661 got 011011010
+heartbeat clk 1280000 t=12799995000 eng_state 3 busy 1 fetch_busy 1 layer 9 writes 22260 bad 672 got 011011000
+progress t=12860715000 layer 9 batch 0 writes 22272 bad 680
+  layer 10 img 0 word 0: got 2080102c211888900066 want 20801028211888900066
+  layer 10 img 0 word 4: got 0148c010000002000000 want 0148c010000000000000
+  layer 10 img 0 word 8: got 00120300000140108ca0 want 001203000001401088a0
+heartbeat clk 1300000 t=12999995000 eng_state 1 busy 1 fetch_busy 1 layer 10 writes 22320 bad 694 got 011011001
+heartbeat clk 1320000 t=13199995000 eng_state 1 busy 1 fetch_busy 1 layer 10 writes 22384 bad 711 got 011011010
+heartbeat clk 1340000 t=13399995000 eng_state 3 busy 1 fetch_busy 1 layer 10 writes 22446 bad 735 got 011011000
+heartbeat clk 1360000 t=13599995000 eng_state 3 busy 1 fetch_busy 1 layer 10 writes 22504 bad 756 got 011011001
+progress t=13661745000 layer 10 batch 0 writes 22528 bad 764
+  layer 11 img 0 word 0: got 00060000001246800020 want 00080000001246800020
+  layer 11 img 0 word 8: got 2280960c006000002c00 want 2280960c005800002c00
+  layer 11 img 0 word 9: got 104005388060060480a0 want 1040053c8060060480a0
+heartbeat clk 1380000 t=13799995000 eng_state 3 busy 1 fetch_busy 1 layer 11 writes 22564 bad 781 got 011011010
+heartbeat clk 1400000 t=13999995000 eng_state 1 busy 1 fetch_busy 1 layer 11 writes 22624 bad 794 got 011011000
+heartbeat clk 1420000 t=14199995000 eng_state 1 busy 1 fetch_busy 1 layer 11 writes 22688 bad 817 got 011011001
+heartbeat clk 1440000 t=14399995000 eng_state 1 busy 1 fetch_busy 1 layer 11 writes 22752 bad 841 got 011011010
+progress t=14490705000 layer 11 batch 0 writes 22784 bad 849
+heartbeat clk 1460000 t=14599995000 eng_state 1 busy 1 fetch_busy 1 layer 12 writes 22792 bad 852 got 011011000
+  layer 12 img 0 word 4: got 03440104100850e70947 want 034401040f0850e70947
+  layer 12 img 0 word 8: got 08040105a11044f5c060 want 08040105811044f5c060
+  layer 12 img 0 word 9: got 23400784871042400020 want 23400784871042300020
+heartbeat clk 1480000 t=14799995000 eng_state 3 busy 1 fetch_busy 1 layer 12 writes 22806 bad 857 got 011011001
+heartbeat clk 1500000 t=14999995000 eng_state 3 busy 1 fetch_busy 1 layer 12 writes 22822 bad 864 got 011011010
+heartbeat clk 1520000 t=15199995000 eng_state 3 busy 1 fetch_busy 1 layer 12 writes 22836 bad 870 got 011011000
+progress t=15319665000 layer 12 batch 0 writes 22848 bad 873
+  layer 13 img 0 word 10: got 03c0e5aca03002000001 want 03c0e5aca03002000000
+heartbeat clk 1540000 t=15399995000 eng_state 1 busy 1 fetch_busy 1 layer 13 writes 22888 bad 879 got 011011001
+  layer 13 img 0 word 28: got 0000c0000103160001e0 want 0000c0000003160001e0
+progress t=15445495000 layer 13 batch 0 writes 22912 bad 881
+  layer 14 img 0 word 0: got 009a9218000348b1b80f want 005a9218000348b1b80f
+  layer 14 img 0 word 2: got 4288068c8c7b925714c1 want 4288068c8c7b924714c1
+  layer 14 img 0 word 12: got 4880a040a53b5cf5b1cb want 4840a040a53b5cf5b1cb
+progress t=15578135000 layer 14 batch 0 writes 22976 bad 908
+  OUT mismatch img 0 j 0: got 130108 want 130128
+  OUT mismatch img 0 j 1: got 127370 want 127344
+  OUT mismatch img 0 j 3: got 8788 want 8773
+  OUT mismatch img 0 j 4: got 130390 want 130416
+  OUT mismatch img 0 j 5: got 156 want 135
+images 2/2  batch cycles 1549887 (774943 per image)  packet wait 153531 cycles  wall 1558085 cycles
+ddr beats 1044206 (8 MB)  axi error 0
+  layer  0 bad words per image: 0 0
+  layer  1 bad words per image: 0 0
+  layer  2 bad words per image: 0 0
+  layer  3 bad words per image: 0 0
+  layer  4 bad words per image: 0 0
+  layer  5 bad words per image: 10 14
+  layer  6 bad words per image: 23 32
+  layer  7 bad words per image: 82 123
+  layer  8 bad words per image: 128 151
+  layer  9 bad words per image: 48 69
+  layer 10 bad words per image: 39 45
+  layer 11 bad words per image: 37 48
+  layer 12 bad words per image: 6 18
+  layer 13 bad words per image: 2 6
+  layer 14 bad words per image: 10 17
+checked: layer words 22976 (908 bad)  OUT counts 20 (19 bad)  pred 0 bad
+FAIL tb_vgg_top N=2 errors=927
+- /home/sheng/Work/rebuttal1127/int_engine/hw/sim/tb_vgg_top.v:209: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 16ms; walltime 3.142 s; speed 4.962 ms/s
+- Verilator: cpu 3.141 s on 1 threads; alloced 194 MB

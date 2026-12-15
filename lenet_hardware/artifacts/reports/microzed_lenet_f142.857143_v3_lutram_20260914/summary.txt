@@ -1,0 +1,14 @@
+part xc7z020clg400-1
+top cpsnn_lenet_axil_top
+freq_mhz 142.857143
+tag v3_lutram_20260914
+impl_strategy Vivado Implementation Defaults
+lut 29724
+lutram 6099
+ff 32778
+dsp 0
+bram36 24
+wns_ns 0.091158
+whs_ns 0.010200
+tns_ns 0.000000
+status write_bitstream Complete!

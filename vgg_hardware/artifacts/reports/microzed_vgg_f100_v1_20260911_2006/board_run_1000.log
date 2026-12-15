@@ -1,0 +1,54 @@
+=== reboot
+reboot; rc=$?; echo __SCNN_UART_DONE__:$rc
+Broadcast message from root@zynq (tty
+ for reboot NOW!
+INIT: Switching to runlevel: 6
+__SCNN_UART
+INIT: Sending processes the TERM signal
+root@zynq:~# 
+INIT: 
+Stopping Dropbear SSH server: stopped /usr/sbin/dropbear (pid 871)
+dropbear.
+Stopping tcf-agent: OK
+Deconfiguring network interfaces... done.
+Sending all processes the TERM signal...
+timeout waiting for __SCNN_UART_DONE__
+=== login
+['root@zynq:~# ', 'root@zynq:~#']
+=== program PL
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported soft debug core(s) in it.
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported soft debug core(s) in it.
+DONE_STATUS 1
+programmed /home/sheng/Work/cpsnn_vgg/artifacts/reports/microzed_vgg_f100_v1_20260911_2006/cpsnn_vgg.bit
+=== bundle
+upload driver
+sh /run/lst.sh; rc=$?; echo __SCNN_UART_DONE__:$rc
+drwxr-xr-x    2 root     root          4096 Jan  1  1980 .
+drwxr-xr-x   10 root     root          4096 Jan  1 00:00 ..
+-rwxr-xr-x    1 root     root        494152 Jan  1 00:02 cpsnn_vgg_run_arm
+-rwxr-xr-x    1 root     root        260790 Jan  1 00:02 cpsnn_vgg_run_arm.gz
+-rwxr-xr-x    1 root     root           448 Jan  1  1980 desc.bin
+-rwxr-xr-x    1 root     root           176 Jan  1  1980 desc.bin.gz
+-rwxr-xr-x    1 root     root       7952384 Jan  1  1980 gates.bin
+-rwxr-xr-x    1 root     root       7545030 Jan  1  1980 gates.bin.gz
+-rwxr-xr-x    1 root     root         44000 Jan  1  1980 golden.bin
+-rwxr-xr-x    1 root     root         13464 Jan  1  1980 golden.bin.gz
+-rwxr-xr-x    1 root     root       3072000 Jan  1  1980 images.bin
+-rwxr-xr-x    1 root     root       2824346 Jan  1  1980 images.bin.gz
+-rwxr-xr-x    1 root     root          1000 Jan  1  1980 labels.bin
+-rwxr-xr-x    1 root     root           517 Jan  1  1980 labels.bin.gz
+6663e2093134cc46cd7624555e31917577fb2316fa1beada740c93d8b814ef3a  desc.bin
+98e0c8c1876d500f7c712779653435bb4f4a866754954a1bdf5330859615642e  gates.bin
+a3c0377a1f0279a8562dfe090a9a54efba0330c9f64d72ee412498c4967a4cdf  golden.bin
+f167149948fc8fe0b9a76ba86421e987817f98b63761ba9415c5d42664d51f03  images.bin
+636a087e604331a0b9dafc94b6e9ade0c9cec72c4400d12473ccdb3e264474c1  labels.bin
+8384c17d6f1005dbabc22f17bdb18180475a1492cccfa9cb7605ebb5db08a63a  cpsnn_vgg_run_arm
+__SCNN_UART_DONE__:0
+=== run
+sh /run/run_vgg.sh; rc=$?; echo __SCNN_UART_DONE__:$rc
+capability 0x56473162 (VG16, batch 2), 14 layers
+gate packets: 7.95 MB at 0x30000000 in 94 ms
+1000 images: 15112.8 ms wall (66.17 img/s end to end)
+accelerator: 1000 images, 1511235540 batch cycles = 15.11 ms/img at 100 MHz (66.17 img/s); waited 119700540 cycles (7.9%) for packets; 497025024 DDR beats = 3976.2 MB (263 MB/s); axi error 0
+accuracy 170/1000 = 17.00%   predictions differing from golden: 0   count vectors differing: 0
+__SCNN_UART_DONE__:0

@@ -1,0 +1,4 @@
+Running as unit: sb_sim2_1_2_0.scope; invocation ID: 4a51a4b2ca3e48859093c90d8c8e3754
+images 20/20  batch cycles 15502674 (775133 per image)  packet wait 1538955 cycles  wall 15510881 cycles
+checked: layer words 229760 (0 bad)  OUT counts 200 (0 bad)  pred 0 bad
+PASS tb_vgg_top N=20

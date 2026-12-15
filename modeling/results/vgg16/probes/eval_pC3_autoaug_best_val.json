@@ -1,0 +1,11 @@
+{
+ "ckpt": "results/vgg16/probes/pC3_autoaug_best.pt",
+ "split": "val",
+ "images": 5000,
+ "hard": 0.3788,
+ "hard_bn": 0.3788,
+ "hard_bn_q": 0.3662,
+ "deploy": 0.3662,
+ "hard_bnq_q": 0.3766,
+ "deploy_bnq": 0.3766
+}

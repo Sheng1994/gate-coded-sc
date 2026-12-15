@@ -1,0 +1,168 @@
+I16_4: method=layer_recon calibration images=4096 (labels not used), device=cuda
+FP32 native 0.9364 | black padding 0.9373 | 17-level input 0.9268 | 17-level input+activations 0.9068
+
+[conv0] fan-in 27, 64 outputs, 256 images x 1024 positions
+    scale iter 1: nmse_z=0.1529 cos_z=0.9204 nmse_relu=0.1503 s=[0.0003, 0.3042]
+    scale iter 2: nmse_z=0.1714 cos_z=0.9103 nmse_relu=0.1712 s=[0.0004, 0.3042]
+    scale iter 3: nmse_z=0.1742 cos_z=0.9087 nmse_relu=0.1754 s=[-0.0341, 0.3042]
+    recon iter 1: 213 gate changes in 10 sweeps  nmse_z=0.0625 cos_z=0.9682 nmse_relu=0.0737 s=[0.0004, 0.3626]
+    recon iter 2: 18 gate changes in 10 sweeps  nmse_z=0.0581 cos_z=0.9705 nmse_relu=0.0686 s=[0.0004, 0.3737]
+    recon iter 3: 1 gate changes in 10 sweeps  nmse_z=0.0577 cos_z=0.9707 nmse_relu=0.0685 s=[0.0004, 0.3737]
+  final: calib nmse_z=0.0577 cos_z=0.9707 nmse_relu=0.0685 s=[0.0004, 0.3737] | holdout nmse_z=0.0596
+  [0.9s]
+
+[conv1] fan-in 576, 64 outputs, 256 images x 1024 positions
+    scale iter 1: nmse_z=0.2163 cos_z=0.8853 nmse_relu=0.2231 s=[0.0091, 0.0607]
+    scale iter 2: nmse_z=0.2459 cos_z=0.8684 nmse_relu=0.2522 s=[0.0116, 0.0746]
+    scale iter 3: nmse_z=0.2841 cos_z=0.8461 nmse_relu=0.2975 s=[0.0128, 0.1210]
+    recon iter 1: 1075 gate changes in 10 sweeps  nmse_z=0.1322 cos_z=0.9316 nmse_relu=0.1474 s=[0.0094, 0.0605]
+    recon iter 2: 1228 gate changes in 10 sweeps  nmse_z=0.1159 cos_z=0.9402 nmse_relu=0.1315 s=[0.0095, 0.0591]
+    recon iter 3: 1282 gate changes in 10 sweeps  nmse_z=0.1097 cos_z=0.9436 nmse_relu=0.1249 s=[0.0095, 0.0586]
+  final: calib nmse_z=0.1097 cos_z=0.9436 nmse_relu=0.1249 s=[0.0095, 0.0586] | holdout nmse_z=0.1116
+  [1.2s]
+
+[conv2] fan-in 576, 128 outputs, 1024 images x 256 positions
+    scale iter 1: nmse_z=0.1527 cos_z=0.9205 nmse_relu=0.1789 s=[0.0067, 0.0190]
+    scale iter 2: nmse_z=0.1507 cos_z=0.9216 nmse_relu=0.1774 s=[0.0070, 0.0231]
+    scale iter 3: nmse_z=0.1569 cos_z=0.9182 nmse_relu=0.1861 s=[0.0072, 0.0290]
+    recon iter 1: 2332 gate changes in 10 sweeps  nmse_z=0.1257 cos_z=0.9351 nmse_relu=0.1531 s=[0.0070, 0.0224]
+    recon iter 2: 2722 gate changes in 10 sweeps  nmse_z=0.1168 cos_z=0.9398 nmse_relu=0.1436 s=[0.0068, 0.0219]
+    recon iter 3: 2615 gate changes in 10 sweeps  nmse_z=0.1121 cos_z=0.9423 nmse_relu=0.1383 s=[0.0067, 0.0215]
+  final: calib nmse_z=0.1121 cos_z=0.9423 nmse_relu=0.1383 s=[0.0067, 0.0215] | holdout nmse_z=0.1121
+  [2.0s]
+
+[conv3] fan-in 1152, 128 outputs, 1024 images x 256 positions
+    scale iter 1: nmse_z=0.1156 cos_z=0.9404 nmse_relu=0.2223 s=[0.0039, 0.0061]
+    scale iter 2: nmse_z=0.1142 cos_z=0.9412 nmse_relu=0.2211 s=[0.0040, 0.0070]
+    scale iter 3: nmse_z=0.1147 cos_z=0.9409 nmse_relu=0.2230 s=[0.0040, 0.0077]
+    recon iter 1: 2251 gate changes in 10 sweeps  nmse_z=0.1028 cos_z=0.9472 nmse_relu=0.2134 s=[0.0042, 0.0069]
+    recon iter 2: 2736 gate changes in 10 sweeps  nmse_z=0.0992 cos_z=0.9491 nmse_relu=0.2073 s=[0.0042, 0.0069]
+    recon iter 3: 3113 gate changes in 10 sweeps  nmse_z=0.0968 cos_z=0.9504 nmse_relu=0.2028 s=[0.0042, 0.0070]
+  final: calib nmse_z=0.0968 cos_z=0.9504 nmse_relu=0.2028 s=[0.0042, 0.0070] | holdout nmse_z=0.0978
+  [3.0s]
+
+[conv4] fan-in 1152, 256 outputs, 4096 images x 64 positions
+    scale iter 1: nmse_z=0.1240 cos_z=0.9360 nmse_relu=0.2678 s=[0.0056, 0.0091]
+    scale iter 2: nmse_z=0.1267 cos_z=0.9345 nmse_relu=0.2658 s=[0.0067, 0.0117]
+    scale iter 3: nmse_z=0.1358 cos_z=0.9296 nmse_relu=0.2768 s=[0.0076, 0.0147]
+    recon iter 1: 4759 gate changes in 10 sweeps  nmse_z=0.1108 cos_z=0.9430 nmse_relu=0.2446 s=[0.0057, 0.0093]
+    recon iter 2: 5364 gate changes in 10 sweeps  nmse_z=0.1062 cos_z=0.9454 nmse_relu=0.2365 s=[0.0056, 0.0094]
+    recon iter 3: 6106 gate changes in 10 sweeps  nmse_z=0.1033 cos_z=0.9469 nmse_relu=0.2309 s=[0.0056, 0.0094]
+  final: calib nmse_z=0.1033 cos_z=0.9469 nmse_relu=0.2309 s=[0.0056, 0.0094] | holdout nmse_z=0.1035
+  [5.5s]
+
+[conv5] fan-in 2304, 256 outputs, 4096 images x 64 positions
+    scale iter 1: nmse_z=0.1501 cos_z=0.9219 nmse_relu=0.3246 s=[0.0000, 0.0046]
+    scale iter 2: nmse_z=0.1486 cos_z=0.9227 nmse_relu=0.3202 s=[0.0000, 0.0055]
+    scale iter 3: nmse_z=0.1501 cos_z=0.9219 nmse_relu=0.3235 s=[0.0000, 0.0068]
+    recon iter 1: 6277 gate changes in 10 sweeps  nmse_z=0.1298 cos_z=0.9329 nmse_relu=0.3198 s=[0.0000, 0.0056]
+    recon iter 2: 8581 gate changes in 10 sweeps  nmse_z=0.1226 cos_z=0.9367 nmse_relu=0.3124 s=[0.0000, 0.0055]
+    recon iter 3: 8892 gate changes in 10 sweeps  nmse_z=0.1187 cos_z=0.9388 nmse_relu=0.3055 s=[0.0000, 0.0054]
+  final: calib nmse_z=0.1187 cos_z=0.9388 nmse_relu=0.3055 s=[0.0000, 0.0054] | holdout nmse_z=0.1191
+  [8.6s]
+
+[conv6] fan-in 2304, 256 outputs, 4096 images x 64 positions
+    scale iter 1: nmse_z=0.1565 cos_z=0.9184 nmse_relu=0.4563 s=[0.0000, 0.0041]
+    scale iter 2: nmse_z=0.1554 cos_z=0.9190 nmse_relu=0.4438 s=[0.0000, 0.0052]
+    scale iter 3: nmse_z=0.1578 cos_z=0.9177 nmse_relu=0.4433 s=[0.0000, 0.0063]
+    recon iter 1: 7431 gate changes in 10 sweeps  nmse_z=0.1375 cos_z=0.9287 nmse_relu=0.4301 s=[0.0000, 0.0052]
+    recon iter 2: 10429 gate changes in 10 sweeps  nmse_z=0.1302 cos_z=0.9326 nmse_relu=0.4128 s=[0.0000, 0.0050]
+    recon iter 3: 10856 gate changes in 10 sweeps  nmse_z=0.1263 cos_z=0.9347 nmse_relu=0.3990 s=[0.0000, 0.0049]
+  final: calib nmse_z=0.1263 cos_z=0.9347 nmse_relu=0.3990 s=[0.0000, 0.0049] | holdout nmse_z=0.1272
+  [8.6s]
+
+[conv7] fan-in 2304, 512 outputs, 4096 images x 16 positions
+    scale iter 1: nmse_z=0.1888 cos_z=0.9007 nmse_relu=0.3814 s=[0.0010, 0.0047]
+    scale iter 2: nmse_z=0.1975 cos_z=0.8958 nmse_relu=0.3622 s=[0.0016, 0.0075]
+    scale iter 3: nmse_z=0.2395 cos_z=0.8720 nmse_relu=0.4012 s=[0.0024, 0.0123]
+    recon iter 1: 13135 gate changes in 10 sweeps  nmse_z=0.1675 cos_z=0.9124 nmse_relu=0.3405 s=[0.0010, 0.0047]
+    recon iter 2: 16578 gate changes in 10 sweeps  nmse_z=0.1581 cos_z=0.9176 nmse_relu=0.3216 s=[0.0010, 0.0046]
+    recon iter 3: 19107 gate changes in 10 sweeps  nmse_z=0.1521 cos_z=0.9208 nmse_relu=0.3095 s=[0.0010, 0.0046]
+  final: calib nmse_z=0.1521 cos_z=0.9208 nmse_relu=0.3095 s=[0.0010, 0.0046] | holdout nmse_z=0.1566
+  [5.0s]
+
+[conv8] fan-in 4608, 512 outputs, 4096 images x 16 positions
+    scale iter 1: nmse_z=0.2206 cos_z=0.8828 nmse_relu=0.2184 s=[0.0003, 0.0025]
+    scale iter 2: nmse_z=0.2150 cos_z=0.8860 nmse_relu=0.2080 s=[0.0004, 0.0048]
+    scale iter 3: nmse_z=0.2466 cos_z=0.8680 nmse_relu=0.2355 s=[0.0006, 0.0100]
+    recon iter 1: 16661 gate changes in 10 sweeps  nmse_z=0.1895 cos_z=0.9003 nmse_relu=0.1960 s=[0.0004, 0.0046]
+    recon iter 2: 22517 gate changes in 10 sweeps  nmse_z=0.1774 cos_z=0.9070 nmse_relu=0.1867 s=[0.0004, 0.0045]
+    recon iter 3: 20979 gate changes in 10 sweeps  nmse_z=0.1708 cos_z=0.9106 nmse_relu=0.1806 s=[0.0004, 0.0045]
+  final: calib nmse_z=0.1708 cos_z=0.9106 nmse_relu=0.1806 s=[0.0004, 0.0045] | holdout nmse_z=0.1778
+  [8.0s]
+
+[conv9] fan-in 4608, 512 outputs, 4096 images x 16 positions
+    scale iter 1: nmse_z=0.1645 cos_z=0.9141 nmse_relu=0.1774 s=[0.0000, 0.0018]
+    scale iter 2: nmse_z=0.1875 cos_z=0.9014 nmse_relu=0.2062 s=[0.0000, 0.0029]
+    scale iter 3: nmse_z=0.2523 cos_z=0.8647 nmse_relu=0.2833 s=[0.0001, 0.0055]
+    recon iter 1: 17630 gate changes in 10 sweeps  nmse_z=0.1474 cos_z=0.9234 nmse_relu=0.1593 s=[0.0000, 0.0018]
+    recon iter 2: 21717 gate changes in 10 sweeps  nmse_z=0.1392 cos_z=0.9278 nmse_relu=0.1497 s=[0.0000, 0.0018]
+    recon iter 3: 19505 gate changes in 10 sweeps  nmse_z=0.1347 cos_z=0.9302 nmse_relu=0.1446 s=[0.0000, 0.0018]
+  final: calib nmse_z=0.1347 cos_z=0.9302 nmse_relu=0.1446 s=[0.0000, 0.0018] | holdout nmse_z=0.1389
+  [8.2s]
+
+[conv10] fan-in 4608, 512 outputs, 4096 images x 4 positions
+    scale iter 1: nmse_z=0.1188 cos_z=0.9387 nmse_relu=0.0846 s=[0.0001, 0.0004]
+    scale iter 2: nmse_z=0.1266 cos_z=0.9345 nmse_relu=0.0955 s=[0.0001, 0.0006]
+    scale iter 3: nmse_z=0.1428 cos_z=0.9258 nmse_relu=0.1164 s=[0.0001, 0.0009]
+    recon iter 1: 17851 gate changes in 10 sweeps  nmse_z=0.1047 cos_z=0.9462 nmse_relu=0.0785 s=[0.0001, 0.0004]
+    recon iter 2: 17862 gate changes in 10 sweeps  nmse_z=0.0994 cos_z=0.9490 nmse_relu=0.0757 s=[0.0001, 0.0004]
+    recon iter 3: 18634 gate changes in 10 sweeps  nmse_z=0.0960 cos_z=0.9508 nmse_relu=0.0732 s=[0.0001, 0.0004]
+  final: calib nmse_z=0.0960 cos_z=0.9508 nmse_relu=0.0732 s=[0.0001, 0.0004] | holdout nmse_z=0.0926
+  [4.0s]
+
+[conv11] fan-in 4608, 512 outputs, 4096 images x 4 positions
+    scale iter 1: nmse_z=0.0886 cos_z=0.9546 nmse_relu=0.0600 s=[0.0000, 0.0004]
+    scale iter 2: nmse_z=0.0971 cos_z=0.9502 nmse_relu=0.0678 s=[0.0001, 0.0005]
+    scale iter 3: nmse_z=0.1119 cos_z=0.9424 nmse_relu=0.0812 s=[0.0001, 0.0007]
+    recon iter 1: 17564 gate changes in 10 sweeps  nmse_z=0.0788 cos_z=0.9598 nmse_relu=0.0543 s=[0.0000, 0.0004]
+    recon iter 2: 27234 gate changes in 10 sweeps  nmse_z=0.0730 cos_z=0.9628 nmse_relu=0.0512 s=[0.0000, 0.0004]
+    recon iter 3: 29750 gate changes in 10 sweeps  nmse_z=0.0695 cos_z=0.9646 nmse_relu=0.0490 s=[0.0000, 0.0004]
+  final: calib nmse_z=0.0695 cos_z=0.9646 nmse_relu=0.0490 s=[0.0000, 0.0004] | holdout nmse_z=0.0626
+  [4.1s]
+
+[conv12] fan-in 4608, 512 outputs, 4096 images x 4 positions
+    scale iter 1: nmse_z=0.0795 cos_z=0.9594 nmse_relu=0.0581 s=[0.0001, 0.0224]
+    scale iter 2: nmse_z=186.2061 cos_z=0.0571 nmse_relu=0.0697 s=[0.0001, 0.0602]
+    scale iter 3: nmse_z=161571.6094 cos_z=-0.0189 nmse_relu=0.0921 s=[0.0001, 0.0602]
+    recon iter 1: 14604 gate changes in 10 sweeps  nmse_z=0.0527 cos_z=0.9733 nmse_relu=0.0437 s=[0.0001, 0.0214]
+    recon iter 2: 17019 gate changes in 10 sweeps  nmse_z=0.0459 cos_z=0.9768 nmse_relu=0.0393 s=[0.0001, 0.0208]
+    recon iter 3: 15239 gate changes in 10 sweeps  nmse_z=0.0434 cos_z=0.9781 nmse_relu=0.0372 s=[0.0001, 0.0204]
+  final: calib nmse_z=0.0434 cos_z=0.9781 nmse_relu=0.0372 s=[0.0001, 0.0204] | holdout nmse_z=0.0368
+  [4.3s]
+
+[fc1] fan-in 512, 512 outputs, 4096 images x 1 positions
+    scale iter 1: nmse_z=0.0494 cos_z=0.9750 nmse_relu=0.0417 s=[0.0000, 0.3231]
+    scale iter 2: nmse_z=0.0744 cos_z=0.9621 nmse_relu=0.0640 s=[0.0000, 0.9598]
+    scale iter 3: nmse_z=16.8205 cos_z=0.1982 nmse_relu=0.1086 s=[0.0000, 0.9780]
+    recon iter 1: 8742 gate changes in 10 sweeps  nmse_z=0.0276 cos_z=0.9861 nmse_relu=0.0240 s=[0.0000, 0.3091]
+    recon iter 2: 7900 gate changes in 10 sweeps  nmse_z=0.0264 cos_z=0.9867 nmse_relu=0.0229 s=[0.0000, 0.3091]
+    recon iter 3: 4858 gate changes in 10 sweeps  nmse_z=0.0262 cos_z=0.9868 nmse_relu=0.0227 s=[0.0000, 0.3091]
+  final: calib nmse_z=0.0262 cos_z=0.9868 nmse_relu=0.0227 s=[0.0000, 0.3091] | holdout nmse_z=0.0220
+  [2.0s]
+
+[fc2] fan-in 512, 512 outputs, 4096 images x 1 positions
+    scale iter 1: nmse_z=0.0205 cos_z=0.9897 nmse_relu=0.0192 s=[0.0000, 0.0158]
+    scale iter 2: nmse_z=0.0207 cos_z=0.9896 nmse_relu=0.0193 s=[0.0000, 0.0174]
+    scale iter 3: nmse_z=0.0209 cos_z=0.9895 nmse_relu=0.0194 s=[0.0000, 0.0192]
+    recon iter 1: 7964 gate changes in 10 sweeps  nmse_z=0.0181 cos_z=0.9909 nmse_relu=0.0170 s=[0.0000, 0.0157]
+    recon iter 2: 6973 gate changes in 10 sweeps  nmse_z=0.0178 cos_z=0.9910 nmse_relu=0.0168 s=[0.0000, 0.0158]
+    recon iter 3: 5081 gate changes in 10 sweeps  nmse_z=0.0177 cos_z=0.9911 nmse_relu=0.0166 s=[0.0000, 0.0158]
+  final: calib nmse_z=0.0177 cos_z=0.9911 nmse_relu=0.0166 s=[0.0000, 0.0158] | holdout nmse_z=0.0152
+  [2.0s]
+
+[OUT] fan-in 512, 10 outputs, 4096 images x 1 positions
+    scale iter 1: nmse_z=0.0593 cos_z=0.9699 s=[0.0633, 0.0633]
+    scale iter 2: nmse_z=0.0513 cos_z=0.9740 s=[0.0672, 0.0672]
+    scale iter 3: nmse_z=0.0538 cos_z=0.9727 s=[0.0686, 0.0686]
+    recon iter 1: 281 gate changes in 10 sweeps  nmse_z=0.0346 cos_z=0.9826 s=[0.0675, 0.0675]
+    recon iter 2: 152 gate changes in 10 sweeps  nmse_z=0.0333 cos_z=0.9832 s=[0.0674, 0.0674]
+    recon iter 3: 137 gate changes in 10 sweeps  nmse_z=0.0327 cos_z=0.9835 s=[0.0674, 0.0674]
+  final: calib nmse_z=0.0327 cos_z=0.9835 s=[0.0674, 0.0674] | holdout nmse_z=0.0289
+  [1.2s]
+
+I16_4
+  fp32_native 93.64%  fp32 93.73%  fp32_input_q 92.68%  fp32_act_q 90.68%  cpc_hard 90.36%  cpc_hard_q 89.52%  exact 89.52%  exact_test_a 89.54%  exact_test_b 89.50%
+  consistency: {'hardq_vs_exact_levels': 0, 'hardq_vs_exact_out_counts': 0, 'hardq_vs_exact_predictions': 0}   [integer checks 4s]
+  15239872 gate configurations; usage FALSE 25.0% TRUE 17.7% Y 12.9% ~X|Y 6.6% NOR 6.6% ~X 5.3% X&~Y 5.0% OR 4.9% X 4.7% ~X&Y 3.1% NAND 3.0% X|~Y 2.5% AND 2.3% XNOR 0.3% XOR 0.3%
+  total 87s

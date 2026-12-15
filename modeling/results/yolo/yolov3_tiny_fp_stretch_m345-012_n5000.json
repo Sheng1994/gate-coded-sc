@@ -1,0 +1,52 @@
+{
+ "tag": "yolov3_tiny_fp_stretch_m345-012_n5000",
+ "protocol": "stretch",
+ "n_images": 5000,
+ "n_dets": 456293,
+ "seconds": 72.9,
+ "eval_seconds": 15.8,
+ "metrics": {
+  "AP": 0.09600702353707176,
+  "AP50": 0.2016466374154906,
+  "AP75": 0.08160775984857443,
+  "APs": 0.0009035954561643022,
+  "APm": 0.06963427960836245,
+  "APl": 0.26532296283869433,
+  "AR1": 0.12286415041610521,
+  "AR10": 0.2028057207605503,
+  "AR100": 0.21903302898055382,
+  "ARs": 0.017902595068829467,
+  "ARm": 0.2084507915811047,
+  "ARl": 0.45461609516463186
+ },
+ "masks": [
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   0,
+   1,
+   2
+  ]
+ ],
+ "thresh": 0.005,
+ "nms": 0.45,
+ "bn": "cpu",
+ "device": "mps",
+ "bs": 16,
+ "net_wh": [
+  416,
+  416
+ ],
+ "weights_sha256": "dccea06f59b781ec1234ddf8d1e94b9519a97f4245748a7d4db75d5b7080a42c",
+ "cfg_sha256": "84eb7a675ef87c906019ff5a6e0effe275d175adb75100dcb47f0727917dc2c7",
+ "weights_header": {
+  "major": 0,
+  "minor": 2,
+  "revision": 0,
+  "seen": 32013312
+ },
+ "detections": "data/yolo_runs/yolov3_tiny_fp_stretch_m345-012_n5000.json"
+}

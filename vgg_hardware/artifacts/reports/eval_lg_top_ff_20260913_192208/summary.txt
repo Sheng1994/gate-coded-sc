@@ -1,0 +1,13 @@
+part xc7z020clg400-1
+top lg_top_ff
+period_ns 7.0
+lut 8583
+lut_logic 8583
+lutram 0
+ff 44212
+f7mux 0
+bram36 0
+slices 10305
+dmem_cells 
+wns_ns 0.345
+fmax_mhz 150.3

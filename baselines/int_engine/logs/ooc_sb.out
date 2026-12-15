@@ -1,0 +1,29 @@
+== c1_p0_z1
+SANITY engine_array_ffs 1376
+SUMMARY lut ?
+SUMMARY lutram 6009
+SUMMARY ff 29007
+SUMMARY wns_ns 0.066
+SUMMARY fmax_mhz 144.217
+== c16_p2_z0
+SANITY engine_array_ffs 1376
+SUMMARY lut ?
+SUMMARY lutram 6009
+SUMMARY ff 23390
+SUMMARY wns_ns 0.095
+SUMMARY fmax_mhz 144.823
+== c4_p2_z0
+SANITY engine_array_ffs 1376
+SUMMARY lut ?
+SUMMARY lutram 6009
+SUMMARY ff 23189
+SUMMARY wns_ns 0.01
+SUMMARY fmax_mhz 143.062
+== c1_p2_z0
+SANITY engine_array_ffs 1376
+SUMMARY lut ?
+SUMMARY lutram 6009
+SUMMARY ff 23140
+SUMMARY wns_ns 0.09
+SUMMARY fmax_mhz 144.718
+OOC_SB DONE 20261125_175419

@@ -1,0 +1,3 @@
+Running as unit: gate_export.scope; invocation ID: b27912f99df0481bbb6fb31123346bc3
+exact accuracy 0.9176; FC form = hardware form on all 10000 images; run_closed equal on 100, layer levels on 32; clock by clock equal on 0  [33s]
+written /home/sheng/Work/rebuttal1127/int_engine/models/gate_U16  [36s]

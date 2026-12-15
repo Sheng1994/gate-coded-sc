@@ -1,0 +1,10 @@
+part xc7z020clg400-1
+top cpsnn_vgg_axil_top
+period_ns 10.0
+lut 31525
+lutram 311
+ff 48093
+dsp 0
+bram36 112
+wns_ns -2.199
+fmax_mhz 81.974

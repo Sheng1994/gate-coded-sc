@@ -1,0 +1,2 @@
+Running as unit: int_sim_q2.scope; invocation ID: 2fd444805f9d41d5b1bc22dc214a8d19
+fixture INT4: 2 images, batch 2, packets 8.35 MB, activation words 18432, layers checked 2 images -> /home/sheng/Work/rebuttal1127/int_engine/build/fixture_int4_n2

@@ -1,0 +1,8 @@
+ep00 train=2.1807 acc=0.2189 tau=1.000 hard_acc=0.1001 maxp=0.46 [70s]
+ep01 train=1.8970 acc=0.3111 tau=0.224 hard_acc=0.1977 maxp=0.86 [141s]
+ep02 train=1.7630 acc=0.3205 tau=0.050 hard_acc=0.3158 maxp=0.98 [212s]
+final hard (deployed) accuracy 0.3158   saved ./results/vgg16/cifar_Gshr_vgg16_probe_is2_lr0.005.pt
+ep00 train=2.1856 acc=0.2402 tau=1.000 hard_acc=0.1001 maxp=0.46 [70s]
+ep01 train=1.9919 acc=0.2968 tau=0.224 hard_acc=0.1192 maxp=0.86 [140s]
+ep02 train=1.8281 acc=0.3229 tau=0.050 hard_acc=0.2776 maxp=0.97 [210s]
+final hard (deployed) accuracy 0.2776   saved ./results/vgg16/cifar_Gshr_vgg16_probe_is2_lr0.002.pt

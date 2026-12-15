@@ -1,0 +1,90 @@
+{
+ "checkpoint": "results/gates/mnist_Gshr_h256_s0_hft3_is0.3_lr0.02.pt",
+ "float_analytic_acc": 0.9739999771118164,
+ "rows": [
+  {
+   "L": 16,
+   "acc_full": 0.9746999740600586,
+   "acc_lfsr": 0.9517999887466431,
+   "agree_full_vs_analytic": 0.9976999759674072,
+   "mism_pred_lds": 0,
+   "mism_count_fact_counter": 0,
+   "mism_count_fact_lfsr": 0,
+   "mism_count_bit_counter": 0,
+   "mism_count_bit_perm": 0,
+   "mism_count_bit_debruijn": 0,
+   "mism_count_bit_lfsr": 0,
+   "export": "results/gates/exact/mnist_Gshr_h256_s0_hft3_is0.3_lr0.02_L16",
+   "seconds": 1.9
+  },
+  {
+   "L": 32,
+   "acc_full": 0.9746000170707703,
+   "acc_lfsr": 0.9725000262260437,
+   "agree_full_vs_analytic": 0.9987999796867371,
+   "mism_pred_lds": 0,
+   "mism_count_fact_counter": 0,
+   "mism_count_fact_lfsr": 0,
+   "seconds": 1.0
+  },
+  {
+   "L": 64,
+   "acc_full": 0.9747999906539917,
+   "acc_lfsr": 0.9747999906539917,
+   "agree_full_vs_analytic": 0.9983000159263611,
+   "mism_pred_lds": 0,
+   "mism_count_fact_counter": 0,
+   "mism_count_fact_lfsr": 0,
+   "mism_count_bit_counter": 0,
+   "mism_count_bit_perm": 0,
+   "mism_count_bit_debruijn": 0,
+   "mism_count_bit_lfsr": 0,
+   "export": "results/gates/exact/mnist_Gshr_h256_s0_hft3_is0.3_lr0.02_L64",
+   "seconds": 5.1
+  },
+  {
+   "L": 128,
+   "acc_full": 0.9740999937057495,
+   "acc_lfsr": 0.9746000170707703,
+   "agree_full_vs_analytic": 0.9987999796867371,
+   "mism_pred_lds": 0,
+   "mism_count_fact_counter": 0,
+   "mism_count_fact_lfsr": 0,
+   "seconds": 1.6
+  },
+  {
+   "L": 256,
+   "acc_full": 0.9739999771118164,
+   "acc_lfsr": 0.974399983882904,
+   "agree_full_vs_analytic": 1.0,
+   "mism_pred_lds": 0,
+   "mism_count_fact_counter": 0,
+   "mism_count_fact_lfsr": 0,
+   "mism_count_bit_counter": 0,
+   "mism_count_bit_perm": 0,
+   "mism_count_bit_debruijn": 0,
+   "mism_count_bit_lfsr": 0,
+   "seconds": 19.0
+  },
+  {
+   "L": 512,
+   "acc_full": 0.9739999771118164,
+   "acc_lfsr": 0.9742000102996826,
+   "agree_full_vs_analytic": 1.0,
+   "mism_pred_lds": 0,
+   "mism_count_fact_counter": 0,
+   "mism_count_fact_lfsr": 0,
+   "seconds": 4.2
+  },
+  {
+   "L": 1024,
+   "acc_full": 0.9739999771118164,
+   "acc_lfsr": 0.9739999771118164,
+   "agree_full_vs_analytic": 1.0,
+   "mism_pred_lds": 0,
+   "mism_count_fact_counter": 0,
+   "mism_count_fact_lfsr": 0,
+   "seconds": 7.6
+  }
+ ]
+}

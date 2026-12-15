@@ -1,0 +1,73 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Fri Sep 25 00:50:37 2026
+| Host         : sheng-MS-7E06 running 64-bit Ubuntu 26.04 LTS
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file artifacts/reports/ooc_array_P64_20260925_004738/utilization_hier.rpt
+| Design       : cpsnn_vgg_axil_top
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------+-----------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|        Instance        |               Module              | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++------------------------+-----------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| cpsnn_vgg_axil_top     |                             (top) |      92032 |      47111 |   44916 |    5 | 53242 |    140 |      0 |          0 |
+|   (cpsnn_vgg_axil_top) |                             (top) |        262 |        262 |       0 |    0 |   187 |      0 |      0 |          0 |
+|   u_core               |                    cpsnn_vgg_core |      91770 |      46849 |   44916 |    5 | 53055 |    140 |      0 |          0 |
+|     (u_core)           |                    cpsnn_vgg_core |       1043 |        927 |     116 |    0 |  6555 |      0 |      0 |          0 |
+|     u_act              |                 cpsnn_vgg_act_mem |        104 |        104 |       0 |    0 |   136 |     60 |      0 |          0 |
+|     u_eng              |                  cpsnn_vgg_engine |      49854 |      38841 |   11008 |    5 | 37355 |      0 |      0 |          0 |
+|       (u_eng)          |                  cpsnn_vgg_engine |      19582 |      19577 |       0 |    5 |  6058 |      0 |      0 |          0 |
+|       pair[0].u_pair   |               cpsnn_gate_pair__16 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[10].u_pair  |               cpsnn_gate_pair__30 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[11].u_pair  |                cpsnn_gate_pair__9 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[12].u_pair  |                cpsnn_gate_pair__8 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[13].u_pair  |               cpsnn_gate_pair__22 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[14].u_pair  |               cpsnn_gate_pair__29 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[15].u_pair  |               cpsnn_gate_pair__21 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[16].u_pair  |               cpsnn_gate_pair__14 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[17].u_pair  |                cpsnn_gate_pair__7 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[18].u_pair  |               cpsnn_gate_pair__28 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[19].u_pair  |                cpsnn_gate_pair__6 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[1].u_pair   |                cpsnn_gate_pair__2 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[20].u_pair  |                cpsnn_gate_pair__5 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[21].u_pair  |               cpsnn_gate_pair__20 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[22].u_pair  |               cpsnn_gate_pair__27 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[23].u_pair  |               cpsnn_gate_pair__19 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[24].u_pair  |               cpsnn_gate_pair__13 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[25].u_pair  |                cpsnn_gate_pair__4 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[26].u_pair  |               cpsnn_gate_pair__26 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[27].u_pair  |                cpsnn_gate_pair__3 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[28].u_pair  |                cpsnn_gate_pair__1 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[29].u_pair  |               cpsnn_gate_pair__18 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[2].u_pair   |                   cpsnn_gate_pair |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[30].u_pair  |               cpsnn_gate_pair__25 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[31].u_pair  |               cpsnn_gate_pair__17 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[3].u_pair   |               cpsnn_gate_pair__10 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[4].u_pair   |               cpsnn_gate_pair__12 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[5].u_pair   |               cpsnn_gate_pair__24 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[6].u_pair   |               cpsnn_gate_pair__31 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[7].u_pair   |               cpsnn_gate_pair__23 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[8].u_pair   |               cpsnn_gate_pair__15 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       pair[9].u_pair   |               cpsnn_gate_pair__11 |        878 |        534 |     344 |    0 |   898 |      0 |      0 |          0 |
+|     u_fetch            |                 cpsnn_vgg_fetcher |        184 |        184 |       0 |    0 |   527 |      0 |      0 |          0 |
+|     u_gates0           |                    cpsnn_lane_mem |          1 |          1 |       0 |    0 |  2720 |     64 |      0 |          0 |
+|     u_gates1           |                 cpsnn_lane_mem__1 |      39553 |       6529 |   33024 |    0 |  4256 |     16 |      0 |          0 |
+|     u_rd0              |                 cpsnn_axi4_reader |         95 |         95 |       0 |    0 |   177 |      0 |      0 |          0 |
+|     u_rd1              |              cpsnn_axi4_reader__1 |         95 |         95 |       0 |    0 |   177 |      0 |      0 |          0 |
+|     u_thr0             |    cpsnn_lane_mem__parameterized0 |        416 |         32 |     384 |    0 |   576 |      0 |      0 |          0 |
+|     u_thr1             | cpsnn_lane_mem__parameterized0__1 |        416 |         32 |     384 |    0 |   576 |      0 |      0 |          0 |
++------------------------+-----------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+
+

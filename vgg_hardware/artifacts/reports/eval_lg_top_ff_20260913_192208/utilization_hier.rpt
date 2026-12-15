@@ -1,0 +1,80 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sun Sep 13 19:24:40 2026
+| Host         : sheng-MS-7E06 running 64-bit Ubuntu 26.04 LTS
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file artifacts/reports/eval_lg_top_ff_20260913_192208/utilization_hier.rpt
+| Design       : lg_top_ff
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Routed
+----------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------------+-------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|         Instance         |       Module      | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++--------------------------+-------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| lg_top_ff                |             (top) |       8583 |       8583 |       0 |    0 | 44212 |      0 |      0 |          0 |
+|   (lg_top_ff)            |             (top) |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|   u                      |          lg_array |       8583 |       8583 |       0 |    0 | 44212 |      0 |      0 |          0 |
+|     (u)                  |          lg_array |        196 |        196 |       0 |    0 | 37028 |      0 |      0 |          0 |
+|     ff.row[0].u_row      |    cpsnn_gate_row |        523 |        523 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[0].u_row)  |    cpsnn_gate_row |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               | cpsnn_popcount_29 |        267 |        267 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     ff.row[10].u_row     |  cpsnn_gate_row_0 |        525 |        525 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[10].u_row) |  cpsnn_gate_row_0 |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               | cpsnn_popcount_28 |        269 |        269 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     ff.row[11].u_row     |  cpsnn_gate_row_1 |        523 |        523 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[11].u_row) |  cpsnn_gate_row_1 |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               | cpsnn_popcount_27 |        267 |        267 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     ff.row[12].u_row     |  cpsnn_gate_row_2 |        525 |        525 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[12].u_row) |  cpsnn_gate_row_2 |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               | cpsnn_popcount_26 |        269 |        269 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     ff.row[13].u_row     |  cpsnn_gate_row_3 |        526 |        526 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[13].u_row) |  cpsnn_gate_row_3 |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               | cpsnn_popcount_25 |        270 |        270 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     ff.row[14].u_row     |  cpsnn_gate_row_4 |        525 |        525 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[14].u_row) |  cpsnn_gate_row_4 |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               | cpsnn_popcount_24 |        269 |        269 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     ff.row[15].u_row     |  cpsnn_gate_row_5 |        523 |        523 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[15].u_row) |  cpsnn_gate_row_5 |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               | cpsnn_popcount_23 |        267 |        267 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     ff.row[1].u_row      |  cpsnn_gate_row_6 |        525 |        525 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[1].u_row)  |  cpsnn_gate_row_6 |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               | cpsnn_popcount_22 |        269 |        269 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     ff.row[2].u_row      |  cpsnn_gate_row_7 |        527 |        527 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[2].u_row)  |  cpsnn_gate_row_7 |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               | cpsnn_popcount_21 |        271 |        271 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     ff.row[3].u_row      |  cpsnn_gate_row_8 |        523 |        523 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[3].u_row)  |  cpsnn_gate_row_8 |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               | cpsnn_popcount_20 |        267 |        267 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     ff.row[4].u_row      |  cpsnn_gate_row_9 |        526 |        526 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[4].u_row)  |  cpsnn_gate_row_9 |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               | cpsnn_popcount_19 |        270 |        270 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     ff.row[5].u_row      | cpsnn_gate_row_10 |        521 |        521 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[5].u_row)  | cpsnn_gate_row_10 |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               | cpsnn_popcount_18 |        265 |        265 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     ff.row[6].u_row      | cpsnn_gate_row_11 |        524 |        524 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[6].u_row)  | cpsnn_gate_row_11 |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               | cpsnn_popcount_17 |        268 |        268 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     ff.row[7].u_row      | cpsnn_gate_row_12 |        523 |        523 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[7].u_row)  | cpsnn_gate_row_12 |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               | cpsnn_popcount_16 |        267 |        267 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     ff.row[8].u_row      | cpsnn_gate_row_13 |        523 |        523 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[8].u_row)  | cpsnn_gate_row_13 |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               | cpsnn_popcount_15 |        267 |        267 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     ff.row[9].u_row      | cpsnn_gate_row_14 |        525 |        525 |       0 |    0 |   449 |      0 |      0 |          0 |
+|       (ff.row[9].u_row)  | cpsnn_gate_row_14 |        256 |        256 |       0 |    0 |   256 |      0 |      0 |          0 |
+|       u_pc               |    cpsnn_popcount |        269 |        269 |       0 |    0 |   193 |      0 |      0 |          0 |
++--------------------------+-------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

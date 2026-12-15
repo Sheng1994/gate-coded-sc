@@ -1,0 +1,9 @@
+# Python 3.14.6, the versions every result in cpsnn/ was produced with.
+#   python3.14 -m venv cpsnn/.venv && cpsnn/.venv/bin/pip install -r cpsnn/requirements.txt
+# The board scripts' UART helper on the build host (fpga/microzed/board_login.py) also needs pyserial.
+numpy==2.5.3
+torch==2.14.0
+torchvision==0.29.0
+pytest==9.1.1
+# YOLOv3-tiny COCO evaluation (no cp314 wheel on PyPI: pip builds it from the sdist with the Xcode command line tools)
+pycocotools==2.0.11

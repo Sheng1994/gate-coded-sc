@@ -1,0 +1,27 @@
+{
+ "accuracy_exact": 92.97999739646912,
+ "test_a": 92.6800012588501,
+ "test_b": 93.27999949455261,
+ "wbits": 4,
+ "method": "gptq",
+ "log": [
+  "conv0  q in [-7, 7]  |count| max 1073  nMSE 0.0026  threshold form = float form on 100.0000% of calib levels  dir- 0  [1s]",
+  "conv1  q in [-7, 7]  |count| max 3634  nMSE 0.0341  threshold form = float form on 100.0000% of calib levels  dir- 0  [1s]",
+  "conv2  q in [-7, 7]  |count| max 3790  nMSE 0.0394  threshold form = float form on 100.0000% of calib levels  dir- 0  [4s]",
+  "conv3  q in [-7, 7]  |count| max 5251  nMSE 0.1067  threshold form = float form on 100.0000% of calib levels  dir- 0  [5s]",
+  "conv4  q in [-7, 7]  |count| max 4108  nMSE 0.0697  threshold form = float form on 100.0000% of calib levels  dir- 0  [23s]",
+  "conv5  q in [-7, 7]  |count| max 3903  nMSE 0.1641  threshold form = float form on 100.0000% of calib levels  dir- 0  [27s]",
+  "conv6  q in [-7, 7]  |count| max 3244  nMSE 0.3628  threshold form = float form on 100.0000% of calib levels  dir- 0  [31s]",
+  "conv7  q in [-7, 7]  |count| max 4694  nMSE 0.1280  threshold form = float form on 100.0000% of calib levels  dir- 0  [34s]",
+  "conv8  q in [-7, 7]  |count| max 8042  nMSE 0.1630  threshold form = float form on 100.0000% of calib levels  dir- 0  [43s]",
+  "conv9  q in [-7, 7]  |count| max 10728  nMSE 0.1113  threshold form = float form on 100.0000% of calib levels  dir- 0  [50s]",
+  "conv10 q in [-7, 7]  |count| max 14681  nMSE 0.0783  threshold form = float form on 100.0000% of calib levels  dir- 0  [46s]",
+  "conv11 q in [-7, 7]  |count| max 11558  nMSE 0.1905  threshold form = float form on 100.0000% of calib levels  dir- 0  [46s]",
+  "conv12 q in [-7, 7]  |count| max 14441  nMSE 0.9305  threshold form = float form on 100.0000% of calib levels  dir- 0  [43s]",
+  "fc1    q in [-7, 7]  |count| max 3760  nMSE 0.0048  threshold form = float form on 100.0000% of calib levels  dir- 0  [43s]",
+  "fc2    q in [-7, 7]  |count| max 5638  nMSE 0.0063  threshold form = float form on 100.0000% of calib levels  dir- 0  [43s]",
+  "OUT    q in [-7, 7]  shared scale 0.001251  bias [1, -30, 14, 62, 3, 36, -15, -13, -28, -21]  [42s]",
+  "INT4 gptq: exact integer accuracy 92.98% (test_a 92.68, test_b 93.28)  |OUT| max 10222  [538s]"
+ ],
+ "seconds": 540.7
+}

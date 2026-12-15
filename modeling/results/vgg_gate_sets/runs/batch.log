@@ -1,0 +1,8 @@
+c9:   fp32_native 93.63%  fp32 93.73%  fp32_input_q 92.68%  fp32_act_q 92.27%  cpc_hard 91.16%  cpc_hard_q 91.52%  exact 91.52%  exact_test_a 91.42%  exact_test_b 91.62%  deploy_subset 89.00%
+c7:   fp32_native 93.63%  fp32 93.73%  fp32_input_q 92.68%  fp32_act_q 92.27%  cpc_hard 91.17%  cpc_hard_q 91.55%  exact 91.55%  exact_test_a 91.44%  exact_test_b 91.66%  deploy_subset 92.00%
+c5:   fp32_native 93.63%  fp32 93.73%  fp32_input_q 92.68%  fp32_act_q 92.27%  cpc_hard 86.73%  cpc_hard_q 86.88%  exact 86.88%  exact_test_a 86.66%  exact_test_b 87.10%  deploy_subset 85.00%
+c5x:   fp32_native 93.63%  fp32 93.73%  fp32_input_q 92.68%  fp32_act_q 92.27%  cpc_hard 90.68%  cpc_hard_q 90.35%  exact 90.35%  exact_test_a 90.58%  exact_test_b 90.12%  deploy_subset 90.00%
+t3:   fp32_native 93.63%  fp32 93.73%  fp32_input_q 92.68%  fp32_act_q 92.27%  cpc_hard 90.80%  cpc_hard_q 91.02%  exact 91.02%  exact_test_a 90.90%  exact_test_b 91.14%  deploy_subset 90.00%
+r3:   fp32_native 93.63%  fp32 93.73%  fp32_input_q 92.68%  fp32_act_q 92.27%  cpc_hard 10.01%  cpc_hard_q 10.00%  exact 10.00%  exact_test_a 9.92%  exact_test_b 10.08%  deploy_subset 11.00%
+b2:   fp32_native 93.63%  fp32 93.73%  fp32_input_q 92.68%  fp32_act_q 92.27%  cpc_hard 81.86%  cpc_hard_q 80.94%  exact 80.94%  exact_test_a 81.18%  exact_test_b 80.70%  deploy_subset 83.00%
+finished

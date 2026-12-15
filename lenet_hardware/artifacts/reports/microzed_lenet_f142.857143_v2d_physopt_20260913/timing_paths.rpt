@@ -1,0 +1,2079 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sun Sep 13 23:48:58 2026
+| Host         : sheng-MS-7E06 running 64-bit Ubuntu 26.04 LTS
+| Command      : report_timing -sort_by group -max_paths 20 -path_type full -file /home/sheng/Work/cpsnn_lenet/artifacts/reports/microzed_lenet_f142.857143_v2d_physopt_20260913/timing_paths.rpt
+| Design       : system_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Physopt postRoute
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.111ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_c1/u_thr/lane[4].q_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_reg[4]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.248ns  (logic 2.065ns (33.050%)  route 4.183ns (66.950%))
+  Logic Levels:           5  (CARRY4=2 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.264ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.646ns = ( 9.646 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.025ns
+    Clock Pessimism Removal (CPR):    0.115ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.025     3.025    <hidden>
+    SLICE_X66Y42         FDRE                         0.000     3.025 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[4].q_reg[0]/C
+    SLICE_X66Y42         FDRE (Prop_fdre_C_Q)         0.478     3.503 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[4].q_reg[0]/Q
+                         net (fo=64, routed)          1.249     4.752    system_i/accel/inst/u_core/u_c1/neuron[10].u_n/thr[0]
+    SLICE_X55Y34         LUT4 (Prop_lut4_I0_O)        0.295     5.047 r  system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out[2]_i_25/O
+                         net (fo=1, routed)           0.000     5.047    system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out[2]_i_25_n_0
+    SLICE_X55Y34         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532     5.579 r  system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out_reg[2]_i_7/CO[3]
+                         net (fo=1, routed)           0.000     5.579    system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out_reg[2]_i_7_n_0
+    SLICE_X55Y35         CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.271     5.850 r  system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out_reg[2]_i_3/CO[0]
+                         net (fo=4, routed)           1.779     7.629    system_i/accel/inst/u_core/u_c1/neuron[10].u_n/pass00_in
+    SLICE_X43Y71         LUT6 (Prop_lut6_I3_O)        0.373     8.002 r  system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out[4]_i_3/O
+                         net (fo=2, routed)           0.606     8.609    system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out[4]_i_3_n_0
+    SLICE_X42Y71         LUT3 (Prop_lut3_I0_O)        0.116     8.725 r  system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out[4]_i_2/O
+                         net (fo=2, routed)           0.548     9.273    system_i/accel/inst/u_core/u_c1/neuron[10].u_n/p_0_in[4]
+    SLICE_X43Y71         FDRE                                         r  system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.646     9.646    <hidden>
+                         clock pessimism              0.115     9.761    <hidden>
+                         clock uncertainty           -0.111     9.650    <hidden>
+    SLICE_X43Y71         FDRE (Setup_fdre_C_D)       -0.266     9.384    system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_reg[4]
+  -------------------------------------------------------------------
+                         required time                          9.384    <hidden>
+                         arrival time                          -9.273    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.111    <hidden>
+
+Slack (MET) :             0.113ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_fc/t_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_fc/u_gates/lane[7].mem_reg/ADDRBWRADDR[14]
+                            (rising edge-triggered cell RAMB36E1 clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        5.971ns  (logic 1.837ns (30.766%)  route 4.134ns (69.234%))
+  Logic Levels:           5  (CARRY4=2 LUT4=1 LUT6=2)
+  Clock Path Skew:        -0.057ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.760ns = ( 9.760 - 7.000 ) 
+    Source Clock Delay      (SCD):    2.946ns
+    Clock Pessimism Removal (CPR):    0.129ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.946     2.946    <hidden>
+    SLICE_X38Y22         FDRE                         0.000     2.946 r  system_i/accel/inst/u_core/u_fc/t_reg[3]/C
+    SLICE_X38Y22         FDRE (Prop_fdre_C_Q)         0.518     3.464 r  system_i/accel/inst/u_core/u_fc/t_reg[3]/Q
+                         net (fo=28, routed)          0.929     4.393    system_i/accel/inst/u_core/u_fc/t_reg_n_0_[3]
+    SLICE_X38Y20         LUT4 (Prop_lut4_I2_O)        0.148     4.541 r  system_i/accel/inst/u_core/u_fc/u_gates_i_32/O
+                         net (fo=11, routed)          0.655     5.196    system_i/accel/inst/u_core/u_fc/u_gates_i_32_n_0
+    SLICE_X36Y18         LUT6 (Prop_lut6_I4_O)        0.328     5.524 r  system_i/accel/inst/u_core/u_fc/u_gates_i_34/O
+                         net (fo=2, routed)           0.495     6.018    system_i/accel/inst/u_core/u_fc/u_gates_i_34_n_0
+    SLICE_X37Y16         LUT6 (Prop_lut6_I5_O)        0.124     6.142 r  system_i/accel/inst/u_core/u_fc/u_gates_i_22/O
+                         net (fo=2, routed)           0.618     6.761    system_i/accel/inst/u_core/u_fc/u_gates_i_22_n_0
+    SLICE_X36Y15         CARRY4 (Prop_carry4_DI[3]_CO[3])
+                                                      0.396     7.157 r  system_i/accel/inst/u_core/u_fc/u_gates_i_18/CO[3]
+                         net (fo=1, routed)           0.000     7.157    system_i/accel/inst/u_core/u_fc/u_gates_i_18_n_0
+    SLICE_X36Y16         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323     7.480 r  system_i/accel/inst/u_core/u_fc/u_gates_i_17/O[1]
+                         net (fo=16, routed)          1.437     8.917    system_i/accel/inst/u_core/u_fc/u_gates/raddr[9]
+    RAMB36_X3Y5          RAMB36E1                                     r  system_i/accel/inst/u_core/u_fc/u_gates/lane[7].mem_reg/ADDRBWRADDR[14]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.760     9.760    <hidden>
+                         clock pessimism              0.129     9.889    <hidden>
+                         clock uncertainty           -0.111     9.778    <hidden>
+    RAMB36_X3Y5          RAMB36E1 (Setup_ramb36e1_CLKBWRCLK_ADDRBWRADDR[14])
+                                                     -0.748     9.030    system_i/accel/inst/u_core/u_fc/u_gates/lane[7].mem_reg
+  -------------------------------------------------------------------
+                         required time                          9.030    <hidden>
+                         arrival time                          -8.917    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.113    <hidden>
+
+Slack (MET) :             0.133ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_c1/u_thr/lane[2].q_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out_reg[4]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.299ns  (logic 2.065ns (32.783%)  route 4.234ns (67.216%))
+  Logic Levels:           5  (CARRY4=2 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.206ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.710ns = ( 9.710 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.031ns
+    Clock Pessimism Removal (CPR):    0.115ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.031     3.031    <hidden>
+    SLICE_X82Y40         FDRE                         0.000     3.031 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[2].q_reg[0]/C
+    SLICE_X82Y40         FDRE (Prop_fdre_C_Q)         0.478     3.509 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[2].q_reg[0]/Q
+                         net (fo=64, routed)          1.279     4.788    system_i/accel/inst/u_core/u_c1/neuron[80].u_n/thr[0]
+    SLICE_X78Y32         LUT4 (Prop_lut4_I0_O)        0.295     5.083 r  system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out[2]_i_25/O
+                         net (fo=1, routed)           0.000     5.083    system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out[2]_i_25_n_0
+    SLICE_X78Y32         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532     5.615 r  system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out_reg[2]_i_7/CO[3]
+                         net (fo=1, routed)           0.000     5.615    system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out_reg[2]_i_7_n_0
+    SLICE_X78Y33         CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.271     5.886 r  system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out_reg[2]_i_3/CO[0]
+                         net (fo=4, routed)           1.693     7.579    system_i/accel/inst/u_core/u_c1/neuron[80].u_n/pass00_in
+    SLICE_X58Y64         LUT6 (Prop_lut6_I3_O)        0.373     7.952 r  system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out[4]_i_3/O
+                         net (fo=2, routed)           0.608     8.560    system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out[4]_i_3_n_0
+    SLICE_X58Y67         LUT3 (Prop_lut3_I0_O)        0.116     8.676 r  system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out[4]_i_2/O
+                         net (fo=2, routed)           0.654     9.330    system_i/accel/inst/u_core/u_c1/neuron[80].u_n/p_0_in[4]
+    SLICE_X56Y65         FDRE                                         r  system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.710     9.710    <hidden>
+                         clock pessimism              0.115     9.825    <hidden>
+                         clock uncertainty           -0.111     9.714    <hidden>
+    SLICE_X56Y65         FDRE (Setup_fdre_C_D)       -0.251     9.463    system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out_reg[4]
+  -------------------------------------------------------------------
+                         required time                          9.463    <hidden>
+                         arrival time                          -9.330    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.133    <hidden>
+
+Slack (MET) :             0.141ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_c1/u_thr/lane[4].q_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out_reg[4]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.219ns  (logic 2.065ns (33.203%)  route 4.154ns (66.797%))
+  Logic Levels:           5  (CARRY4=2 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.263ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.647ns = ( 9.647 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.025ns
+    Clock Pessimism Removal (CPR):    0.115ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.025     3.025    <hidden>
+    SLICE_X66Y42         FDRE                         0.000     3.025 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[4].q_reg[0]/C
+    SLICE_X66Y42         FDRE (Prop_fdre_C_Q)         0.478     3.503 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[4].q_reg[0]/Q
+                         net (fo=64, routed)          1.249     4.752    system_i/accel/inst/u_core/u_c1/neuron[10].u_n/thr[0]
+    SLICE_X55Y34         LUT4 (Prop_lut4_I0_O)        0.295     5.047 r  system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out[2]_i_25/O
+                         net (fo=1, routed)           0.000     5.047    system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out[2]_i_25_n_0
+    SLICE_X55Y34         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532     5.579 r  system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out_reg[2]_i_7/CO[3]
+                         net (fo=1, routed)           0.000     5.579    system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out_reg[2]_i_7_n_0
+    SLICE_X55Y35         CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.271     5.850 r  system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out_reg[2]_i_3/CO[0]
+                         net (fo=4, routed)           1.779     7.629    system_i/accel/inst/u_core/u_c1/neuron[10].u_n/pass00_in
+    SLICE_X43Y71         LUT6 (Prop_lut6_I3_O)        0.373     8.002 r  system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out[4]_i_3/O
+                         net (fo=2, routed)           0.606     8.609    system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out[4]_i_3_n_0
+    SLICE_X42Y71         LUT3 (Prop_lut3_I0_O)        0.116     8.725 r  system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out[4]_i_2/O
+                         net (fo=2, routed)           0.519     9.244    system_i/accel/inst/u_core/u_c1/neuron[10].u_n/p_0_in[4]
+    SLICE_X43Y70         FDRE                                         r  system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.647     9.647    <hidden>
+                         clock pessimism              0.115     9.762    <hidden>
+                         clock uncertainty           -0.111     9.651    <hidden>
+    SLICE_X43Y70         FDRE (Setup_fdre_C_D)       -0.266     9.385    system_i/accel/inst/u_core/u_c1/neuron[10].u_n/level_out_reg[4]
+  -------------------------------------------------------------------
+                         required time                          9.385    <hidden>
+                         arrival time                          -9.244    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.141    <hidden>
+
+Slack (MET) :             0.151ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_fc/u_thr/lane[13].mem_reg/CLKBWRCLK
+                            (rising edge-triggered cell RAMB18E1 clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_fc/neuron[13].u_n/level_reg[4]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.352ns  (logic 3.787ns (59.618%)  route 2.565ns (40.382%))
+  Logic Levels:           5  (CARRY4=2 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.103ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.745ns = ( 9.745 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.078ns
+    Clock Pessimism Removal (CPR):    0.230ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.078     3.078    <hidden>
+    RAMB18_X1Y12         RAMB18E1                     0.000     3.078 r  system_i/accel/inst/u_core/u_fc/u_thr/lane[13].mem_reg/CLKBWRCLK
+    RAMB18_X1Y12         RAMB18E1 (Prop_ramb18e1_CLKBWRCLK_DOBDO[2])
+                                                      2.454     5.532 r  system_i/accel/inst/u_core/u_fc/u_thr/lane[13].mem_reg/DOBDO[2]
+                         net (fo=4, routed)           0.949     6.481    system_i/accel/inst/u_core/u_fc/neuron[13].u_n/thr[2]
+    SLICE_X25Y31         LUT4 (Prop_lut4_I0_O)        0.124     6.605 r  system_i/accel/inst/u_core/u_fc/neuron[13].u_n/level_out[2]_i_32/O
+                         net (fo=1, routed)           0.000     6.605    system_i/accel/inst/u_core/u_fc/neuron[13].u_n/level_out[2]_i_32_n_0
+    SLICE_X25Y31         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     7.155 r  system_i/accel/inst/u_core/u_fc/neuron[13].u_n/level_out_reg[2]_i_11/CO[3]
+                         net (fo=1, routed)           0.000     7.155    system_i/accel/inst/u_core/u_fc/neuron[13].u_n/level_out_reg[2]_i_11_n_0
+    SLICE_X25Y32         CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.228     7.383 r  system_i/accel/inst/u_core/u_fc/neuron[13].u_n/level_out_reg[2]_i_3/CO[2]
+                         net (fo=4, routed)           0.572     7.955    system_i/accel/inst/u_core/u_fc/neuron[13].u_n/pass00_in
+    SLICE_X27Y33         LUT6 (Prop_lut6_I3_O)        0.313     8.268 r  system_i/accel/inst/u_core/u_fc/neuron[13].u_n/level_out[4]_i_3/O
+                         net (fo=2, routed)           0.410     8.678    system_i/accel/inst/u_core/u_fc/neuron[13].u_n/level_out[4]_i_3_n_0
+    SLICE_X24Y34         LUT3 (Prop_lut3_I0_O)        0.118     8.796 r  system_i/accel/inst/u_core/u_fc/neuron[13].u_n/level_out[4]_i_2/O
+                         net (fo=2, routed)           0.635     9.431    system_i/accel/inst/u_core/u_fc/neuron[13].u_n/p_0_in[4]
+    SLICE_X24Y34         FDRE                                         r  system_i/accel/inst/u_core/u_fc/neuron[13].u_n/level_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.745     9.745    <hidden>
+                         clock pessimism              0.230     9.975    <hidden>
+                         clock uncertainty           -0.111     9.864    <hidden>
+    SLICE_X24Y34         FDRE (Setup_fdre_C_D)       -0.283     9.581    system_i/accel/inst/u_core/u_fc/neuron[13].u_n/level_reg[4]
+  -------------------------------------------------------------------
+                         required time                          9.581    <hidden>
+                         arrival time                          -9.431    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.151    <hidden>
+
+Slack (MET) :             0.151ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_c1/u_thr/lane[5].q_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_reg[4]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.376ns  (logic 2.073ns (32.512%)  route 4.303ns (67.488%))
+  Logic Levels:           5  (CARRY4=2 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.261ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.720ns = ( 9.720 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.096ns
+    Clock Pessimism Removal (CPR):    0.115ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.096     3.096    <hidden>
+    SLICE_X96Y43         FDRE                         0.000     3.096 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[5].q_reg[0]/C
+    SLICE_X96Y43         FDRE (Prop_fdre_C_Q)         0.478     3.574 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[5].q_reg[0]/Q
+                         net (fo=64, routed)          1.287     4.861    system_i/accel/inst/u_core/u_c1/neuron[41].u_n/thr[0]
+    SLICE_X111Y44        LUT4 (Prop_lut4_I1_O)        0.295     5.156 r  system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out[2]_i_17/O
+                         net (fo=1, routed)           0.000     5.156    system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out[2]_i_17_n_0
+    SLICE_X111Y44        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532     5.688 r  system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out_reg[2]_i_4/CO[3]
+                         net (fo=1, routed)           0.000     5.688    system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out_reg[2]_i_4_n_0
+    SLICE_X111Y45        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.271     5.959 r  system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out_reg[2]_i_2/CO[0]
+                         net (fo=4, routed)           1.638     7.598    system_i/accel/inst/u_core/u_c1/neuron[41].u_n/pass0
+    SLICE_X88Y61         LUT6 (Prop_lut6_I2_O)        0.373     7.971 r  system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out[4]_i_3/O
+                         net (fo=2, routed)           0.721     8.691    system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out[4]_i_3_n_0
+    SLICE_X89Y64         LUT3 (Prop_lut3_I0_O)        0.124     8.815 r  system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out[4]_i_2/O
+                         net (fo=2, routed)           0.657     9.472    system_i/accel/inst/u_core/u_c1/neuron[41].u_n/p_0_in[4]
+    SLICE_X88Y63         FDRE                                         r  system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.720     9.720    <hidden>
+                         clock pessimism              0.115     9.835    <hidden>
+                         clock uncertainty           -0.111     9.724    <hidden>
+    SLICE_X88Y63         FDRE (Setup_fdre_C_D)       -0.101     9.623    system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_reg[4]
+  -------------------------------------------------------------------
+                         required time                          9.623    <hidden>
+                         arrival time                          -9.472    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.151    <hidden>
+
+Slack (MET) :             0.168ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_fc/t_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_fc/u_gates/lane[10].mem_reg/ADDRBWRADDR[14]
+                            (rising edge-triggered cell RAMB36E1 clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        5.920ns  (logic 1.837ns (31.033%)  route 4.083ns (68.967%))
+  Logic Levels:           5  (CARRY4=2 LUT4=1 LUT6=2)
+  Clock Path Skew:        -0.054ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.763ns = ( 9.763 - 7.000 ) 
+    Source Clock Delay      (SCD):    2.946ns
+    Clock Pessimism Removal (CPR):    0.129ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.946     2.946    <hidden>
+    SLICE_X38Y22         FDRE                         0.000     2.946 r  system_i/accel/inst/u_core/u_fc/t_reg[3]/C
+    SLICE_X38Y22         FDRE (Prop_fdre_C_Q)         0.518     3.464 r  system_i/accel/inst/u_core/u_fc/t_reg[3]/Q
+                         net (fo=28, routed)          0.929     4.393    system_i/accel/inst/u_core/u_fc/t_reg_n_0_[3]
+    SLICE_X38Y20         LUT4 (Prop_lut4_I2_O)        0.148     4.541 r  system_i/accel/inst/u_core/u_fc/u_gates_i_32/O
+                         net (fo=11, routed)          0.655     5.196    system_i/accel/inst/u_core/u_fc/u_gates_i_32_n_0
+    SLICE_X36Y18         LUT6 (Prop_lut6_I4_O)        0.328     5.524 r  system_i/accel/inst/u_core/u_fc/u_gates_i_34/O
+                         net (fo=2, routed)           0.495     6.018    system_i/accel/inst/u_core/u_fc/u_gates_i_34_n_0
+    SLICE_X37Y16         LUT6 (Prop_lut6_I5_O)        0.124     6.142 r  system_i/accel/inst/u_core/u_fc/u_gates_i_22/O
+                         net (fo=2, routed)           0.618     6.761    system_i/accel/inst/u_core/u_fc/u_gates_i_22_n_0
+    SLICE_X36Y15         CARRY4 (Prop_carry4_DI[3]_CO[3])
+                                                      0.396     7.157 r  system_i/accel/inst/u_core/u_fc/u_gates_i_18/CO[3]
+                         net (fo=1, routed)           0.000     7.157    system_i/accel/inst/u_core/u_fc/u_gates_i_18_n_0
+    SLICE_X36Y16         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323     7.480 r  system_i/accel/inst/u_core/u_fc/u_gates_i_17/O[1]
+                         net (fo=16, routed)          1.386     8.866    system_i/accel/inst/u_core/u_fc/u_gates/raddr[9]
+    RAMB36_X3Y4          RAMB36E1                                     r  system_i/accel/inst/u_core/u_fc/u_gates/lane[10].mem_reg/ADDRBWRADDR[14]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.763     9.763    <hidden>
+                         clock pessimism              0.129     9.892    <hidden>
+                         clock uncertainty           -0.111     9.781    <hidden>
+    RAMB36_X3Y4          RAMB36E1 (Setup_ramb36e1_CLKBWRCLK_ADDRBWRADDR[14])
+                                                     -0.748     9.033    system_i/accel/inst/u_core/u_fc/u_gates/lane[10].mem_reg
+  -------------------------------------------------------------------
+                         required time                          9.033    <hidden>
+                         arrival time                          -8.866    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.168    <hidden>
+
+Slack (MET) :             0.175ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_c1/u_thr/lane[2].q_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_reg[4]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.274ns  (logic 2.065ns (32.914%)  route 4.209ns (67.086%))
+  Logic Levels:           5  (CARRY4=2 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.208ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.708ns = ( 9.708 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.031ns
+    Clock Pessimism Removal (CPR):    0.115ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.031     3.031    <hidden>
+    SLICE_X82Y40         FDRE                         0.000     3.031 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[2].q_reg[0]/C
+    SLICE_X82Y40         FDRE (Prop_fdre_C_Q)         0.478     3.509 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[2].q_reg[0]/Q
+                         net (fo=64, routed)          1.279     4.788    system_i/accel/inst/u_core/u_c1/neuron[80].u_n/thr[0]
+    SLICE_X78Y32         LUT4 (Prop_lut4_I0_O)        0.295     5.083 r  system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out[2]_i_25/O
+                         net (fo=1, routed)           0.000     5.083    system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out[2]_i_25_n_0
+    SLICE_X78Y32         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532     5.615 r  system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out_reg[2]_i_7/CO[3]
+                         net (fo=1, routed)           0.000     5.615    system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out_reg[2]_i_7_n_0
+    SLICE_X78Y33         CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.271     5.886 r  system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out_reg[2]_i_3/CO[0]
+                         net (fo=4, routed)           1.693     7.579    system_i/accel/inst/u_core/u_c1/neuron[80].u_n/pass00_in
+    SLICE_X58Y64         LUT6 (Prop_lut6_I3_O)        0.373     7.952 r  system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out[4]_i_3/O
+                         net (fo=2, routed)           0.608     8.560    system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out[4]_i_3_n_0
+    SLICE_X58Y67         LUT3 (Prop_lut3_I0_O)        0.116     8.676 r  system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_out[4]_i_2/O
+                         net (fo=2, routed)           0.629     9.305    system_i/accel/inst/u_core/u_c1/neuron[80].u_n/p_0_in[4]
+    SLICE_X58Y67         FDRE                                         r  system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.708     9.708    <hidden>
+                         clock pessimism              0.115     9.823    <hidden>
+                         clock uncertainty           -0.111     9.712    <hidden>
+    SLICE_X58Y67         FDRE (Setup_fdre_C_D)       -0.232     9.480    system_i/accel/inst/u_core/u_c1/neuron[80].u_n/level_reg[4]
+  -------------------------------------------------------------------
+                         required time                          9.480    <hidden>
+                         arrival time                          -9.305    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.175    <hidden>
+
+Slack (MET) :             0.175ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_fc/t_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_fc/u_gates/lane[9].mem_reg/ADDRBWRADDR[14]
+                            (rising edge-triggered cell RAMB36E1 clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.035ns  (logic 1.837ns (30.441%)  route 4.198ns (69.559%))
+  Logic Levels:           5  (CARRY4=2 LUT4=1 LUT6=2)
+  Clock Path Skew:        0.068ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.785ns = ( 9.785 - 7.000 ) 
+    Source Clock Delay      (SCD):    2.946ns
+    Clock Pessimism Removal (CPR):    0.230ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.946     2.946    <hidden>
+    SLICE_X38Y22         FDRE                         0.000     2.946 r  system_i/accel/inst/u_core/u_fc/t_reg[3]/C
+    SLICE_X38Y22         FDRE (Prop_fdre_C_Q)         0.518     3.464 r  system_i/accel/inst/u_core/u_fc/t_reg[3]/Q
+                         net (fo=28, routed)          0.929     4.393    system_i/accel/inst/u_core/u_fc/t_reg_n_0_[3]
+    SLICE_X38Y20         LUT4 (Prop_lut4_I2_O)        0.148     4.541 r  system_i/accel/inst/u_core/u_fc/u_gates_i_32/O
+                         net (fo=11, routed)          0.655     5.196    system_i/accel/inst/u_core/u_fc/u_gates_i_32_n_0
+    SLICE_X36Y18         LUT6 (Prop_lut6_I4_O)        0.328     5.524 r  system_i/accel/inst/u_core/u_fc/u_gates_i_34/O
+                         net (fo=2, routed)           0.495     6.018    system_i/accel/inst/u_core/u_fc/u_gates_i_34_n_0
+    SLICE_X37Y16         LUT6 (Prop_lut6_I5_O)        0.124     6.142 r  system_i/accel/inst/u_core/u_fc/u_gates_i_22/O
+                         net (fo=2, routed)           0.618     6.761    system_i/accel/inst/u_core/u_fc/u_gates_i_22_n_0
+    SLICE_X36Y15         CARRY4 (Prop_carry4_DI[3]_CO[3])
+                                                      0.396     7.157 r  system_i/accel/inst/u_core/u_fc/u_gates_i_18/CO[3]
+                         net (fo=1, routed)           0.000     7.157    system_i/accel/inst/u_core/u_fc/u_gates_i_18_n_0
+    SLICE_X36Y16         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323     7.480 r  system_i/accel/inst/u_core/u_fc/u_gates_i_17/O[1]
+                         net (fo=16, routed)          1.501     8.981    system_i/accel/inst/u_core/u_fc/u_gates/raddr[9]
+    RAMB36_X1Y5          RAMB36E1                                     r  system_i/accel/inst/u_core/u_fc/u_gates/lane[9].mem_reg/ADDRBWRADDR[14]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.785     9.785    <hidden>
+                         clock pessimism              0.230    10.014    <hidden>
+                         clock uncertainty           -0.111     9.904    <hidden>
+    RAMB36_X1Y5          RAMB36E1 (Setup_ramb36e1_CLKBWRCLK_ADDRBWRADDR[14])
+                                                     -0.748     9.156    system_i/accel/inst/u_core/u_fc/u_gates/lane[9].mem_reg
+  -------------------------------------------------------------------
+                         required time                          9.156    <hidden>
+                         arrival time                          -8.981    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.175    <hidden>
+
+Slack (MET) :             0.184ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/model_data_q_reg[20]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_fc/u_gates/lane[13].mem_reg/DIADI[20]
+                            (rising edge-triggered cell RAMB36E1 clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.108ns  (logic 0.478ns (7.825%)  route 5.630ns (92.175%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.185ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.707ns = ( 9.707 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.007ns
+    Clock Pessimism Removal (CPR):    0.115ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.007     3.007    <hidden>
+    SLICE_X62Y91         FDRE                         0.000     3.007 r  system_i/accel/inst/model_data_q_reg[20]/C
+    SLICE_X62Y91         FDRE (Prop_fdre_C_Q)         0.478     3.485 r  system_i/accel/inst/model_data_q_reg[20]/Q
+                         net (fo=67, routed)          5.630     9.115    system_i/accel/inst/u_core/u_fc/u_gates/wdata[500]
+    RAMB36_X2Y3          RAMB36E1                                     r  system_i/accel/inst/u_core/u_fc/u_gates/lane[13].mem_reg/DIADI[20]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.707     9.707    <hidden>
+                         clock pessimism              0.115     9.822    <hidden>
+                         clock uncertainty           -0.111     9.711    <hidden>
+    RAMB36_X2Y3          RAMB36E1 (Setup_ramb36e1_CLKARDCLK_DIADI[20])
+                                                     -0.412     9.299    system_i/accel/inst/u_core/u_fc/u_gates/lane[13].mem_reg
+  -------------------------------------------------------------------
+                         required time                          9.299    <hidden>
+                         arrival time                          -9.115    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.184    <hidden>
+
+Slack (MET) :             0.197ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_c3/f_pipe_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_c3/acc_reg[30][9]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.779ns  (logic 1.578ns (23.278%)  route 5.201ns (76.722%))
+  Logic Levels:           4  (CARRY4=3 LUT3=1)
+  Clock Path Skew:        0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.887ns = ( 9.887 - 7.000 ) 
+    Source Clock Delay      (SCD):    2.991ns
+    Clock Pessimism Removal (CPR):    0.129ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.991     2.991    <hidden>
+    SLICE_X29Y90         FDRE                         0.000     2.991 r  system_i/accel/inst/u_core/u_c3/f_pipe_reg[3]/C
+    SLICE_X29Y90         FDRE (Prop_fdre_C_Q)         0.456     3.447 r  system_i/accel/inst/u_core/u_c3/f_pipe_reg[3]/Q
+                         net (fo=132, routed)         5.201     8.648    system_i/accel/inst/u_core/u_c3/load
+    SLICE_X85Y126        LUT3 (Prop_lut3_I1_O)        0.124     8.772 r  system_i/accel/inst/u_core/u_c3/acc[30][0]_i_4/O
+                         net (fo=1, routed)           0.000     8.772    system_i/accel/inst/u_core/u_c3/acc[30][0]_i_4_n_0
+    SLICE_X85Y126        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     9.322 r  system_i/accel/inst/u_core/u_c3/acc_reg[30][0]_i_1/CO[3]
+                         net (fo=1, routed)           0.000     9.322    system_i/accel/inst/u_core/u_c3/acc_reg[30][0]_i_1_n_0
+    SLICE_X85Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     9.436 r  system_i/accel/inst/u_core/u_c3/acc_reg[30][4]_i_1/CO[3]
+                         net (fo=1, routed)           0.000     9.436    system_i/accel/inst/u_core/u_c3/acc_reg[30][4]_i_1_n_0
+    SLICE_X85Y128        CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334     9.770 r  system_i/accel/inst/u_core/u_c3/acc_reg[30][8]_i_1/O[1]
+                         net (fo=1, routed)           0.000     9.770    system_i/accel/inst/u_core/u_c3/acc_reg[30][8]_i_1_n_6
+    SLICE_X85Y128        FDRE                                         r  system_i/accel/inst/u_core/u_c3/acc_reg[30][9]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.887     9.887    <hidden>
+                         clock pessimism              0.129    10.016    <hidden>
+                         clock uncertainty           -0.111     9.905    <hidden>
+    SLICE_X85Y128        FDRE (Setup_fdre_C_D)        0.062     9.967    system_i/accel/inst/u_core/u_c3/acc_reg[30][9]
+  -------------------------------------------------------------------
+                         required time                          9.967    <hidden>
+                         arrival time                          -9.770    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.197    <hidden>
+
+Slack (MET) :             0.199ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_c1/u_thr/lane[2].q_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_c1/neuron[8].u_n/level_reg[4]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.145ns  (logic 2.092ns (34.043%)  route 4.053ns (65.957%))
+  Logic Levels:           5  (CARRY4=2 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.279ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.637ns = ( 9.637 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.031ns
+    Clock Pessimism Removal (CPR):    0.115ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.031     3.031    <hidden>
+    SLICE_X82Y40         FDRE                         0.000     3.031 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[2].q_reg[2]/C
+    SLICE_X82Y40         FDRE (Prop_fdre_C_Q)         0.478     3.509 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[2].q_reg[2]/Q
+                         net (fo=64, routed)          1.131     4.640    system_i/accel/inst/u_core/u_c1/neuron[8].u_n/thr[2]
+    SLICE_X83Y36         LUT4 (Prop_lut4_I1_O)        0.301     4.941 r  system_i/accel/inst/u_core/u_c1/neuron[8].u_n/level_out[2]_i_16/O
+                         net (fo=1, routed)           0.000     4.941    system_i/accel/inst/u_core/u_c1/neuron[8].u_n/level_out[2]_i_16_n_0
+    SLICE_X83Y36         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     5.491 r  system_i/accel/inst/u_core/u_c1/neuron[8].u_n/level_out_reg[2]_i_4/CO[3]
+                         net (fo=1, routed)           0.000     5.491    system_i/accel/inst/u_core/u_c1/neuron[8].u_n/level_out_reg[2]_i_4_n_0
+    SLICE_X83Y37         CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.271     5.762 r  system_i/accel/inst/u_core/u_c1/neuron[8].u_n/level_out_reg[2]_i_2/CO[0]
+                         net (fo=4, routed)           1.555     7.317    system_i/accel/inst/u_core/u_c1/neuron[8].u_n/pass0
+    SLICE_X61Y57         LUT6 (Prop_lut6_I2_O)        0.373     7.690 r  system_i/accel/inst/u_core/u_c1/neuron[8].u_n/level_out[4]_i_3/O
+                         net (fo=2, routed)           0.882     8.572    system_i/accel/inst/u_core/u_c1/neuron[8].u_n/level_out[4]_i_3_n_0
+    SLICE_X53Y65         LUT3 (Prop_lut3_I0_O)        0.119     8.691 r  system_i/accel/inst/u_core/u_c1/neuron[8].u_n/level_out[4]_i_2/O
+                         net (fo=2, routed)           0.485     9.176    system_i/accel/inst/u_core/u_c1/neuron[8].u_n/p_0_in[4]
+    SLICE_X51Y67         FDRE                                         r  system_i/accel/inst/u_core/u_c1/neuron[8].u_n/level_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.637     9.637    <hidden>
+                         clock pessimism              0.115     9.752    <hidden>
+                         clock uncertainty           -0.111     9.641    <hidden>
+    SLICE_X51Y67         FDRE (Setup_fdre_C_D)       -0.266     9.375    system_i/accel/inst/u_core/u_c1/neuron[8].u_n/level_reg[4]
+  -------------------------------------------------------------------
+                         required time                          9.375    <hidden>
+                         arrival time                          -9.176    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.199    <hidden>
+
+Slack (MET) :             0.205ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_c1/u_thr/lane[5].q_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out_reg[4]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.177ns  (logic 2.091ns (33.853%)  route 4.086ns (66.147%))
+  Logic Levels:           5  (CARRY4=2 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.262ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.719ns = ( 9.719 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.096ns
+    Clock Pessimism Removal (CPR):    0.115ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.096     3.096    <hidden>
+    SLICE_X96Y43         FDRE                         0.000     3.096 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[5].q_reg[2]/C
+    SLICE_X96Y43         FDRE (Prop_fdre_C_Q)         0.478     3.574 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[5].q_reg[2]/Q
+                         net (fo=64, routed)          1.444     5.018    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/thr[2]
+    SLICE_X111Y38        LUT4 (Prop_lut4_I0_O)        0.301     5.319 r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out[2]_i_24/O
+                         net (fo=1, routed)           0.000     5.319    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out[2]_i_24_n_0
+    SLICE_X111Y38        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     5.869 r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out_reg[2]_i_7/CO[3]
+                         net (fo=1, routed)           0.000     5.869    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out_reg[2]_i_7_n_0
+    SLICE_X111Y39        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.271     6.140 r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out_reg[2]_i_3/CO[0]
+                         net (fo=4, routed)           1.725     7.865    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/pass00_in
+    SLICE_X87Y64         LUT6 (Prop_lut6_I3_O)        0.373     8.238 r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out[4]_i_3/O
+                         net (fo=2, routed)           0.544     8.782    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out[4]_i_3_n_0
+    SLICE_X83Y65         LUT3 (Prop_lut3_I0_O)        0.118     8.900 r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out[4]_i_2/O
+                         net (fo=2, routed)           0.373     9.273    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/p_0_in[4]
+    SLICE_X81Y64         FDRE                                         r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.719     9.719    <hidden>
+                         clock pessimism              0.115     9.834    <hidden>
+                         clock uncertainty           -0.111     9.723    <hidden>
+    SLICE_X81Y64         FDRE (Setup_fdre_C_D)       -0.245     9.478    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out_reg[4]
+  -------------------------------------------------------------------
+                         required time                          9.478    <hidden>
+                         arrival time                          -9.273    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.205    <hidden>
+
+Slack (MET) :             0.207ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/model_data_q_reg[20]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_fc/u_gates/lane[6].mem_reg/DIADI[20]
+                            (rising edge-triggered cell RAMB36E1 clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.148ns  (logic 0.478ns (7.775%)  route 5.670ns (92.225%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.122ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.770ns = ( 9.770 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.007ns
+    Clock Pessimism Removal (CPR):    0.115ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.007     3.007    <hidden>
+    SLICE_X62Y91         FDRE                         0.000     3.007 r  system_i/accel/inst/model_data_q_reg[20]/C
+    SLICE_X62Y91         FDRE (Prop_fdre_C_Q)         0.478     3.485 r  system_i/accel/inst/model_data_q_reg[20]/Q
+                         net (fo=67, routed)          5.670     9.155    system_i/accel/inst/u_core/u_fc/u_gates/wdata[500]
+    RAMB36_X3Y2          RAMB36E1                                     r  system_i/accel/inst/u_core/u_fc/u_gates/lane[6].mem_reg/DIADI[20]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.770     9.770    <hidden>
+                         clock pessimism              0.115     9.885    <hidden>
+                         clock uncertainty           -0.111     9.774    <hidden>
+    RAMB36_X3Y2          RAMB36E1 (Setup_ramb36e1_CLKARDCLK_DIADI[20])
+                                                     -0.412     9.362    system_i/accel/inst/u_core/u_fc/u_gates/lane[6].mem_reg
+  -------------------------------------------------------------------
+                         required time                          9.362    <hidden>
+                         arrival time                          -9.155    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.207    <hidden>
+
+Slack (MET) :             0.210ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_fc/t_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_fc/u_gates/lane[7].mem_reg/ADDRBWRADDR[13]
+                            (rising edge-triggered cell RAMB36E1 clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        5.885ns  (logic 1.733ns (29.448%)  route 4.152ns (70.552%))
+  Logic Levels:           5  (CARRY4=2 LUT4=1 LUT6=2)
+  Clock Path Skew:        -0.057ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.760ns = ( 9.760 - 7.000 ) 
+    Source Clock Delay      (SCD):    2.946ns
+    Clock Pessimism Removal (CPR):    0.129ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.946     2.946    <hidden>
+    SLICE_X38Y22         FDRE                         0.000     2.946 r  system_i/accel/inst/u_core/u_fc/t_reg[3]/C
+    SLICE_X38Y22         FDRE (Prop_fdre_C_Q)         0.518     3.464 r  system_i/accel/inst/u_core/u_fc/t_reg[3]/Q
+                         net (fo=28, routed)          0.929     4.393    system_i/accel/inst/u_core/u_fc/t_reg_n_0_[3]
+    SLICE_X38Y20         LUT4 (Prop_lut4_I2_O)        0.148     4.541 r  system_i/accel/inst/u_core/u_fc/u_gates_i_32/O
+                         net (fo=11, routed)          0.655     5.196    system_i/accel/inst/u_core/u_fc/u_gates_i_32_n_0
+    SLICE_X36Y18         LUT6 (Prop_lut6_I4_O)        0.328     5.524 r  system_i/accel/inst/u_core/u_fc/u_gates_i_34/O
+                         net (fo=2, routed)           0.495     6.018    system_i/accel/inst/u_core/u_fc/u_gates_i_34_n_0
+    SLICE_X37Y16         LUT6 (Prop_lut6_I5_O)        0.124     6.142 r  system_i/accel/inst/u_core/u_fc/u_gates_i_22/O
+                         net (fo=2, routed)           0.618     6.761    system_i/accel/inst/u_core/u_fc/u_gates_i_22_n_0
+    SLICE_X36Y15         CARRY4 (Prop_carry4_DI[3]_CO[3])
+                                                      0.396     7.157 r  system_i/accel/inst/u_core/u_fc/u_gates_i_18/CO[3]
+                         net (fo=1, routed)           0.000     7.157    system_i/accel/inst/u_core/u_fc/u_gates_i_18_n_0
+    SLICE_X36Y16         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.219     7.376 r  system_i/accel/inst/u_core/u_fc/u_gates_i_17/O[0]
+                         net (fo=16, routed)          1.455     8.831    system_i/accel/inst/u_core/u_fc/u_gates/raddr[8]
+    RAMB36_X3Y5          RAMB36E1                                     r  system_i/accel/inst/u_core/u_fc/u_gates/lane[7].mem_reg/ADDRBWRADDR[13]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.760     9.760    <hidden>
+                         clock pessimism              0.129     9.889    <hidden>
+                         clock uncertainty           -0.111     9.778    <hidden>
+    RAMB36_X3Y5          RAMB36E1 (Setup_ramb36e1_CLKBWRCLK_ADDRBWRADDR[13])
+                                                     -0.737     9.041    system_i/accel/inst/u_core/u_fc/u_gates/lane[7].mem_reg
+  -------------------------------------------------------------------
+                         required time                          9.041    <hidden>
+                         arrival time                          -8.831    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.210    <hidden>
+
+Slack (MET) :             0.214ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_c1/u_thr/lane[5].q_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out_reg[4]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.438ns  (logic 2.073ns (32.197%)  route 4.365ns (67.803%))
+  Logic Levels:           5  (CARRY4=2 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.202ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.779ns = ( 9.779 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.096ns
+    Clock Pessimism Removal (CPR):    0.115ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.096     3.096    <hidden>
+    SLICE_X96Y43         FDRE                         0.000     3.096 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[5].q_reg[0]/C
+    SLICE_X96Y43         FDRE (Prop_fdre_C_Q)         0.478     3.574 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[5].q_reg[0]/Q
+                         net (fo=64, routed)          1.287     4.861    system_i/accel/inst/u_core/u_c1/neuron[41].u_n/thr[0]
+    SLICE_X111Y44        LUT4 (Prop_lut4_I1_O)        0.295     5.156 r  system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out[2]_i_17/O
+                         net (fo=1, routed)           0.000     5.156    system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out[2]_i_17_n_0
+    SLICE_X111Y44        CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532     5.688 r  system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out_reg[2]_i_4/CO[3]
+                         net (fo=1, routed)           0.000     5.688    system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out_reg[2]_i_4_n_0
+    SLICE_X111Y45        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.271     5.959 r  system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out_reg[2]_i_2/CO[0]
+                         net (fo=4, routed)           1.638     7.598    system_i/accel/inst/u_core/u_c1/neuron[41].u_n/pass0
+    SLICE_X88Y61         LUT6 (Prop_lut6_I2_O)        0.373     7.971 r  system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out[4]_i_3/O
+                         net (fo=2, routed)           0.721     8.691    system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out[4]_i_3_n_0
+    SLICE_X89Y64         LUT3 (Prop_lut3_I0_O)        0.124     8.815 r  system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out[4]_i_2/O
+                         net (fo=2, routed)           0.719     9.534    system_i/accel/inst/u_core/u_c1/neuron[41].u_n/p_0_in[4]
+    SLICE_X90Y63         FDRE                                         r  system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.779     9.779    <hidden>
+                         clock pessimism              0.115     9.894    <hidden>
+                         clock uncertainty           -0.111     9.783    <hidden>
+    SLICE_X90Y63         FDRE (Setup_fdre_C_D)       -0.034     9.749    system_i/accel/inst/u_core/u_c1/neuron[41].u_n/level_out_reg[4]
+  -------------------------------------------------------------------
+                         required time                          9.749    <hidden>
+                         arrival time                          -9.534    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.214    <hidden>
+
+Slack (MET) :             0.218ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_c1/u_thr/lane[5].q_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_reg[4]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.163ns  (logic 2.091ns (33.929%)  route 4.072ns (66.071%))
+  Logic Levels:           5  (CARRY4=2 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.263ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.718ns = ( 9.718 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.096ns
+    Clock Pessimism Removal (CPR):    0.115ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.096     3.096    <hidden>
+    SLICE_X96Y43         FDRE                         0.000     3.096 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[5].q_reg[2]/C
+    SLICE_X96Y43         FDRE (Prop_fdre_C_Q)         0.478     3.574 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[5].q_reg[2]/Q
+                         net (fo=64, routed)          1.444     5.018    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/thr[2]
+    SLICE_X111Y38        LUT4 (Prop_lut4_I0_O)        0.301     5.319 r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out[2]_i_24/O
+                         net (fo=1, routed)           0.000     5.319    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out[2]_i_24_n_0
+    SLICE_X111Y38        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     5.869 r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out_reg[2]_i_7/CO[3]
+                         net (fo=1, routed)           0.000     5.869    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out_reg[2]_i_7_n_0
+    SLICE_X111Y39        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.271     6.140 r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out_reg[2]_i_3/CO[0]
+                         net (fo=4, routed)           1.725     7.865    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/pass00_in
+    SLICE_X87Y64         LUT6 (Prop_lut6_I3_O)        0.373     8.238 r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out[4]_i_3/O
+                         net (fo=2, routed)           0.544     8.782    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out[4]_i_3_n_0
+    SLICE_X83Y65         LUT3 (Prop_lut3_I0_O)        0.118     8.900 r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out[4]_i_2/O
+                         net (fo=2, routed)           0.359     9.259    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/p_0_in[4]
+    SLICE_X85Y66         FDRE                                         r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.718     9.718    <hidden>
+                         clock pessimism              0.115     9.833    <hidden>
+                         clock uncertainty           -0.111     9.722    <hidden>
+    SLICE_X85Y66         FDRE (Setup_fdre_C_D)       -0.245     9.477    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_reg[4]
+  -------------------------------------------------------------------
+                         required time                          9.477    <hidden>
+                         arrival time                          -9.259    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.218    <hidden>
+
+Slack (MET) :             0.218ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_c3/f_pipe_reg[3]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_c3/acc_reg[30][11]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.758ns  (logic 1.557ns (23.040%)  route 5.201ns (76.960%))
+  Logic Levels:           4  (CARRY4=3 LUT3=1)
+  Clock Path Skew:        0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.887ns = ( 9.887 - 7.000 ) 
+    Source Clock Delay      (SCD):    2.991ns
+    Clock Pessimism Removal (CPR):    0.129ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.991     2.991    <hidden>
+    SLICE_X29Y90         FDRE                         0.000     2.991 r  system_i/accel/inst/u_core/u_c3/f_pipe_reg[3]/C
+    SLICE_X29Y90         FDRE (Prop_fdre_C_Q)         0.456     3.447 r  system_i/accel/inst/u_core/u_c3/f_pipe_reg[3]/Q
+                         net (fo=132, routed)         5.201     8.648    system_i/accel/inst/u_core/u_c3/load
+    SLICE_X85Y126        LUT3 (Prop_lut3_I1_O)        0.124     8.772 r  system_i/accel/inst/u_core/u_c3/acc[30][0]_i_4/O
+                         net (fo=1, routed)           0.000     8.772    system_i/accel/inst/u_core/u_c3/acc[30][0]_i_4_n_0
+    SLICE_X85Y126        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     9.322 r  system_i/accel/inst/u_core/u_c3/acc_reg[30][0]_i_1/CO[3]
+                         net (fo=1, routed)           0.000     9.322    system_i/accel/inst/u_core/u_c3/acc_reg[30][0]_i_1_n_0
+    SLICE_X85Y127        CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     9.436 r  system_i/accel/inst/u_core/u_c3/acc_reg[30][4]_i_1/CO[3]
+                         net (fo=1, routed)           0.000     9.436    system_i/accel/inst/u_core/u_c3/acc_reg[30][4]_i_1_n_0
+    SLICE_X85Y128        CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.313     9.749 r  system_i/accel/inst/u_core/u_c3/acc_reg[30][8]_i_1/O[3]
+                         net (fo=1, routed)           0.000     9.749    system_i/accel/inst/u_core/u_c3/acc_reg[30][8]_i_1_n_4
+    SLICE_X85Y128        FDRE                                         r  system_i/accel/inst/u_core/u_c3/acc_reg[30][11]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.887     9.887    <hidden>
+                         clock pessimism              0.129    10.016    <hidden>
+                         clock uncertainty           -0.111     9.905    <hidden>
+    SLICE_X85Y128        FDRE (Setup_fdre_C_D)        0.062     9.967    system_i/accel/inst/u_core/u_c3/acc_reg[30][11]
+  -------------------------------------------------------------------
+                         required time                          9.967    <hidden>
+                         arrival time                          -9.749    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.218    <hidden>
+
+Slack (MET) :             0.222ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_fc/u_thr/lane[8].mem_reg/CLKBWRCLK
+                            (rising edge-triggered cell RAMB18E1 clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_fc/neuron[8].u_n/level_reg[4]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.598ns  (logic 3.754ns (56.895%)  route 2.844ns (43.105%))
+  Logic Levels:           5  (CARRY4=2 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.026ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 9.748 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.004ns
+    Clock Pessimism Removal (CPR):    0.230ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.004     3.004    <hidden>
+    RAMB18_X2Y17         RAMB18E1                     0.000     3.004 r  system_i/accel/inst/u_core/u_fc/u_thr/lane[8].mem_reg/CLKBWRCLK
+    RAMB18_X2Y17         RAMB18E1 (Prop_ramb18e1_CLKBWRCLK_DOBDO[1])
+                                                      2.454     5.458 r  system_i/accel/inst/u_core/u_fc/u_thr/lane[8].mem_reg/DOBDO[1]
+                         net (fo=4, routed)           1.112     6.570    system_i/accel/inst/u_core/u_fc/neuron[8].u_n/thr[1]
+    SLICE_X32Y39         LUT4 (Prop_lut4_I2_O)        0.124     6.694 r  system_i/accel/inst/u_core/u_fc/neuron[8].u_n/level_out[2]_i_33/O
+                         net (fo=1, routed)           0.000     6.694    system_i/accel/inst/u_core/u_fc/neuron[8].u_n/level_out[2]_i_33_n_0
+    SLICE_X32Y39         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.513     7.207 r  system_i/accel/inst/u_core/u_fc/neuron[8].u_n/level_out_reg[2]_i_11/CO[3]
+                         net (fo=1, routed)           0.000     7.207    system_i/accel/inst/u_core/u_fc/neuron[8].u_n/level_out_reg[2]_i_11_n_0
+    SLICE_X32Y40         CARRY4 (Prop_carry4_CI_CO[2])
+                                                      0.229     7.436 r  system_i/accel/inst/u_core/u_fc/neuron[8].u_n/level_out_reg[2]_i_3/CO[2]
+                         net (fo=4, routed)           0.543     7.979    system_i/accel/inst/u_core/u_fc/neuron[8].u_n/pass00_in
+    SLICE_X31Y40         LUT6 (Prop_lut6_I3_O)        0.310     8.289 r  system_i/accel/inst/u_core/u_fc/neuron[8].u_n/level_out[4]_i_3/O
+                         net (fo=2, routed)           0.558     8.847    system_i/accel/inst/u_core/u_fc/neuron[8].u_n/level_out[4]_i_3_n_0
+    SLICE_X29Y39         LUT3 (Prop_lut3_I0_O)        0.124     8.971 r  system_i/accel/inst/u_core/u_fc/neuron[8].u_n/level_out[4]_i_2/O
+                         net (fo=2, routed)           0.632     9.603    system_i/accel/inst/u_core/u_fc/neuron[8].u_n/p_0_in[4]
+    SLICE_X29Y39         FDRE                                         r  system_i/accel/inst/u_core/u_fc/neuron[8].u_n/level_reg[4]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.748     9.748    <hidden>
+                         clock pessimism              0.230     9.978    <hidden>
+                         clock uncertainty           -0.111     9.867    <hidden>
+    SLICE_X29Y39         FDRE (Setup_fdre_C_D)       -0.043     9.824    system_i/accel/inst/u_core/u_fc/neuron[8].u_n/level_reg[4]
+  -------------------------------------------------------------------
+                         required time                          9.824    <hidden>
+                         arrival time                          -9.603    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.222    <hidden>
+
+Slack (MET) :             0.225ns  (required time - arrival time)
+  Source:                 system_i/accel/inst/u_core/u_c1/u_thr/lane[5].q_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_reg[3]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        6.341ns  (logic 2.097ns (33.071%)  route 4.244ns (66.929%))
+  Logic Levels:           5  (CARRY4=2 LUT2=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.262ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.719ns = ( 9.719 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.096ns
+    Clock Pessimism Removal (CPR):    0.115ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.096     3.096    <hidden>
+    SLICE_X96Y43         FDRE                         0.000     3.096 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[5].q_reg[2]/C
+    SLICE_X96Y43         FDRE (Prop_fdre_C_Q)         0.478     3.574 r  system_i/accel/inst/u_core/u_c1/u_thr/lane[5].q_reg[2]/Q
+                         net (fo=64, routed)          1.444     5.018    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/thr[2]
+    SLICE_X111Y38        LUT4 (Prop_lut4_I0_O)        0.301     5.319 r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out[2]_i_24/O
+                         net (fo=1, routed)           0.000     5.319    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out[2]_i_24_n_0
+    SLICE_X111Y38        CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     5.869 r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out_reg[2]_i_7/CO[3]
+                         net (fo=1, routed)           0.000     5.869    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out_reg[2]_i_7_n_0
+    SLICE_X111Y39        CARRY4 (Prop_carry4_CI_CO[0])
+                                                      0.271     6.140 r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out_reg[2]_i_3/CO[0]
+                         net (fo=4, routed)           1.725     7.865    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/pass00_in
+    SLICE_X87Y64         LUT6 (Prop_lut6_I3_O)        0.373     8.238 r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out[4]_i_3/O
+                         net (fo=2, routed)           0.544     8.782    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out[4]_i_3_n_0
+    SLICE_X83Y65         LUT2 (Prop_lut2_I0_O)        0.124     8.906 r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_out[3]_i_1/O
+                         net (fo=2, routed)           0.531     9.437    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/p_0_in[3]
+    SLICE_X83Y65         FDRE                                         r  system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.719     9.719    <hidden>
+                         clock pessimism              0.115     9.834    <hidden>
+                         clock uncertainty           -0.111     9.723    <hidden>
+    SLICE_X83Y65         FDRE (Setup_fdre_C_D)       -0.061     9.662    system_i/accel/inst/u_core/u_c1/neuron[23].u_n/level_reg[3]
+  -------------------------------------------------------------------
+                         required time                          9.662    <hidden>
+                         arrival time                          -9.437    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  0.225    <hidden>
+
+Slack (MET) :             3.246ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        3.258ns  (logic 0.718ns (22.036%)  route 2.540ns (77.964%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.024ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.839ns = ( 9.840 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.959     4.510    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y44          LUT3 (Prop_lut3_I2_O)        0.299     4.809 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=32, routed)          1.581     6.390    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X2Y47          FDPE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.839     9.840    <hidden>
+                         clock pessimism              0.269    10.108    <hidden>
+                         clock uncertainty           -0.111     9.997    <hidden>
+    SLICE_X2Y47          FDPE (Recov_fdpe_C_PRE)     -0.361     9.636    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.636    <hidden>
+                         arrival time                          -6.390    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.246    <hidden>
+
+Slack (MET) :             3.246ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        3.258ns  (logic 0.718ns (22.036%)  route 2.540ns (77.964%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.024ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.839ns = ( 9.840 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.959     4.510    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y44          LUT3 (Prop_lut3_I2_O)        0.299     4.809 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=32, routed)          1.581     6.390    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X2Y47          FDPE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.839     9.840    <hidden>
+                         clock pessimism              0.269    10.108    <hidden>
+                         clock uncertainty           -0.111     9.997    <hidden>
+    SLICE_X2Y47          FDPE (Recov_fdpe_C_PRE)     -0.361     9.636    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.636    <hidden>
+                         arrival time                          -6.390    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.246    <hidden>
+
+Slack (MET) :             3.246ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        3.258ns  (logic 0.718ns (22.036%)  route 2.540ns (77.964%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.024ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.839ns = ( 9.840 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.959     4.510    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y44          LUT3 (Prop_lut3_I2_O)        0.299     4.809 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=32, routed)          1.581     6.390    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X2Y47          FDPE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.839     9.840    <hidden>
+                         clock pessimism              0.269    10.108    <hidden>
+                         clock uncertainty           -0.111     9.997    <hidden>
+    SLICE_X2Y47          FDPE (Recov_fdpe_C_PRE)     -0.361     9.636    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.636    <hidden>
+                         arrival time                          -6.390    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.246    <hidden>
+
+Slack (MET) :             3.246ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        3.258ns  (logic 0.718ns (22.036%)  route 2.540ns (77.964%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.024ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.839ns = ( 9.840 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.959     4.510    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y44          LUT3 (Prop_lut3_I2_O)        0.299     4.809 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=32, routed)          1.581     6.390    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X2Y47          FDCE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.839     9.840    <hidden>
+                         clock pessimism              0.269    10.108    <hidden>
+                         clock uncertainty           -0.111     9.997    <hidden>
+    SLICE_X2Y47          FDCE (Recov_fdce_C_CLR)     -0.361     9.636    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.636    <hidden>
+                         arrival time                          -6.390    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.246    <hidden>
+
+Slack (MET) :             3.288ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        3.258ns  (logic 0.718ns (22.036%)  route 2.540ns (77.964%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.024ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.839ns = ( 9.840 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.959     4.510    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y44          LUT3 (Prop_lut3_I2_O)        0.299     4.809 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=32, routed)          1.581     6.390    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X2Y47          FDPE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.839     9.840    <hidden>
+                         clock pessimism              0.269    10.108    <hidden>
+                         clock uncertainty           -0.111     9.997    <hidden>
+    SLICE_X2Y47          FDPE (Recov_fdpe_C_PRE)     -0.319     9.678    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.678    <hidden>
+                         arrival time                          -6.390    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.288    <hidden>
+
+Slack (MET) :             3.288ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        3.258ns  (logic 0.718ns (22.036%)  route 2.540ns (77.964%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.024ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.839ns = ( 9.840 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.959     4.510    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y44          LUT3 (Prop_lut3_I2_O)        0.299     4.809 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=32, routed)          1.581     6.390    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X2Y47          FDPE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.839     9.840    <hidden>
+                         clock pessimism              0.269    10.108    <hidden>
+                         clock uncertainty           -0.111     9.997    <hidden>
+    SLICE_X2Y47          FDPE (Recov_fdpe_C_PRE)     -0.319     9.678    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.678    <hidden>
+                         arrival time                          -6.390    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.288    <hidden>
+
+Slack (MET) :             3.288ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        3.258ns  (logic 0.718ns (22.036%)  route 2.540ns (77.964%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.024ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.839ns = ( 9.840 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.959     4.510    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y44          LUT3 (Prop_lut3_I2_O)        0.299     4.809 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=32, routed)          1.581     6.390    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X2Y47          FDCE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.839     9.840    <hidden>
+                         clock pessimism              0.269    10.108    <hidden>
+                         clock uncertainty           -0.111     9.997    <hidden>
+    SLICE_X2Y47          FDCE (Recov_fdce_C_CLR)     -0.319     9.678    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.678    <hidden>
+                         arrival time                          -6.390    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.288    <hidden>
+
+Slack (MET) :             3.288ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        3.258ns  (logic 0.718ns (22.036%)  route 2.540ns (77.964%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.024ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.839ns = ( 9.840 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.959     4.510    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y44          LUT3 (Prop_lut3_I2_O)        0.299     4.809 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=32, routed)          1.581     6.390    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X2Y47          FDPE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.839     9.840    <hidden>
+                         clock pessimism              0.269    10.108    <hidden>
+                         clock uncertainty           -0.111     9.997    <hidden>
+    SLICE_X2Y47          FDPE (Recov_fdpe_C_PRE)     -0.319     9.678    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.678    <hidden>
+                         arrival time                          -6.390    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.288    <hidden>
+
+Slack (MET) :             3.545ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        2.913ns  (logic 0.718ns (24.646%)  route 2.195ns (75.354%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.026ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.837ns = ( 9.837 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.959     4.510    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y44          LUT3 (Prop_lut3_I2_O)        0.299     4.809 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=32, routed)          1.236     6.045    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y42          FDCE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.837     9.837    <hidden>
+                         clock pessimism              0.269    10.106    <hidden>
+                         clock uncertainty           -0.111     9.995    <hidden>
+    SLICE_X1Y42          FDCE (Recov_fdce_C_CLR)     -0.405     9.590    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.590    <hidden>
+                         arrival time                          -6.045    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.545    <hidden>
+
+Slack (MET) :             3.545ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        2.913ns  (logic 0.718ns (24.646%)  route 2.195ns (75.354%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.026ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.837ns = ( 9.837 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.959     4.510    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y44          LUT3 (Prop_lut3_I2_O)        0.299     4.809 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=32, routed)          1.236     6.045    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y42          FDCE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.837     9.837    <hidden>
+                         clock pessimism              0.269    10.106    <hidden>
+                         clock uncertainty           -0.111     9.995    <hidden>
+    SLICE_X1Y42          FDCE (Recov_fdce_C_CLR)     -0.405     9.590    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.590    <hidden>
+                         arrival time                          -6.045    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.545    <hidden>
+
+Slack (MET) :             3.591ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        2.913ns  (logic 0.718ns (24.646%)  route 2.195ns (75.354%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.026ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.837ns = ( 9.837 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.959     4.510    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y44          LUT3 (Prop_lut3_I2_O)        0.299     4.809 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=32, routed)          1.236     6.045    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y42          FDPE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.837     9.837    <hidden>
+                         clock pessimism              0.269    10.106    <hidden>
+                         clock uncertainty           -0.111     9.995    <hidden>
+    SLICE_X1Y42          FDPE (Recov_fdpe_C_PRE)     -0.359     9.636    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.636    <hidden>
+                         arrival time                          -6.045    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.591    <hidden>
+
+Slack (MET) :             3.794ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        2.664ns  (logic 0.715ns (26.838%)  route 1.949ns (73.162%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.026ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.837ns = ( 9.837 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.976     4.527    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y43          LUT3 (Prop_lut3_I2_O)        0.296     4.823 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=33, routed)          0.973     5.796    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y41          FDCE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.837     9.837    <hidden>
+                         clock pessimism              0.269    10.106    <hidden>
+                         clock uncertainty           -0.111     9.995    <hidden>
+    SLICE_X1Y41          FDCE (Recov_fdce_C_CLR)     -0.405     9.590    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.590    <hidden>
+                         arrival time                          -5.796    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.794    <hidden>
+
+Slack (MET) :             3.794ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        2.664ns  (logic 0.715ns (26.838%)  route 1.949ns (73.162%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.026ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.837ns = ( 9.837 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.976     4.527    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y43          LUT3 (Prop_lut3_I2_O)        0.296     4.823 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=33, routed)          0.973     5.796    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y41          FDCE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.837     9.837    <hidden>
+                         clock pessimism              0.269    10.106    <hidden>
+                         clock uncertainty           -0.111     9.995    <hidden>
+    SLICE_X1Y41          FDCE (Recov_fdce_C_CLR)     -0.405     9.590    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.590    <hidden>
+                         arrival time                          -5.796    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.794    <hidden>
+
+Slack (MET) :             3.794ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        2.664ns  (logic 0.715ns (26.838%)  route 1.949ns (73.162%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.026ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.837ns = ( 9.837 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.976     4.527    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y43          LUT3 (Prop_lut3_I2_O)        0.296     4.823 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=33, routed)          0.973     5.796    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y41          FDCE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.837     9.837    <hidden>
+                         clock pessimism              0.269    10.106    <hidden>
+                         clock uncertainty           -0.111     9.995    <hidden>
+    SLICE_X1Y41          FDCE (Recov_fdce_C_CLR)     -0.405     9.590    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.590    <hidden>
+                         arrival time                          -5.796    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.794    <hidden>
+
+Slack (MET) :             3.794ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        2.664ns  (logic 0.715ns (26.838%)  route 1.949ns (73.162%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.026ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.837ns = ( 9.837 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.976     4.527    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y43          LUT3 (Prop_lut3_I2_O)        0.296     4.823 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=33, routed)          0.973     5.796    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y41          FDCE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.837     9.837    <hidden>
+                         clock pessimism              0.269    10.106    <hidden>
+                         clock uncertainty           -0.111     9.995    <hidden>
+    SLICE_X1Y41          FDCE (Recov_fdce_C_CLR)     -0.405     9.590    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.590    <hidden>
+                         arrival time                          -5.796    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.794    <hidden>
+
+Slack (MET) :             3.794ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        2.664ns  (logic 0.715ns (26.838%)  route 1.949ns (73.162%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.026ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.837ns = ( 9.837 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.976     4.527    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y43          LUT3 (Prop_lut3_I2_O)        0.296     4.823 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=33, routed)          0.973     5.796    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y41          FDCE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.837     9.837    <hidden>
+                         clock pessimism              0.269    10.106    <hidden>
+                         clock uncertainty           -0.111     9.995    <hidden>
+    SLICE_X1Y41          FDCE (Recov_fdce_C_CLR)     -0.405     9.590    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.590    <hidden>
+                         arrival time                          -5.796    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.794    <hidden>
+
+Slack (MET) :             3.794ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        2.664ns  (logic 0.715ns (26.838%)  route 1.949ns (73.162%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.026ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.837ns = ( 9.837 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.976     4.527    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X6Y43          LUT3 (Prop_lut3_I2_O)        0.296     4.823 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=33, routed)          0.973     5.796    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y41          FDCE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.837     9.837    <hidden>
+                         clock pessimism              0.269    10.106    <hidden>
+                         clock uncertainty           -0.111     9.995    <hidden>
+    SLICE_X1Y41          FDCE (Recov_fdce_C_CLR)     -0.405     9.590    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.590    <hidden>
+                         arrival time                          -5.796    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.794    <hidden>
+
+Slack (MET) :             3.925ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        2.532ns  (logic 0.716ns (28.282%)  route 1.816ns (71.718%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.028ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.835ns = ( 9.835 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.980     4.531    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X4Y42          LUT3 (Prop_lut3_I2_O)        0.297     4.828 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=32, routed)          0.836     5.664    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y38          FDCE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.835     9.835    <hidden>
+                         clock pessimism              0.269    10.104    <hidden>
+                         clock uncertainty           -0.111     9.993    <hidden>
+    SLICE_X1Y38          FDCE (Recov_fdce_C_CLR)     -0.405     9.588    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.588    <hidden>
+                         arrival time                          -5.664    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.925    <hidden>
+
+Slack (MET) :             3.925ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        2.532ns  (logic 0.716ns (28.282%)  route 1.816ns (71.718%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.028ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.835ns = ( 9.835 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.980     4.531    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X4Y42          LUT3 (Prop_lut3_I2_O)        0.297     4.828 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=32, routed)          0.836     5.664    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y38          FDCE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.835     9.835    <hidden>
+                         clock pessimism              0.269    10.104    <hidden>
+                         clock uncertainty           -0.111     9.993    <hidden>
+    SLICE_X1Y38          FDCE (Recov_fdce_C_CLR)     -0.405     9.588    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.588    <hidden>
+                         arrival time                          -5.664    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.925    <hidden>
+
+Slack (MET) :             3.925ns  (required time - arrival time)
+  Source:                 system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDPE clocked by clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Destination:            system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (recovery check against rising-edge clock clk_fpga_0  {rise@0.000ns fall@3.500ns period=7.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            7.000ns  (clk_fpga_0 rise@7.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        2.532ns  (logic 0.716ns (28.282%)  route 1.816ns (71.718%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        -0.028ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.835ns = ( 9.835 - 7.000 ) 
+    Source Clock Delay      (SCD):    3.132ns
+    Clock Pessimism Removal (CPR):    0.269ns
+  Clock Uncertainty:      0.111ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.210ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  <hidden>
+                         propagated clock network latency
+                                                      3.132     3.132    <hidden>
+    SLICE_X1Y44          FDPE                         0.000     3.132 r  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y44          FDPE (Prop_fdpe_C_Q)         0.419     3.551 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.980     4.531    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X4Y42          LUT3 (Prop_lut3_I2_O)        0.297     4.828 f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=32, routed)          0.836     5.664    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X1Y38          FDCE                                         f  system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      7.000     7.000 r  <hidden>
+                         propagated clock network latency
+                                                      2.835     9.835    <hidden>
+                         clock pessimism              0.269    10.104    <hidden>
+                         clock uncertainty           -0.111     9.993    <hidden>
+    SLICE_X1Y38          FDCE (Recov_fdce_C_CLR)     -0.405     9.588    system_i/hp_ic/s00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          9.588    <hidden>
+                         arrival time                          -5.664    <hidden>
+  -------------------------------------------------------------------
+                         slack                                  3.925    <hidden>
+
+
+
+

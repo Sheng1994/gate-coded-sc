@@ -1,0 +1,17 @@
+Mode A (analytical) acc on 500: 0.9820
+L=   16  acc=0.2160  logit_mse=38.0843  argmax-agreement=0.2140
+L=   32  acc=0.2880  logit_mse=26.2297  argmax-agreement=0.2960
+L=   64  acc=0.4820  logit_mse=18.3204  argmax-agreement=0.4760
+L=  128  acc=0.6520  logit_mse=11.6350  argmax-agreement=0.6600
+L=  256  acc=0.8300  logit_mse=6.8521  argmax-agreement=0.8340
+L=  512  acc=0.9400  logit_mse=3.6709  argmax-agreement=0.9440
+L= 1024  acc=0.9700  logit_mse=1.9042  argmax-agreement=0.9760
+Mode A (analytical) acc on 500: 0.9780
+L=   16  acc=0.3980  logit_mse=37.3675  argmax-agreement=0.4040
+L=   32  acc=0.6260  logit_mse=23.5712  argmax-agreement=0.6240
+L=   64  acc=0.8380  logit_mse=13.8103  argmax-agreement=0.8360
+L=  128  acc=0.9480  logit_mse=7.6706  argmax-agreement=0.9480
+L=  256  acc=0.9620  logit_mse=4.1715  argmax-agreement=0.9760
+L=  512  acc=0.9720  logit_mse=2.1230  argmax-agreement=0.9860
+L= 1024  acc=0.9800  logit_mse=1.0949  argmax-agreement=0.9940
+STAGE6_DONE

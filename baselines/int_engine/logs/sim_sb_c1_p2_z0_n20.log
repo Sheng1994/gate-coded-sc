@@ -1,0 +1,183 @@
+progress t=744465000 layer 0 batch 0 writes 8192 bad 0
+progress t=2712255000 layer 1 batch 0 writes 10240 bad 0
+progress t=3698685000 layer 2 batch 0 writes 14336 bad 0
+progress t=5340475000 layer 3 batch 0 writes 15360 bad 0
+progress t=6166425000 layer 4 batch 0 writes 17408 bad 0
+progress t=7647735000 layer 5 batch 0 writes 19456 bad 0
+progress t=9129045000 layer 6 batch 0 writes 19968 bad 0
+progress t=9879795000 layer 7 batch 0 writes 20992 bad 0
+progress t=11372685000 layer 8 batch 0 writes 22016 bad 0
+progress t=12860715000 layer 9 batch 0 writes 22272 bad 0
+progress t=13661745000 layer 10 batch 0 writes 22528 bad 0
+progress t=14490705000 layer 11 batch 0 writes 22784 bad 0
+progress t=15319665000 layer 12 batch 0 writes 22848 bad 0
+progress t=15445495000 layer 13 batch 0 writes 22912 bad 0
+progress t=15578135000 layer 14 batch 0 writes 22976 bad 0
+progress t=15586425000 layer 15 batch 0 writes 22976 bad 0
+progress t=16247555000 layer 0 batch 1 writes 31168 bad 0
+progress t=18215345000 layer 1 batch 1 writes 33216 bad 0
+progress t=19201775000 layer 2 batch 1 writes 37312 bad 0
+progress t=20843565000 layer 3 batch 1 writes 38336 bad 0
+progress t=21669515000 layer 4 batch 1 writes 40384 bad 0
+progress t=23150825000 layer 5 batch 1 writes 42432 bad 0
+progress t=24632135000 layer 6 batch 1 writes 42944 bad 0
+progress t=25382885000 layer 7 batch 1 writes 43968 bad 0
+progress t=26875775000 layer 8 batch 1 writes 44992 bad 0
+progress t=28363805000 layer 9 batch 1 writes 45248 bad 0
+progress t=29164835000 layer 10 batch 1 writes 45504 bad 0
+progress t=29993795000 layer 11 batch 1 writes 45760 bad 0
+progress t=30822755000 layer 12 batch 1 writes 45824 bad 0
+progress t=30948585000 layer 13 batch 1 writes 45888 bad 0
+progress t=31081225000 layer 14 batch 1 writes 45952 bad 0
+progress t=31089515000 layer 15 batch 1 writes 45952 bad 0
+progress t=31750645000 layer 0 batch 2 writes 54144 bad 0
+progress t=33718435000 layer 1 batch 2 writes 56192 bad 0
+progress t=34704865000 layer 2 batch 2 writes 60288 bad 0
+progress t=36346655000 layer 3 batch 2 writes 61312 bad 0
+progress t=37172605000 layer 4 batch 2 writes 63360 bad 0
+progress t=38653915000 layer 5 batch 2 writes 65408 bad 0
+progress t=40135225000 layer 6 batch 2 writes 65920 bad 0
+progress t=40885975000 layer 7 batch 2 writes 66944 bad 0
+progress t=42378865000 layer 8 batch 2 writes 67968 bad 0
+progress t=43866895000 layer 9 batch 2 writes 68224 bad 0
+progress t=44667925000 layer 10 batch 2 writes 68480 bad 0
+progress t=45496885000 layer 11 batch 2 writes 68736 bad 0
+progress t=46325845000 layer 12 batch 2 writes 68800 bad 0
+progress t=46451675000 layer 13 batch 2 writes 68864 bad 0
+progress t=46584315000 layer 14 batch 2 writes 68928 bad 0
+progress t=46592605000 layer 15 batch 2 writes 68928 bad 0
+progress t=47253735000 layer 0 batch 3 writes 77120 bad 0
+progress t=49221525000 layer 1 batch 3 writes 79168 bad 0
+progress t=50207955000 layer 2 batch 3 writes 83264 bad 0
+progress t=51849745000 layer 3 batch 3 writes 84288 bad 0
+progress t=52675695000 layer 4 batch 3 writes 86336 bad 0
+progress t=54157005000 layer 5 batch 3 writes 88384 bad 0
+progress t=55638315000 layer 6 batch 3 writes 88896 bad 0
+progress t=56389065000 layer 7 batch 3 writes 89920 bad 0
+progress t=57881955000 layer 8 batch 3 writes 90944 bad 0
+progress t=59369985000 layer 9 batch 3 writes 91200 bad 0
+progress t=60171015000 layer 10 batch 3 writes 91456 bad 0
+progress t=60999975000 layer 11 batch 3 writes 91712 bad 0
+progress t=61828935000 layer 12 batch 3 writes 91776 bad 0
+progress t=61954765000 layer 13 batch 3 writes 91840 bad 0
+progress t=62087405000 layer 14 batch 3 writes 91904 bad 0
+progress t=62095695000 layer 15 batch 3 writes 91904 bad 0
+progress t=62756825000 layer 0 batch 4 writes 100096 bad 0
+progress t=64724615000 layer 1 batch 4 writes 102144 bad 0
+progress t=65711045000 layer 2 batch 4 writes 106240 bad 0
+progress t=67352835000 layer 3 batch 4 writes 107264 bad 0
+progress t=68178785000 layer 4 batch 4 writes 109312 bad 0
+progress t=69660095000 layer 5 batch 4 writes 111360 bad 0
+progress t=71141405000 layer 6 batch 4 writes 111872 bad 0
+progress t=71892155000 layer 7 batch 4 writes 112896 bad 0
+progress t=73385045000 layer 8 batch 4 writes 113920 bad 0
+progress t=74873075000 layer 9 batch 4 writes 114176 bad 0
+progress t=75674105000 layer 10 batch 4 writes 114432 bad 0
+progress t=76503065000 layer 11 batch 4 writes 114688 bad 0
+progress t=77332025000 layer 12 batch 4 writes 114752 bad 0
+progress t=77457855000 layer 13 batch 4 writes 114816 bad 0
+progress t=77590495000 layer 14 batch 4 writes 114880 bad 0
+progress t=77598785000 layer 15 batch 4 writes 114880 bad 0
+progress t=78259915000 layer 0 batch 5 writes 123072 bad 0
+progress t=80227705000 layer 1 batch 5 writes 125120 bad 0
+progress t=81214135000 layer 2 batch 5 writes 129216 bad 0
+progress t=82855925000 layer 3 batch 5 writes 130240 bad 0
+progress t=83681875000 layer 4 batch 5 writes 132288 bad 0
+progress t=85163185000 layer 5 batch 5 writes 134336 bad 0
+progress t=86644495000 layer 6 batch 5 writes 134848 bad 0
+progress t=87395245000 layer 7 batch 5 writes 135872 bad 0
+progress t=88888135000 layer 8 batch 5 writes 136896 bad 0
+progress t=90376165000 layer 9 batch 5 writes 137152 bad 0
+progress t=91177195000 layer 10 batch 5 writes 137408 bad 0
+progress t=92006155000 layer 11 batch 5 writes 137664 bad 0
+progress t=92835115000 layer 12 batch 5 writes 137728 bad 0
+progress t=92960945000 layer 13 batch 5 writes 137792 bad 0
+progress t=93093585000 layer 14 batch 5 writes 137856 bad 0
+progress t=93101875000 layer 15 batch 5 writes 137856 bad 0
+progress t=93763005000 layer 0 batch 6 writes 146048 bad 0
+progress t=95730795000 layer 1 batch 6 writes 148096 bad 0
+progress t=96717225000 layer 2 batch 6 writes 152192 bad 0
+progress t=98359015000 layer 3 batch 6 writes 153216 bad 0
+progress t=99184965000 layer 4 batch 6 writes 155264 bad 0
+progress t=100666275000 layer 5 batch 6 writes 157312 bad 0
+progress t=102147585000 layer 6 batch 6 writes 157824 bad 0
+progress t=102898335000 layer 7 batch 6 writes 158848 bad 0
+progress t=104391225000 layer 8 batch 6 writes 159872 bad 0
+progress t=105879255000 layer 9 batch 6 writes 160128 bad 0
+progress t=106680285000 layer 10 batch 6 writes 160384 bad 0
+progress t=107509245000 layer 11 batch 6 writes 160640 bad 0
+progress t=108338205000 layer 12 batch 6 writes 160704 bad 0
+progress t=108464035000 layer 13 batch 6 writes 160768 bad 0
+progress t=108596675000 layer 14 batch 6 writes 160832 bad 0
+progress t=108604965000 layer 15 batch 6 writes 160832 bad 0
+progress t=109266095000 layer 0 batch 7 writes 169024 bad 0
+progress t=111233885000 layer 1 batch 7 writes 171072 bad 0
+progress t=112220315000 layer 2 batch 7 writes 175168 bad 0
+progress t=113862105000 layer 3 batch 7 writes 176192 bad 0
+progress t=114688055000 layer 4 batch 7 writes 178240 bad 0
+progress t=116169365000 layer 5 batch 7 writes 180288 bad 0
+progress t=117650675000 layer 6 batch 7 writes 180800 bad 0
+progress t=118401425000 layer 7 batch 7 writes 181824 bad 0
+progress t=119894315000 layer 8 batch 7 writes 182848 bad 0
+progress t=121382345000 layer 9 batch 7 writes 183104 bad 0
+progress t=122183375000 layer 10 batch 7 writes 183360 bad 0
+progress t=123012335000 layer 11 batch 7 writes 183616 bad 0
+progress t=123841295000 layer 12 batch 7 writes 183680 bad 0
+progress t=123967125000 layer 13 batch 7 writes 183744 bad 0
+progress t=124099765000 layer 14 batch 7 writes 183808 bad 0
+progress t=124108055000 layer 15 batch 7 writes 183808 bad 0
+progress t=124769185000 layer 0 batch 8 writes 192000 bad 0
+progress t=126736975000 layer 1 batch 8 writes 194048 bad 0
+progress t=127723405000 layer 2 batch 8 writes 198144 bad 0
+progress t=129365195000 layer 3 batch 8 writes 199168 bad 0
+progress t=130191145000 layer 4 batch 8 writes 201216 bad 0
+progress t=131672455000 layer 5 batch 8 writes 203264 bad 0
+progress t=133153765000 layer 6 batch 8 writes 203776 bad 0
+progress t=133904515000 layer 7 batch 8 writes 204800 bad 0
+progress t=135397405000 layer 8 batch 8 writes 205824 bad 0
+progress t=136885435000 layer 9 batch 8 writes 206080 bad 0
+progress t=137686465000 layer 10 batch 8 writes 206336 bad 0
+progress t=138515425000 layer 11 batch 8 writes 206592 bad 0
+progress t=139344385000 layer 12 batch 8 writes 206656 bad 0
+progress t=139470215000 layer 13 batch 8 writes 206720 bad 0
+progress t=139602855000 layer 14 batch 8 writes 206784 bad 0
+progress t=139611145000 layer 15 batch 8 writes 206784 bad 0
+progress t=140272275000 layer 0 batch 9 writes 214976 bad 0
+progress t=142240065000 layer 1 batch 9 writes 217024 bad 0
+progress t=143226495000 layer 2 batch 9 writes 221120 bad 0
+progress t=144868285000 layer 3 batch 9 writes 222144 bad 0
+progress t=145694235000 layer 4 batch 9 writes 224192 bad 0
+progress t=147175545000 layer 5 batch 9 writes 226240 bad 0
+progress t=148656855000 layer 6 batch 9 writes 226752 bad 0
+progress t=149407605000 layer 7 batch 9 writes 227776 bad 0
+progress t=150900495000 layer 8 batch 9 writes 228800 bad 0
+progress t=152388525000 layer 9 batch 9 writes 229056 bad 0
+progress t=153189555000 layer 10 batch 9 writes 229312 bad 0
+progress t=154018515000 layer 11 batch 9 writes 229568 bad 0
+progress t=154847475000 layer 12 batch 9 writes 229632 bad 0
+progress t=154973305000 layer 13 batch 9 writes 229696 bad 0
+progress t=155105945000 layer 14 batch 9 writes 229760 bad 0
+progress t=155114235000 layer 15 batch 9 writes 229760 bad 0
+images 20/20  batch cycles 15502674 (775133 per image)  packet wait 1538955 cycles  wall 15510881 cycles
+ddr beats 10439946 (83 MB)  axi error 0
+  layer  0 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  1 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  2 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  3 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  4 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  5 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  6 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  7 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  8 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  9 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer 10 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer 11 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer 12 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer 13 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer 14 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+checked: layer words 229760 (0 bad)  OUT counts 200 (0 bad)  pred 0 bad
+PASS tb_vgg_top N=20
+- /home/sheng/Work/rebuttal1127/int_engine/hw/sim/tb_vgg_top.v:220: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 155ms; walltime 424.552 s; speed 370.645 us/s
+- Verilator: cpu 418.499 s on 1 threads; alloced 198 MB

@@ -1,0 +1,6 @@
+Running as unit: int_sim3_3.scope; invocation ID: bb9878847a084dba8d3dbfab708450d9
+fixture INT3: 20 images, batch 2, packets 8.35 MB, activation words 18432, layers checked 20 images -> /home/sheng/Work/rebuttal1127/int_engine/build/fixture_int3_n20
+images 20/20  batch cycles 15502659 (775132 per image)  packet wait 1538955 cycles  wall 15510866 cycles
+ddr beats 10439918 (83 MB)  axi error 0
+checked: layer words 229760 (0 bad)  OUT counts 200 (0 bad)  pred 0 bad
+PASS tb_vgg_top N=20

@@ -1,0 +1,41 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Fri Sep 25 15:16:16 2026
+| Host         : sheng-MS-7E06 running 64-bit Ubuntu 26.04 LTS
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file artifacts/reports/ooc_array_ld_P64_20260925_151253/utilization_hier.rpt
+| Design       : cpsnn_vgg_axil_top
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Synthesized
+------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------+-----------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|        Instance        |               Module              | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++------------------------+-----------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| cpsnn_vgg_axil_top     |                             (top) |      71180 |      37247 |   33908 |   25 | 33065 |    140 |      0 |          0 |
+|   (cpsnn_vgg_axil_top) |                             (top) |        262 |        262 |       0 |    0 |   187 |      0 |      0 |          0 |
+|   u_core               |                    cpsnn_vgg_core |      70918 |      36985 |   33908 |   25 | 32878 |    140 |      0 |          0 |
+|     (u_core)           |                    cpsnn_vgg_core |       1043 |        927 |     116 |    0 |  6555 |      0 |      0 |          0 |
+|     eng_ld.u_eng       |               cpsnn_vgg_engine_ld |      29002 |      28977 |       0 |   25 | 17178 |      0 |      0 |          0 |
+|       (eng_ld.u_eng)   |               cpsnn_vgg_engine_ld |      27082 |      27057 |       0 |   25 | 15129 |      0 |      0 |          0 |
+|     u_act              |                 cpsnn_vgg_act_mem |        104 |        104 |       0 |    0 |   136 |     60 |      0 |          0 |
+|     u_fetch            |                 cpsnn_vgg_fetcher |        184 |        184 |       0 |    0 |   527 |      0 |      0 |          0 |
+|     u_gates0           |                    cpsnn_lane_mem |          1 |          1 |       0 |    0 |  2720 |     64 |      0 |          0 |
+|     u_gates1           |                 cpsnn_lane_mem__1 |      39553 |       6529 |   33024 |    0 |  4256 |     16 |      0 |          0 |
+|     u_rd0              |                 cpsnn_axi4_reader |         95 |         95 |       0 |    0 |   177 |      0 |      0 |          0 |
+|     u_rd1              |              cpsnn_axi4_reader__1 |         95 |         95 |       0 |    0 |   177 |      0 |      0 |          0 |
+|     u_thr0             |    cpsnn_lane_mem__parameterized0 |        416 |         32 |     384 |    0 |   576 |      0 |      0 |          0 |
+|     u_thr1             | cpsnn_lane_mem__parameterized0__1 |        416 |         32 |     384 |    0 |   576 |      0 |      0 |          0 |
++------------------------+-----------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+
+

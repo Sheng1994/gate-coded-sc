@@ -1,0 +1,619 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sat Sep 12 19:40:07 2026
+| Host         : sheng-MS-7E06 running 64-bit Ubuntu 26.04 LTS
+| Command      : report_timing -max_paths 200 -nworst 1 -unique_pins -path_type summary -file /home/sheng/Work/cpsnn_vgg/artifacts/reports/microzed_vgg_f142.857143_v4_addr_20260912_1933/timing_top200.rpt
+| Design       : system_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Startpoint                     Endpoint                       Slack(ns)     
+----------------------------------------------------------------------------
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[6]/CE
+                                                              -0.122        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_waddr_reg[6]/CE
+                                                              -0.115        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_waddr_reg[7]/CE
+                                                              -0.115        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_waddr_reg[8]/CE
+                                                              -0.115        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[32]/CE
+                                                              -0.115        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[36]/CE
+                                                              -0.115        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[3]/CE
+                                                              -0.115        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[58]/CE
+                                                              -0.115        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_waddr_reg[0]/CE
+                                                              -0.115        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[38]/CE
+                                                              -0.115        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[41]/CE
+                                                              -0.115        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[42]/CE
+                                                              -0.115        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[44]/CE
+                                                              -0.115        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[47]/CE
+                                                              -0.115        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[50]/CE
+                                                              -0.115        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[62]/CE
+                                                              -0.115        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[15]/CE
+                                                              -0.106        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[5]/CE
+                                                              -0.106        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[7]/CE
+                                                              -0.106        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[10]/R
+                                                              -0.098        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[2]/R
+                                                              -0.098        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[8]/R
+                                                              -0.098        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[22]/CE
+                                                              -0.093        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[26]/CE
+                                                              -0.093        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[29]/CE
+                                                              -0.093        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[31]/CE
+                                                              -0.079        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[35]/CE
+                                                              -0.079        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[45]/CE
+                                                              -0.079        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[52]/CE
+                                                              -0.079        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[5]/CE
+                                                              -0.079        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[9]/CE
+                                                              -0.079        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[0]/CE
+                                                              -0.074        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[19]/D
+                                                              -0.041        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[11]/CE
+                                                              -0.030        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[1]/CE
+                                                              -0.030        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[3]/CE
+                                                              -0.030        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[9]/CE
+                                                              -0.030        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[0]/CE
+                                                              -0.030        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[15]/CE
+                                                              -0.030        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[33]/CE
+                                                              -0.030        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[34]/CE
+                                                              -0.030        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[63]/CE
+                                                              -0.030        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[7]/CE
+                                                              -0.030        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[15]/R
+                                                              -0.026        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[5]/R
+                                                              -0.026        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[7]/R
+                                                              -0.026        
+system_i/accel/inst/u_core/d0_reg[6]/C
+                               system_i/accel/inst/u_core/u_act/bank[1].ra_reg[12]/D
+                                                              -0.024        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[10]/CE
+                                                              -0.022        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[13]/CE
+                                                              -0.022        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[20]/CE
+                                                              -0.022        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[23]/CE
+                                                              -0.022        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[46]/CE
+                                                              -0.022        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[48]/CE
+                                                              -0.022        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[49]/CE
+                                                              -0.022        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[53]/CE
+                                                              -0.022        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[0]/R
+                                                              -0.013        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[1]/R
+                                                              -0.013        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[2]/R
+                                                              -0.013        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[3]/R
+                                                              -0.013        
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[22]/D
+                                                              -0.013        
+system_i/accel/inst/u_core/d0_reg[6]/C
+                               system_i/accel/inst/u_core/u_act/raddr_reg[10]/D
+                                                              0.010         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[0]/R
+                                                              0.011         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_waddr_reg[9]/CE
+                                                              0.011         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[16]/CE
+                                                              0.011         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[21]/CE
+                                                              0.011         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[43]/CE
+                                                              0.011         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[4]/CE
+                                                              0.011         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[51]/CE
+                                                              0.011         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[61]/CE
+                                                              0.011         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[8]/CE
+                                                              0.011         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_waddr_reg[1]/CE
+                                                              0.024         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_waddr_reg[2]/CE
+                                                              0.024         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_waddr_reg[3]/CE
+                                                              0.024         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_waddr_reg[4]/CE
+                                                              0.024         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_waddr_reg[5]/CE
+                                                              0.024         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[19]/CE
+                                                              0.024         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[1]/CE
+                                                              0.024         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[30]/CE
+                                                              0.024         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[10]/CE
+                                                              0.025         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[2]/CE
+                                                              0.025         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[8]/CE
+                                                              0.025         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[12]/CE
+                                                              0.025         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[14]/CE
+                                                              0.025         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[25]/CE
+                                                              0.025         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[28]/CE
+                                                              0.025         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[2]/CE
+                                                              0.025         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[55]/CE
+                                                              0.025         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[57]/CE
+                                                              0.025         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[60]/CE
+                                                              0.025         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[12]/CE
+                                                              0.037         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[14]/CE
+                                                              0.037         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[4]/CE
+                                                              0.037         
+system_i/gp_ic/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.ar_channel_0/cmd_translator_0/incr_cmd_0/sel_first_reg/C
+                               system_i/accel/inst/s_axi_rdata_reg[1]/D
+                                                              0.050         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wdata_reg[2]/CE
+                                                              0.051         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[4]/R
+                                                              0.052         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[5]/R
+                                                              0.052         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[6]/R
+                                                              0.052         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[7]/R
+                                                              0.052         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[6]/R
+                                                              0.053         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[13]/CE
+                                                              0.056         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[18]/D
+                                                              0.064         
+system_i/gp_ic/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.ar_channel_0/cmd_translator_0/wrap_cmd_0/sel_first_reg/C
+                               system_i/accel/inst/s_axi_rdata_reg[3]/D
+                                                              0.066         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[11]/CE
+                                                              0.067         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[17]/CE
+                                                              0.067         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[18]/CE
+                                                              0.067         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wdata_reg[24]/CE
+                                                              0.067         
+system_i/gp_ic/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.ar_channel_0/cmd_translator_0/incr_cmd_0/sel_first_reg/C
+                               system_i/accel/inst/s_axi_rdata_reg[15]/D
+                                                              0.082         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[3]/D
+                                                              0.083         
+system_i/gp_ic/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.ar_channel_0/cmd_translator_0/incr_cmd_0/sel_first_reg/C
+                               system_i/accel/inst/s_axi_rdata_reg[10]/D
+                                                              0.088         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[27]/D
+                                                              0.091         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[10]/R
+                                                              0.091         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[11]/R
+                                                              0.091         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[8]/R
+                                                              0.091         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[9]/R
+                                                              0.091         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[13]/R
+                                                              0.091         
+system_i/accel/inst/u_core/u_thr/lane[9].q_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/neuron[9].u_n/level_reg[4]/D
+                                                              0.093         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wdata_reg[17]/CE
+                                                              0.097         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[12]/R
+                                                              0.108         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[14]/R
+                                                              0.108         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[4]/R
+                                                              0.108         
+system_i/accel/inst/u_core/d5_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/wr_base_reg[14]/D
+                                                              0.110         
+system_i/accel/inst/u_core/d0_reg[6]/C
+                               system_i/accel/inst/u_core/u_act/bank[2].ra_reg[11]/D
+                                                              0.113         
+system_i/accel/inst/u_core/u_eng/neuron[7].u_n/c_reg[10]/C
+                               system_i/accel/inst/u_core/u_eng/neuron[7].u_n/level_reg[4]/D
+                                                              0.118         
+system_i/accel/inst/u_core/d5_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/wr_base_reg[13]/D
+                                                              0.118         
+system_i/accel/inst/u_core/d0_reg[6]/C
+                               system_i/accel/inst/u_core/u_act/bank[1].ra_reg[11]/D
+                                                              0.125         
+system_i/accel/inst/u_core/d0_reg[6]/C
+                               system_i/accel/inst/u_core/u_act/raddr_reg[11]/D
+                                                              0.127         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[21]/D
+                                                              0.129         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[15]/D
+                                                              0.133         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[4]/CE
+                                                              0.134         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[5]/CE
+                                                              0.134         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[6]/CE
+                                                              0.134         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[7]/CE
+                                                              0.134         
+system_i/accel/inst/u_core/d0_reg[6]/C
+                               system_i/accel/inst/u_core/u_act/raddr_reg[9]/D
+                                                              0.139         
+system_i/accel/inst/u_core/d0_reg[6]/C
+                               system_i/accel/inst/u_core/u_act/bank[2].ra_reg[12]/D
+                                                              0.139         
+system_i/accel/inst/u_core/d0_reg[6]/C
+                               system_i/accel/inst/u_core/u_act/bank[2].ra_reg[9]/D
+                                                              0.142         
+system_i/accel/inst/u_core/u_eng/b2s[13].row[0].u_row/u_pc/s2_reg[5][4]/C
+                               system_i/accel/inst/u_core/u_eng/b2s[13].row[0].u_row/u_pc/count_reg[8]/D
+                                                              0.144         
+system_i/accel/inst/u_core/d0_reg[6]/C
+                               system_i/accel/inst/u_core/u_act/bank[1].ra_reg[9]/D
+                                                              0.144         
+system_i/accel/inst/u_core/d0_reg[6]/C
+                               system_i/accel/inst/u_core/u_act/raddr_reg[12]/D
+                                                              0.151         
+system_i/accel/inst/u_core/u_eng/i_ib_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/a_ky_reg[1]/D
+                                                              0.152         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[16]/D
+                                                              0.152         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[14]/D
+                                                              0.152         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[6]/D
+                                                              0.163         
+system_i/accel/inst/u_core/u_eng/b2s[14].row[0].u_row/u_pc/s2_reg[0][2]/C
+                               system_i/accel/inst/u_core/u_eng/b2s[14].row[0].u_row/u_pc/count_reg[8]/D
+                                                              0.168         
+system_i/accel/inst/u_core/u_eng/b2s[5].row[0].u_row/u_pc/s2_reg[1][3]/C
+                               system_i/accel/inst/u_core/u_eng/b2s[5].row[0].u_row/u_pc/count_reg[8]/D
+                                                              0.168         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[13]/D
+                                                              0.171         
+system_i/gp_ic/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.ar_channel_0/cmd_translator_0/incr_cmd_0/sel_first_reg/C
+                               system_i/accel/inst/s_axi_rdata_reg[4]/D
+                                                              0.179         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[17]/D
+                                                              0.184         
+system_i/accel/inst/u_core/u_eng/b2s[11].row[0].u_row/u_pc/s2_reg[1][3]/C
+                               system_i/accel/inst/u_core/u_eng/b2s[11].row[0].u_row/u_pc/count_reg[8]/D
+                                                              0.185         
+system_i/accel/inst/u_core/u_thr/lane[9].q_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/neuron[9].u_n/level_out_reg[4]/D
+                                                              0.186         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[23]/D
+                                                              0.186         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[28]/D
+                                                              0.191         
+system_i/accel/inst/u_core/d0_reg[6]/C
+                               system_i/accel/inst/u_core/u_act/bank[2].ra_reg[10]/D
+                                                              0.192         
+system_i/accel/inst/u_core/u_eng/w_d3_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/sh_we_reg[0]_rep__13/D
+                                                              0.196         
+system_i/accel/inst/u_core/u_eng/w_d3_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/sh_we_reg[1]_rep__13/D
+                                                              0.196         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[12]/R
+                                                              0.202         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[13]/R
+                                                              0.202         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[14]/R
+                                                              0.202         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wlane_reg[15]/R
+                                                              0.202         
+system_i/gp_ic/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.ar_channel_0/cmd_translator_0/incr_cmd_0/sel_first_reg/C
+                               system_i/accel/inst/s_axi_rdata_reg[7]/D
+                                                              0.204         
+system_i/accel/inst/u_core/d0_reg[6]/C
+                               system_i/accel/inst/u_core/u_act/bank[1].ra_reg[10]/D
+                                                              0.204         
+system_i/gp_ic/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.ar_channel_0/cmd_translator_0/incr_cmd_0/sel_first_reg/C
+                               system_i/accel/inst/s_axi_rdata_reg[13]/D
+                                                              0.205         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[9]/D
+                                                              0.206         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[11]/R
+                                                              0.211         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[1]/R
+                                                              0.211         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[3]/R
+                                                              0.211         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/g_wlane_reg[9]/R
+                                                              0.211         
+system_i/accel/inst/u_core/u_eng/neuron[7].u_n/c_reg[10]/C
+                               system_i/accel/inst/u_core/u_eng/neuron[7].u_n/level_out_reg[4]/D
+                                                              0.216         
+system_i/accel/inst/u_core/u_eng/b2s[7].row[0].u_row/u_pc/s2_reg[2][3]/C
+                               system_i/accel/inst/u_core/u_eng/b2s[7].row[0].u_row/u_pc/count_reg[8]/D
+                                                              0.216         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_waddr_reg[0]/CE
+                                                              0.220         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_waddr_reg[1]/CE
+                                                              0.220         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_waddr_reg[2]/CE
+                                                              0.220         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_waddr_reg[3]/CE
+                                                              0.220         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_waddr_reg[4]/CE
+                                                              0.220         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[10]/D
+                                                              0.220         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wdata_reg[11]/CE
+                                                              0.221         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wdata_reg[13]/CE
+                                                              0.221         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wdata_reg[15]/CE
+                                                              0.221         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wdata_reg[1]/CE
+                                                              0.221         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wdata_reg[5]/CE
+                                                              0.221         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wdata_reg[6]/CE
+                                                              0.221         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wdata_reg[8]/CE
+                                                              0.221         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/t_wdata_reg[9]/CE
+                                                              0.221         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[29]/D
+                                                              0.221         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[8]/D
+                                                              0.223         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[0]/D
+                                                              0.225         
+system_i/accel/inst/u_core/u_eng/b2s[3].row[0].u_row/u_pc/s2_reg[3][2]/C
+                               system_i/accel/inst/u_core/u_eng/b2s[3].row[0].u_row/u_pc/count_reg[8]/D
+                                                              0.225         
+system_i/accel/inst/u_core/d0_reg[6]/C
+                               system_i/accel/inst/u_core/u_act/bank[2].ra_reg[8]/D
+                                                              0.227         
+system_i/accel/inst/u_core/d5_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/wr_base_reg[12]/D
+                                                              0.229         
+system_i/accel/inst/u_core/u_eng/b2s[14].row[0].u_row/u_pc/s2_reg[0][2]/C
+                               system_i/accel/inst/u_core/u_eng/b2s[14].row[0].u_row/u_pc/count_reg[5]/D
+                                                              0.239         
+system_i/accel/inst/u_core/u_act/bank[1].ra_reg[6]/C
+                               system_i/accel/inst/u_core/u_act/bank[1].mem_reg_9/ADDRBWRADDR[8]
+                                                              0.242         
+system_i/accel/inst/u_core/u_act/bank[2].ra_reg[2]/C
+                               system_i/accel/inst/u_core/u_act/bank[2].mem_reg_5/ADDRBWRADDR[4]
+                                                              0.245         
+system_i/accel/inst/u_core/u_eng/b2s[14].row[0].u_row/u_pc/s2_reg[0][2]/C
+                               system_i/accel/inst/u_core/u_eng/b2s[14].row[0].u_row/u_pc/count_reg[7]/D
+                                                              0.247         
+system_i/accel/inst/u_core/u_fetch/f_layer_reg[1]/C
+                               system_i/accel/inst/u_core/u_fetch/addr_reg[11]/D
+                                                              0.250         
+system_i/gp_ic/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.ar_channel_0/cmd_translator_0/wrap_cmd_0/sel_first_reg/C
+                               system_i/accel/inst/s_axi_rdata_reg[16]/D
+                                                              0.251         
+system_i/gp_ic/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.ar_channel_0/cmd_translator_0/incr_cmd_0/sel_first_reg/C
+                               system_i/accel/inst/s_axi_rdata_reg[0]/D
+                                                              0.253         
+system_i/accel/inst/u_core/u_eng/i_b_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/a_off_reg[13]/D
+                                                              0.255         
+system_i/accel/inst/u_core/u_thr/lane[4].q_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/neuron[4].u_n/level_out_reg[4]/D
+                                                              0.258         
+system_i/accel/inst/u_core/img_pend_addr_reg[14]/C
+                               system_i/accel/inst/u_core/u_act/bank[1].mem_reg_16/ENARDEN
+                                                              0.258         
+system_i/accel/inst/u_core/u_act/bank[0].ra_reg[9]/C
+                               system_i/accel/inst/u_core/u_act/bank[0].mem_reg_15/ADDRBWRADDR[11]
+                                                              0.267         
+system_i/accel/inst/u_core/u_act/raddr_d_reg[14]/C
+                               system_i/accel/inst/u_core/u_act/rdata_reg[63]/D
+                                                              0.268         
+
+
+

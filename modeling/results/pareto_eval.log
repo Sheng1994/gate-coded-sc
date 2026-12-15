@@ -1,0 +1,33 @@
+Mode A (analytical) acc on 500: 0.9860
+L=   16  acc=0.2140  logit_mse=39.6126  argmax-agreement=0.2140
+L=   32  acc=0.3480  logit_mse=27.0888  argmax-agreement=0.3560
+L=   64  acc=0.5920  logit_mse=18.5268  argmax-agreement=0.5940
+L=  128  acc=0.7820  logit_mse=12.3090  argmax-agreement=0.7860
+L=  256  acc=0.9060  logit_mse=7.1555  argmax-agreement=0.9080
+L=  512  acc=0.9540  logit_mse=4.0415  argmax-agreement=0.9640
+L= 1024  acc=0.9740  logit_mse=1.8905  argmax-agreement=0.9860
+Mode A (analytical) acc on 500: 0.9840
+L=   16  acc=0.2700  logit_mse=50.9768  argmax-agreement=0.2740
+L=   32  acc=0.4520  logit_mse=33.1919  argmax-agreement=0.4520
+L=   64  acc=0.6820  logit_mse=19.5027  argmax-agreement=0.6720
+L=  128  acc=0.7800  logit_mse=10.9167  argmax-agreement=0.7840
+L=  256  acc=0.9240  logit_mse=5.4177  argmax-agreement=0.9240
+L=  512  acc=0.9720  logit_mse=2.5390  argmax-agreement=0.9840
+L= 1024  acc=0.9800  logit_mse=1.2609  argmax-agreement=0.9880
+Mode A (analytical) acc on 500: 0.9840
+L=   16  acc=0.3360  logit_mse=81.8187  argmax-agreement=0.3380
+L=   32  acc=0.5360  logit_mse=45.0185  argmax-agreement=0.5420
+L=   64  acc=0.7280  logit_mse=22.6179  argmax-agreement=0.7300
+L=  128  acc=0.8840  logit_mse=10.8597  argmax-agreement=0.8900
+L=  256  acc=0.9500  logit_mse=4.7435  argmax-agreement=0.9520
+L=  512  acc=0.9700  logit_mse=2.0659  argmax-agreement=0.9800
+L= 1024  acc=0.9800  logit_mse=1.0599  argmax-agreement=0.9900
+Mode A (analytical) acc on 500: 0.9700
+L=   16  acc=0.4580  logit_mse=142.4382  argmax-agreement=0.4580
+L=   32  acc=0.6700  logit_mse=70.9532  argmax-agreement=0.6680
+L=   64  acc=0.8040  logit_mse=32.3747  argmax-agreement=0.8100
+L=  128  acc=0.8980  logit_mse=15.4604  argmax-agreement=0.9020
+L=  256  acc=0.9540  logit_mse=6.1986  argmax-agreement=0.9700
+L=  512  acc=0.9700  logit_mse=3.2180  argmax-agreement=0.9860
+L= 1024  acc=0.9700  logit_mse=1.5001  argmax-agreement=0.9940
+PARETO_EVAL_DONE

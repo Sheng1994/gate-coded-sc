@@ -1,0 +1,9 @@
+Mode A (analytical) acc on 500: 0.9860
+L=   16  acc=0.2760  logit_mse=77.0393  argmax-agreement=0.2800
+L=   32  acc=0.4480  logit_mse=49.6979  argmax-agreement=0.4480
+L=   64  acc=0.6760  logit_mse=29.6028  argmax-agreement=0.6760
+L=  128  acc=0.8360  logit_mse=15.0454  argmax-agreement=0.8420
+L=  256  acc=0.9360  logit_mse=6.9663  argmax-agreement=0.9440
+L=  512  acc=0.9760  logit_mse=3.1568  argmax-agreement=0.9860
+L= 1024  acc=0.9780  logit_mse=1.5496  argmax-agreement=0.9920
+STAGE6C_DONE

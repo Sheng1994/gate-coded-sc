@@ -1,0 +1,309 @@
+{
+ "name": "CPSNN gate LeNet-5 converted post-training from an FP32 LeNet-5 (H2_soft_recon_300_lr5e-2)",
+ "stream_length_L": 16,
+ "layers": [
+  {
+   "name": "C1",
+   "type": "conv",
+   "n_in": 25,
+   "n_out": 6,
+   "kernel": 5,
+   "in_channels": 1,
+   "padding_level0": 2,
+   "pool_after": "2x2 OR",
+   "neuron": "thresholds",
+   "gate_file": "C1_gates.hex",
+   "threshold_file": "C1_thresholds.csv"
+  },
+  {
+   "name": "C3",
+   "type": "conv",
+   "n_in": 150,
+   "n_out": 16,
+   "kernel": 5,
+   "in_channels": 6,
+   "padding_level0": 0,
+   "pool_after": "2x2 OR",
+   "neuron": "thresholds",
+   "gate_file": "C3_gates.hex",
+   "threshold_file": "C3_thresholds.csv"
+  },
+  {
+   "name": "C5",
+   "type": "fc",
+   "n_in": 400,
+   "n_out": 120,
+   "kernel": null,
+   "in_channels": 16,
+   "padding_level0": 0,
+   "pool_after": null,
+   "neuron": "thresholds",
+   "gate_file": "C5_gates.hex",
+   "threshold_file": "C5_thresholds.csv"
+  },
+  {
+   "name": "F6",
+   "type": "fc",
+   "n_in": 120,
+   "n_out": 84,
+   "kernel": null,
+   "in_channels": null,
+   "padding_level0": 0,
+   "pool_after": null,
+   "neuron": "thresholds",
+   "gate_file": "F6_gates.hex",
+   "threshold_file": "F6_thresholds.csv"
+  },
+  {
+   "name": "OUT",
+   "type": "fc",
+   "n_in": 84,
+   "n_out": 10,
+   "kernel": null,
+   "in_channels": null,
+   "padding_level0": 0,
+   "pool_after": null,
+   "neuron": "readout argmax",
+   "gate_file": "OUT_gates.hex",
+   "threshold_file": null
+  }
+ ],
+ "sequence": {
+  "type": "de Bruijn: 4-bit Fibonacci LFSR with NOR zero-state insertion, period 16",
+  "n_bits": 4,
+  "taps": [
+   4,
+   1
+  ],
+  "start_state": 1,
+  "states": [
+   1,
+   3,
+   7,
+   15,
+   14,
+   13,
+   10,
+   5,
+   11,
+   6,
+   12,
+   9,
+   2,
+   4,
+   8,
+   0
+  ]
+ },
+ "gates": {
+  "0": {
+   "name": "FALSE",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "function_of_x_with_shared_source": "-1"
+  },
+  "1": {
+   "name": "AND",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "function_of_x_with_shared_source": "-ReLU(-x)"
+  },
+  "2": {
+   "name": "X&~Y",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "function_of_x_with_shared_source": "ReLU(x)-1"
+  },
+  "3": {
+   "name": "X",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "function_of_x_with_shared_source": "x"
+  },
+  "4": {
+   "name": "~X&Y",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "function_of_x_with_shared_source": "ReLU(-x)-1"
+  },
+  "5": {
+   "name": "Y",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "function_of_x_with_shared_source": "0"
+  },
+  "6": {
+   "name": "XOR",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "function_of_x_with_shared_source": "|x|-1"
+  },
+  "7": {
+   "name": "OR",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "function_of_x_with_shared_source": "ReLU(x)"
+  },
+  "8": {
+   "name": "NOR",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "function_of_x_with_shared_source": "-ReLU(x)"
+  },
+  "9": {
+   "name": "XNOR",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "function_of_x_with_shared_source": "1-|x|"
+  },
+  "10": {
+   "name": "~Y",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "function_of_x_with_shared_source": "0"
+  },
+  "11": {
+   "name": "X|~Y",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    1,
+    1
+   ],
+   "function_of_x_with_shared_source": "1-ReLU(-x)"
+  },
+  "12": {
+   "name": "~X",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "function_of_x_with_shared_source": "-x"
+  },
+  "13": {
+   "name": "~X|Y",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "function_of_x_with_shared_source": "1-ReLU(x)"
+  },
+  "14": {
+   "name": "NAND",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "function_of_x_with_shared_source": "ReLU(-x)"
+  },
+  "15": {
+   "name": "TRUE",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "function_of_x_with_shared_source": "+1"
+  }
+ },
+ "accuracy_on_test_images": {
+  "fp32": 0.9913,
+  "cpc_hard": 0.9874,
+  "cpc_hard_q": 0.9883,
+  "exact": 0.9883000254631042,
+  "deploy": 0.9883000254631042
+ },
+ "conversion": {
+  "tag": "H2_soft_recon_300_lr5e-2",
+  "args": {
+   "fp_ckpt": "results/lenet5/mnist_float_lenet5_s0.pt",
+   "method": "soft_recon",
+   "nearest_scale": "layer",
+   "channel_scale": true,
+   "scale_iters": 3,
+   "hist": "per_channel",
+   "calib_samples": 1024,
+   "calib_seed": 0,
+   "calib_input": "cpc",
+   "recon_iters": 3,
+   "candidate_fraction": 0.1,
+   "recon_sweeps": 50,
+   "recon_weight": "none",
+   "act_calib": false,
+   "recon_steps": 300,
+   "recon_lr": 0.05,
+   "tau_start": 1.0,
+   "tau_end": 0.05,
+   "hard_lambda": 0.01,
+   "soft_batch": 128,
+   "soft_init_logit": 2.7,
+   "soft_space": "h",
+   "progressive_conversion": false,
+   "no_deploy": false,
+   "eval_n": 10000,
+   "device": null,
+   "data": "./data",
+   "out_dir": "results/lenet_conversion/runs",
+   "tag": "H2_soft_recon_300_lr5e-2"
+  },
+  "calibration_images_used": 1024,
+  "labels_used": false,
+  "act_scale": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ }
+}

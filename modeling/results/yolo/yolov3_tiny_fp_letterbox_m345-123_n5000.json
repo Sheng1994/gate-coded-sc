@@ -1,0 +1,52 @@
+{
+ "tag": "yolov3_tiny_fp_letterbox_m345-123_n5000",
+ "protocol": "letterbox",
+ "n_images": 5000,
+ "n_dets": 317543,
+ "seconds": 72.8,
+ "eval_seconds": 12.3,
+ "metrics": {
+  "AP": 0.17049793407057726,
+  "AP50": 0.37093636869887636,
+  "AP75": 0.1371625474206742,
+  "APs": 0.052510103819575424,
+  "APm": 0.18473203998163265,
+  "APl": 0.28453510618623934,
+  "AR1": 0.17336782569945183,
+  "AR10": 0.273859228764266,
+  "AR100": 0.29322659710416393,
+  "ARs": 0.0871180594594627,
+  "ARm": 0.3383723453528949,
+  "ARl": 0.48044768022471407
+ },
+ "masks": [
+  [
+   3,
+   4,
+   5
+  ],
+  [
+   1,
+   2,
+   3
+  ]
+ ],
+ "thresh": 0.005,
+ "nms": 0.45,
+ "bn": "cpu",
+ "device": "mps",
+ "bs": 16,
+ "net_wh": [
+  416,
+  416
+ ],
+ "weights_sha256": "dccea06f59b781ec1234ddf8d1e94b9519a97f4245748a7d4db75d5b7080a42c",
+ "cfg_sha256": "84eb7a675ef87c906019ff5a6e0effe275d175adb75100dcb47f0727917dc2c7",
+ "weights_header": {
+  "major": 0,
+  "minor": 2,
+  "revision": 0,
+  "seen": 32013312
+ },
+ "detections": "data/yolo_runs/yolov3_tiny_fp_letterbox_m345-123_n5000.json"
+}

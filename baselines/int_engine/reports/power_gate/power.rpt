@@ -1,0 +1,278 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+-------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version     : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date             : Mon Nov 23 21:54:38 2026
+| Host             : sheng-MS-7E06 running 64-bit Ubuntu 26.04 LTS
+| Command          : report_power -file /home/sheng/Work/rebuttal1127/int_engine/reports/power_gate/power.rpt -hierarchical_depth 6
+| Design           : cpsnn_vgg_axil_top
+| Device           : xc7z020clg400-1
+| Design State     : routed
+| Grade            : commercial
+| Process          : typical
+| Characterization : Production
+-------------------------------------------------------------------------------------------------------------------------------------------------
+
+Power Report
+
+Table of Contents
+-----------------
+1. Summary
+1.1 On-Chip Components
+1.2 Power Supply Summary
+1.3 Confidence Level
+2. Settings
+2.1 Environment
+2.2 Clock Constraints
+3. Detailed Reports
+3.1 By Hierarchy
+
+1. Summary
+----------
+
++--------------------------+---------------------------+
+| Total On-Chip Power (W)  | 1.557                     |
+| Design Power Budget (W)  | Unspecified*              |
+| Power Budget Margin (W)  | NA                        |
+| Dynamic (W)              | 1.416                     |
+| Device Static (W)        | 0.141                     |
+| Effective TJA (C/W)      | 11.5                      |
+| Max Ambient (C)          | 67.0                      |
+| Junction Temperature (C) | 43.0                      |
+| Confidence Level         | High                      |
+| Setting File             | ---                       |
+| Simulation Activity File | build/vls_gate/fixed.saif |
+| Design Nets Matched      | 45%   (31644/70865)       |
++--------------------------+---------------------------+
+* Specify Design Power Budget using, set_operating_conditions -design_power_budget <value in Watts>
+
+
+1.1 On-Chip Components
+----------------------
+
++--------------------------+-----------+----------+-----------+-----------------+
+| On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
++--------------------------+-----------+----------+-----------+-----------------+
+| Clocks                   |     0.212 |        3 |       --- |             --- |
+| Slice Logic              |     0.307 |    66706 |       --- |             --- |
+|   LUT as Logic           |     0.251 |    21283 |     53200 |           40.01 |
+|   LUT as Distributed RAM |     0.036 |     6004 |     17400 |           34.51 |
+|   Register               |     0.017 |    29266 |    106400 |           27.51 |
+|   CARRY4                 |     0.003 |      777 |     13300 |            5.84 |
+|   F7/F8 Muxes            |    <0.001 |      543 |     53200 |            1.02 |
+|   LUT as Shift Register  |    <0.001 |        5 |     17400 |            0.03 |
+|   Others                 |     0.000 |      184 |       --- |             --- |
+| Signals                  |     0.538 |    46539 |       --- |             --- |
+| Block RAM                |     0.360 |      124 |       140 |           88.57 |
+| Static Power             |     0.141 |          |           |                 |
+| Total                    |     1.557 |          |           |                 |
++--------------------------+-----------+----------+-----------+-----------------+
+
+
+1.2 Power Supply Summary
+------------------------
+
++-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
++-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+| Vccint    |       1.000 |     1.405 |       1.387 |      0.018 |       NA    | Unspecified | NA         |
+| Vccaux    |       1.800 |     0.015 |       0.000 |      0.015 |       NA    | Unspecified | NA         |
+| Vcco33    |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco18    |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco135   |       1.350 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco12    |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccaux_io |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccbram   |       1.000 |     0.038 |       0.029 |      0.008 |       NA    | Unspecified | NA         |
+| MGTAVcc   |       1.000 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| MGTAVtt   |       1.200 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| MGTVccaux |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccpint   |       1.000 |     0.029 |       0.000 |      0.029 |       NA    | Unspecified | NA         |
+| Vccpaux   |       1.800 |     0.010 |       0.000 |      0.010 |       NA    | Unspecified | NA         |
+| Vccpll    |       1.800 |     0.003 |       0.000 |      0.003 |       NA    | Unspecified | NA         |
+| Vcco_ddr  |       1.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco_mio0 |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vcco_mio1 |       1.800 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
+| Vccadc    |       1.800 |     0.020 |       0.000 |      0.020 |       NA    | Unspecified | NA         |
++-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
+
+
+1.3 Confidence Level
+--------------------
+
++-----------------------------+------------+------------------------------------------------+--------+
+| User Input Data             | Confidence | Details                                        | Action |
++-----------------------------+------------+------------------------------------------------+--------+
+| Design implementation state | High       | Design is routed                               |        |
+| Clock nodes activity        | High       | User specified more than 95% of clocks         |        |
+| I/O nodes activity          | High       | User specified more than 95% of inputs         |        |
+| Internal nodes activity     | High       | User specified more than 25% of internal nodes |        |
+| Device models               | High       | Device models are Production                   |        |
+|                             |            |                                                |        |
+| Overall confidence level    | High       |                                                |        |
++-----------------------------+------------+------------------------------------------------+--------+
+
+
+2. Settings
+-----------
+
+2.1 Environment
+---------------
+
++-----------------------+------------------------+
+| Ambient Temp (C)      | 25.0                   |
+| ThetaJA (C/W)         | 11.5                   |
+| Airflow (LFM)         | 250                    |
+| Heat Sink             | none                   |
+| ThetaSA (C/W)         | 0.0                    |
+| Board Selection       | medium (10"x10")       |
+| # of Board Layers     | 8to11 (8 to 11 Layers) |
+| Board Temperature (C) | 25.0                   |
++-----------------------+------------------------+
+
+
+2.2 Clock Constraints
+---------------------
+
++-------+------------+-----------------+
+| Clock | Domain     | Constraint (ns) |
++-------+------------+-----------------+
+| aclk  | s_axi_aclk |             7.0 |
++-------+------------+-----------------+
+
+
+3. Detailed Reports
+-------------------
+
+3.1 By Hierarchy
+----------------
+
++-----------------------------+-----------+
+| Name                        | Power (W) |
++-----------------------------+-----------+
+| cpsnn_vgg_axil_top          |     1.416 |
+|   u_core                    |     1.415 |
+|     eng_stream.u_eng        |     0.896 |
+|       pair[0].b2s[0].u_seq  |     0.002 |
+|       pair[0].b2s[1].u_seq  |     0.002 |
+|       pair[0].b2s[2].u_seq  |     0.002 |
+|       pair[0].b2s[3].u_seq  |     0.002 |
+|       pair[0].u_pair        |     0.038 |
+|         u_pc0               |     0.014 |
+|         u_pc1               |     0.014 |
+|       pair[10].b2s[0].u_seq |     0.002 |
+|       pair[10].b2s[1].u_seq |     0.002 |
+|       pair[10].b2s[2].u_seq |     0.001 |
+|       pair[10].b2s[3].u_seq |     0.002 |
+|       pair[10].u_pair       |     0.036 |
+|         u_pc0               |     0.013 |
+|         u_pc1               |     0.013 |
+|       pair[11].b2s[0].u_seq |     0.002 |
+|       pair[11].b2s[1].u_seq |     0.002 |
+|       pair[11].b2s[2].u_seq |     0.002 |
+|       pair[11].b2s[3].u_seq |     0.002 |
+|       pair[11].u_pair       |     0.036 |
+|         u_pc0               |     0.013 |
+|         u_pc1               |     0.013 |
+|       pair[12].b2s[0].u_seq |     0.002 |
+|       pair[12].b2s[1].u_seq |     0.002 |
+|       pair[12].b2s[2].u_seq |     0.002 |
+|       pair[12].b2s[3].u_seq |     0.002 |
+|       pair[12].u_pair       |     0.037 |
+|         u_pc0               |     0.013 |
+|         u_pc1               |     0.013 |
+|       pair[13].b2s[0].u_seq |     0.002 |
+|       pair[13].b2s[1].u_seq |     0.002 |
+|       pair[13].b2s[2].u_seq |     0.002 |
+|       pair[13].b2s[3].u_seq |     0.002 |
+|       pair[13].u_pair       |     0.037 |
+|         u_pc0               |     0.013 |
+|         u_pc1               |     0.013 |
+|       pair[14].b2s[0].u_seq |     0.002 |
+|       pair[14].b2s[1].u_seq |     0.002 |
+|       pair[14].b2s[2].u_seq |     0.002 |
+|       pair[14].b2s[3].u_seq |     0.002 |
+|       pair[14].u_pair       |     0.035 |
+|         u_pc0               |     0.012 |
+|         u_pc1               |     0.012 |
+|       pair[15].b2s[0].u_seq |     0.002 |
+|       pair[15].b2s[1].u_seq |     0.002 |
+|       pair[15].b2s[2].u_seq |     0.002 |
+|       pair[15].b2s[3].u_seq |     0.002 |
+|       pair[15].u_pair       |     0.037 |
+|         u_pc0               |     0.013 |
+|         u_pc1               |     0.013 |
+|       pair[1].b2s[0].u_seq  |     0.002 |
+|       pair[1].b2s[1].u_seq  |     0.002 |
+|       pair[1].b2s[2].u_seq  |     0.002 |
+|       pair[1].b2s[3].u_seq  |     0.002 |
+|       pair[1].u_pair        |     0.036 |
+|         u_pc0               |     0.013 |
+|         u_pc1               |     0.012 |
+|       pair[2].b2s[0].u_seq  |     0.002 |
+|       pair[2].b2s[1].u_seq  |     0.002 |
+|       pair[2].b2s[2].u_seq  |     0.002 |
+|       pair[2].b2s[3].u_seq  |     0.001 |
+|       pair[2].u_pair        |     0.036 |
+|         u_pc0               |     0.012 |
+|         u_pc1               |     0.013 |
+|       pair[3].b2s[0].u_seq  |     0.002 |
+|       pair[3].b2s[1].u_seq  |     0.002 |
+|       pair[3].b2s[2].u_seq  |     0.002 |
+|       pair[3].b2s[3].u_seq  |     0.002 |
+|       pair[3].u_pair        |     0.037 |
+|         u_pc0               |     0.013 |
+|         u_pc1               |     0.013 |
+|       pair[4].b2s[0].u_seq  |     0.002 |
+|       pair[4].b2s[1].u_seq  |     0.002 |
+|       pair[4].b2s[2].u_seq  |     0.002 |
+|       pair[4].b2s[3].u_seq  |     0.002 |
+|       pair[4].u_pair        |     0.038 |
+|         u_pc0               |     0.014 |
+|         u_pc1               |     0.013 |
+|       pair[5].b2s[0].u_seq  |     0.002 |
+|       pair[5].b2s[1].u_seq  |     0.002 |
+|       pair[5].b2s[2].u_seq  |     0.002 |
+|       pair[5].b2s[3].u_seq  |     0.002 |
+|       pair[5].u_pair        |     0.036 |
+|         u_pc0               |     0.013 |
+|         u_pc1               |     0.012 |
+|       pair[6].b2s[0].u_seq  |     0.001 |
+|       pair[6].b2s[1].u_seq  |     0.002 |
+|       pair[6].b2s[2].u_seq  |     0.002 |
+|       pair[6].b2s[3].u_seq  |     0.001 |
+|       pair[6].u_pair        |     0.035 |
+|         u_pc0               |     0.013 |
+|         u_pc1               |     0.012 |
+|       pair[7].b2s[0].u_seq  |     0.002 |
+|       pair[7].b2s[1].u_seq  |     0.001 |
+|       pair[7].b2s[2].u_seq  |     0.002 |
+|       pair[7].b2s[3].u_seq  |     0.002 |
+|       pair[7].u_pair        |     0.036 |
+|         u_pc0               |     0.013 |
+|         u_pc1               |     0.013 |
+|       pair[8].b2s[0].u_seq  |     0.002 |
+|       pair[8].b2s[1].u_seq  |     0.002 |
+|       pair[8].b2s[2].u_seq  |     0.002 |
+|       pair[8].b2s[3].u_seq  |     0.002 |
+|       pair[8].u_pair        |     0.037 |
+|         u_pc0               |     0.013 |
+|         u_pc1               |     0.013 |
+|       pair[9].b2s[0].u_seq  |     0.002 |
+|       pair[9].b2s[1].u_seq  |     0.001 |
+|       pair[9].b2s[2].u_seq  |     0.002 |
+|       pair[9].b2s[3].u_seq  |     0.002 |
+|       pair[9].u_pair        |     0.036 |
+|         u_pc0               |     0.012 |
+|         u_pc1               |     0.013 |
+|     u_act                   |     0.175 |
+|     u_fetch                 |     0.016 |
+|     u_gates0                |     0.117 |
+|     u_gates1                |     0.118 |
+|     u_rd0                   |     0.001 |
+|     u_rd1                   |     0.001 |
+|     u_thr0                  |     0.004 |
+|     u_thr1                  |     0.004 |
++-----------------------------+-----------+
+
+

@@ -1,0 +1,115 @@
+{
+ "args": {
+  "model": "A",
+  "hidden": [
+   256
+  ],
+  "epochs": 10,
+  "batch": 128,
+  "lr": 0.002,
+  "lr_theta": null,
+  "theta_init": 0.0,
+  "reg_ternary": 0.0,
+  "positive": false,
+  "fashion": false,
+  "synthetic": false,
+  "subset": null,
+  "device": null,
+  "seed": 0,
+  "data": "./data",
+  "out": "./results"
+ },
+ "n_params": 203530,
+ "epochs": [
+  {
+   "epoch": 0,
+   "train_loss": 0.36898110609054563,
+   "val_loss": 0.20305839080810548,
+   "val_acc": 0.9418,
+   "headroom": 0.0,
+   "time": 3.0644888877868652,
+   "corr": []
+  },
+  {
+   "epoch": 1,
+   "train_loss": 0.16638435803254445,
+   "val_loss": 0.16533512687683105,
+   "val_acc": 0.9482,
+   "headroom": 0.0,
+   "time": 5.394173860549927,
+   "corr": []
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.1184295049538215,
+   "val_loss": 0.11854432954788208,
+   "val_acc": 0.9654,
+   "headroom": 0.0,
+   "time": 7.688322067260742,
+   "corr": []
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.09436727851629258,
+   "val_loss": 0.10647514371871948,
+   "val_acc": 0.9682,
+   "headroom": 0.0,
+   "time": 9.990156888961792,
+   "corr": []
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.07272822726567586,
+   "val_loss": 0.08478333487510681,
+   "val_acc": 0.9746,
+   "headroom": 0.0,
+   "time": 12.279255867004395,
+   "corr": []
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.057107252462704976,
+   "val_loss": 0.08057792587280273,
+   "val_acc": 0.9749,
+   "headroom": 0.0,
+   "time": 14.587568759918213,
+   "corr": []
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.045661781322956084,
+   "val_loss": 0.0748301664352417,
+   "val_acc": 0.9772,
+   "headroom": 0.0,
+   "time": 16.89771795272827,
+   "corr": []
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.03785581817726294,
+   "val_loss": 0.07050484719276429,
+   "val_acc": 0.9789,
+   "headroom": 0.0,
+   "time": 19.2112398147583,
+   "corr": []
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.03253438422282537,
+   "val_loss": 0.06903939571380616,
+   "val_acc": 0.9788,
+   "headroom": 0.0,
+   "time": 21.5269718170166,
+   "corr": []
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.02992041700879733,
+   "val_loss": 0.06834682216644287,
+   "val_acc": 0.9789,
+   "headroom": 0.0,
+   "time": 23.837985038757324,
+   "corr": []
+  }
+ ]
+}

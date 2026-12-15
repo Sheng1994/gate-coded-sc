@@ -1,0 +1,30 @@
+SANITY engine_row_sum_ffs 416
+SUMMARY part xc7z020clg400-1
+SUMMARY top cpsnn_vgg_axil_top
+SUMMARY freq_mhz 142.857143
+SUMMARY tag v9int3_20261123
+SUMMARY lut 15639
+SUMMARY lutram 701
+SUMMARY ff 20709
+SUMMARY dsp 0
+SUMMARY bram36 124
+SUMMARY wns_ns 0.192729
+SUMMARY whs_ns 0.015387
+SUMMARY tns_ns 0.000000
+SUMMARY status write_bitstream Complete!
+CPSNN_BUILD_STATUS=write_bitstream Complete!
+SANITY engine_row_sum_ffs 448
+SUMMARY part xc7z020clg400-1
+SUMMARY top cpsnn_vgg_axil_top
+SUMMARY freq_mhz 142.857143
+SUMMARY tag v9int4_20261123
+SUMMARY lut 20183
+SUMMARY lutram 701
+SUMMARY ff 23010
+SUMMARY dsp 0
+SUMMARY bram36 124
+SUMMARY wns_ns 0.027630
+SUMMARY whs_ns 0.020941
+SUMMARY tns_ns 0.000000
+SUMMARY status write_bitstream Complete!
+CPSNN_BUILD_STATUS=write_bitstream Complete!

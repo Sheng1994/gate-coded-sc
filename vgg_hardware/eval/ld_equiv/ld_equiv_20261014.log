@@ -1,0 +1,2 @@
+ld_equiv: 2002 tiles, 4004 row counts compared, 0 stream-vs-level mismatches, 0 level-vs-closed-form mismatches: PASS
+tb_ld_equiv.v:113: $finish called at 540540000 (1ps)

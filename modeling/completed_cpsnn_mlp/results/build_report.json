@@ -1,0 +1,29 @@
+{
+ "accuracy_bit_level": 0.9746999740600586,
+ "accuracy_float_analytic": 0.9739999771118164,
+ "closed_form_mismatches": 0,
+ "gate_usage": {
+  "XOR": 18987,
+  "XNOR": 18686,
+  "Y": 14205,
+  "TRUE": 14026,
+  "~Y": 13903,
+  "FALSE": 13760,
+  "X&~Y": 11282,
+  "OR": 11199,
+  "NOR": 11181,
+  "~X|Y": 11085,
+  "~X": 11029,
+  "AND": 11029,
+  "X": 10849,
+  "X|~Y": 10780,
+  "~X&Y": 10771,
+  "NAND": 10492
+ },
+ "data_file_bytes": {
+  "golden_bitlevel_L16.npz": 51450453,
+  "mnist_test_raw.npz": 1639238,
+  "synapse_trace_first10_L16.npz": 2539431
+ },
+ "seconds": 29.7
+}

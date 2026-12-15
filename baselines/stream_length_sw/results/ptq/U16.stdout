@@ -1,0 +1,6 @@
+FP32 teacher, input and activations on Ls=[16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16]: 92.61%
+[W1123 13:39:13.214816518 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2415919104 bytes (free: 1833435136, total: 16619667456).
+int4     rtn+affine   test  92.91  test_a  92.76  test_b  93.06  (32.6s)
+int4     gptq+affine  test  92.97  test_a  92.76  test_b  93.18  (51.4s)
+int3     rtn+affine   test  91.81  test_a  91.74  test_b  91.88  (16.3s)
+int3     gptq+affine  test  92.68  test_a  92.42  test_b  92.94  (28.5s)

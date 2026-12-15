@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<RptDoc cmdline="" designname="" designstate="" partname="" speedfile="" title="Power Report" version="1">
+
+  <section class="" title="Summary">
+    <table class="" style="2" title="" useFootnoteNumbers="0">
+      <footnote text="Specify Design Power Budget using, set_operating_conditions -design_power_budget &lt;value in Watts>"/>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="Total On-Chip Power (W)" halign="0" type="string"/>
+        <tablecell class="" contents="0.949" halign="0" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="Design Power Budget (W)" halign="0" type="string"/>
+        <tablecell class="" contents="Unspecified*" halign="0" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="Power Budget Margin (W)" halign="0" type="string"/>
+        <tablecell class="" contents="NA" halign="0" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="Dynamic (W)" halign="0" type="string"/>
+        <tablecell class="" contents="0.824" halign="0" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="Device Static (W)" halign="0" type="string"/>
+        <tablecell class="" contents="0.126" halign="0" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="Effective TJA (C/W)" halign="0" type="string"/>
+        <tablecell class="" contents="11.5" halign="0" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="Max Ambient (C)" halign="0" type="string"/>
+        <tablecell class="" contents="74.1" halign="0" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="Junction Temperature (C)" halign="0" type="string"/>
+        <tablecell class="" contents="35.9" halign="0" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="Confidence Level" halign="0" type="string"/>
+        <tablecell class="" contents="High" halign="0" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="Setting File" halign="0" type="string"/>
+        <tablecell class="" contents="---" halign="0" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="Simulation Activity File" halign="0" type="string"/>
+        <tablecell class="" contents="build/power/power_level_n2_vivado.saif" halign="0" type="string"/>
+      </tablerow>
+      <tablerow class="" suppressoutput="0" wordwrap="0">
+        <tablecell class="" contents="Design Nets Matched" halign="0" type="string"/>
+        <tablecell class="" contents="32%   (13003/40848)" halign="0" type="string"/>
+      </tablerow>
+    </table>
+    <section class="" title="On-Chip Components">
+      <table class="" style="2" title="" useFootnoteNumbers="0">
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tableheader class="" contents="On-Chip" halign="1" width="-1"/>
+          <tableheader class="" contents="Power (W)" halign="1" width="-1"/>
+          <tableheader class="" contents="Used" halign="1" width="-1"/>
+          <tableheader class="" contents="Available" halign="1" width="-1"/>
+          <tableheader class="" contents="Utilization (%)" halign="1" width="-1"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Clocks" halign="0" type="string"/>
+          <tablecell class="" contents="    0.112" halign="0" type="string"/>
+          <tablecell class="" contents="       3" halign="0" type="string"/>
+          <tablecell class="" contents="      ---" halign="0" type="string"/>
+          <tablecell class="" contents="            ---" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Slice Logic" halign="0" type="string"/>
+          <tablecell class="" contents="    0.155" halign="0" type="string"/>
+          <tablecell class="" contents="   35838" halign="0" type="string"/>
+          <tablecell class="" contents="      ---" halign="0" type="string"/>
+          <tablecell class="" contents="            ---" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="  LUT as Logic" halign="0" type="string"/>
+          <tablecell class="" contents="    0.139" halign="0" type="string"/>
+          <tablecell class="" contents="   12749" halign="0" type="string"/>
+          <tablecell class="" contents="    53200" halign="0" type="string"/>
+          <tablecell class="" contents="          23.96" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="  Register" halign="0" type="string"/>
+          <tablecell class="" contents="    0.011" halign="0" type="string"/>
+          <tablecell class="" contents="   17947" halign="0" type="string"/>
+          <tablecell class="" contents="   106400" halign="0" type="string"/>
+          <tablecell class="" contents="          16.87" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="  CARRY4" halign="0" type="string"/>
+          <tablecell class="" contents="    0.005" halign="0" type="string"/>
+          <tablecell class="" contents="    1029" halign="0" type="string"/>
+          <tablecell class="" contents="    13300" halign="0" type="string"/>
+          <tablecell class="" contents="           7.74" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="  LUT as Distributed RAM" halign="0" type="string"/>
+          <tablecell class="" contents="   &lt;0.001" halign="0" type="string"/>
+          <tablecell class="" contents="     500" halign="0" type="string"/>
+          <tablecell class="" contents="    17400" halign="0" type="string"/>
+          <tablecell class="" contents="           2.87" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="  LUT as Shift Register" halign="0" type="string"/>
+          <tablecell class="" contents="   &lt;0.001" halign="0" type="string"/>
+          <tablecell class="" contents="      17" halign="0" type="string"/>
+          <tablecell class="" contents="    17400" halign="0" type="string"/>
+          <tablecell class="" contents="           0.10" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="  F7/F8 Muxes" halign="0" type="string"/>
+          <tablecell class="" contents="   &lt;0.001" halign="0" type="string"/>
+          <tablecell class="" contents="     503" halign="0" type="string"/>
+          <tablecell class="" contents="    53200" halign="0" type="string"/>
+          <tablecell class="" contents="           0.95" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="  Others" halign="0" type="string"/>
+          <tablecell class="" contents="    0.000" halign="0" type="string"/>
+          <tablecell class="" contents="      87" halign="0" type="string"/>
+          <tablecell class="" contents="      ---" halign="0" type="string"/>
+          <tablecell class="" contents="            ---" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Signals" halign="0" type="string"/>
+          <tablecell class="" contents="    0.197" halign="0" type="string"/>
+          <tablecell class="" contents="   28765" halign="0" type="string"/>
+          <tablecell class="" contents="      ---" halign="0" type="string"/>
+          <tablecell class="" contents="            ---" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Block RAM" halign="0" type="string"/>
+          <tablecell class="" contents="    0.360" halign="0" type="string"/>
+          <tablecell class="" contents="     124" halign="0" type="string"/>
+          <tablecell class="" contents="      140" halign="0" type="string"/>
+          <tablecell class="" contents="          88.57" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Static Power" halign="0" type="string"/>
+          <tablecell class="" contents="    0.126" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Total" halign="0" type="string"/>
+          <tablecell class="" contents="    0.949" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+        </tablerow>
+      </table>
+    </section>
+    <section class="" title="Power Supply Summary">
+      <table class="" style="2" title="" useFootnoteNumbers="0">
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tableheader class="" contents="Source" halign="1" width="-1"/>
+          <tableheader class="" contents="Voltage (V)" halign="1" width="-1"/>
+          <tableheader class="" contents="Total (A)" halign="1" width="-1"/>
+          <tableheader class="" contents="Dynamic (A)" halign="1" width="-1"/>
+          <tableheader class="" contents="Static (A)" halign="1" width="-1"/>
+          <tableheader class="" contents="Powerup (A)" halign="1" width="-1"/>
+          <tableheader class="" contents="Budget (A)" halign="1" width="-1"/>
+          <tableheader class="" contents="Margin (A)" halign="1" width="-1"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vccint" halign="0" type="string"/>
+          <tablecell class="" contents="1.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.808059" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.794300" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.013759" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vccaux" halign="0" type="string"/>
+          <tablecell class="" contents="1.800000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.012615" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.012615" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vcco33" halign="0" type="string"/>
+          <tablecell class="" contents="3.300000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vcco25" halign="0" type="string"/>
+          <tablecell class="" contents="2.500000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vcco18" halign="0" type="string"/>
+          <tablecell class="" contents="1.800000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vcco15" halign="0" type="string"/>
+          <tablecell class="" contents="1.500000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vcco135" halign="0" type="string"/>
+          <tablecell class="" contents="1.350000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vcco12" halign="0" type="string"/>
+          <tablecell class="" contents="1.200000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vccaux_io" halign="0" type="string"/>
+          <tablecell class="" contents="1.800000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vccbram" halign="0" type="string"/>
+          <tablecell class="" contents="1.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.035783" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.029284" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.006499" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="MGTAVcc" halign="0" type="string"/>
+          <tablecell class="" contents="1.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="MGTAVtt" halign="0" type="string"/>
+          <tablecell class="" contents="1.200000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="MGTVccaux" halign="0" type="string"/>
+          <tablecell class="" contents="1.800000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vccpint" halign="0" type="string"/>
+          <tablecell class="" contents="1.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.022613" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.022613" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vccpaux" halign="0" type="string"/>
+          <tablecell class="" contents="1.800000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.010330" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.010330" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vccpll" halign="0" type="string"/>
+          <tablecell class="" contents="1.800000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.003000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.003000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vcco_ddr" halign="0" type="string"/>
+          <tablecell class="" contents="1.500000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vcco_mio0" halign="0" type="string"/>
+          <tablecell class="" contents="1.800000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vcco_mio1" halign="0" type="string"/>
+          <tablecell class="" contents="1.800000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Vccadc" halign="0" type="string"/>
+          <tablecell class="" contents="1.800000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.020000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.000000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="0.020000" decimalplaces="3" halign="0" type="double"/>
+          <tablecell class="" contents="      NA" halign="0" type="string"/>
+          <tablecell class="" contents="Unspecified" halign="0" type="string"/>
+          <tablecell class="" contents="NA" halign="0" type="string"/>
+        </tablerow>
+      </table>
+    </section>
+    <section class="" title="Confidence Level">
+      <table class="" style="2" title="" useFootnoteNumbers="0">
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tableheader class="" contents="User Input Data" halign="1" width="-1"/>
+          <tableheader class="" contents="Confidence" halign="1" width="-1"/>
+          <tableheader class="" contents="Details" halign="1" width="-1"/>
+          <tableheader class="" contents="Action" halign="1" width="-1"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Design implementation state" halign="0" type="string"/>
+          <tablecell class="" contents="High" halign="0" type="string"/>
+          <tablecell class="" contents="Design is routed" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Clock nodes activity" halign="0" type="string"/>
+          <tablecell class="" contents="High" halign="0" type="string"/>
+          <tablecell class="" contents="User specified more than 95% of clocks" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="I/O nodes activity" halign="0" type="string"/>
+          <tablecell class="" contents="High" halign="0" type="string"/>
+          <tablecell class="" contents="User specified more than 95% of inputs" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Internal nodes activity" halign="0" type="string"/>
+          <tablecell class="" contents="High" halign="0" type="string"/>
+          <tablecell class="" contents="User specified more than 25% of internal nodes" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Device models" halign="0" type="string"/>
+          <tablecell class="" contents="High" halign="0" type="string"/>
+          <tablecell class="" contents="Device models are Production" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Overall confidence level" halign="0" type="string"/>
+          <tablecell class="" contents="High" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+          <tablecell class="" contents="" halign="0" type="string"/>
+        </tablerow>
+      </table>
+    </section>
+  </section>
+
+  <section class="" title="Settings">
+    <section class="" title="Environment">
+      <table class="" style="2" title="" useFootnoteNumbers="0">
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Ambient Temp (C)" halign="0" type="string"/>
+          <tablecell class="" contents="25.0" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="ThetaJA (C/W)" halign="0" type="string"/>
+          <tablecell class="" contents="11.5" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Airflow (LFM)" halign="0" type="string"/>
+          <tablecell class="" contents="250" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Heat Sink" halign="0" type="string"/>
+          <tablecell class="" contents="none" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="ThetaSA (C/W)" halign="0" type="string"/>
+          <tablecell class="" contents="0.0" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Board Selection" halign="0" type="string"/>
+          <tablecell class="" contents="medium (10&quot;x10&quot;)" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="# of Board Layers" halign="0" type="string"/>
+          <tablecell class="" contents="8to11 (8 to 11 Layers)" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="Board Temperature (C)" halign="0" type="string"/>
+          <tablecell class="" contents="25.0" halign="0" type="string"/>
+        </tablerow>
+      </table>
+    </section>
+    <section class="" title="Clock Constraints">
+      <table class="" style="2" title="" useFootnoteNumbers="0">
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tableheader class="" contents="Clock" halign="1" width="-1"/>
+          <tableheader class="" contents="Domain" halign="1" width="-1"/>
+          <tableheader class="" contents="Constraint (ns)" halign="1" width="-1"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="aclk" halign="0" type="string"/>
+          <tablecell class="" contents="s_axi_aclk" halign="0" type="string"/>
+          <tablecell class="" contents="            7.0" halign="0" type="string"/>
+        </tablerow>
+      </table>
+    </section>
+  </section>
+
+  <section class="" title="Detailed Reports">
+    <section class="" title="By Hierarchy">
+      <table class="" style="2" title="" useFootnoteNumbers="0">
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tableheader class="" contents="Name" halign="1" width="-1"/>
+          <tableheader class="" contents="Power (W)" halign="1" width="-1"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="cpsnn_vgg_axil_top" halign="0" type="string"/>
+          <tablecell class="" contents="    0.824" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="  u_core" halign="0" type="string"/>
+          <tablecell class="" contents="    0.822" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="    eng_ld.u_eng" halign="0" type="string"/>
+          <tablecell class="" contents="    0.338" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="    u_act" halign="0" type="string"/>
+          <tablecell class="" contents="    0.175" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="    u_fetch" halign="0" type="string"/>
+          <tablecell class="" contents="    0.012" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="    u_gates0" halign="0" type="string"/>
+          <tablecell class="" contents="    0.120" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="    u_gates1" halign="0" type="string"/>
+          <tablecell class="" contents="    0.119" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="    u_rd0" halign="0" type="string"/>
+          <tablecell class="" contents="    0.001" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="    u_rd1" halign="0" type="string"/>
+          <tablecell class="" contents="    0.002" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="    u_thr0" halign="0" type="string"/>
+          <tablecell class="" contents="    0.004" halign="0" type="string"/>
+        </tablerow>
+        <tablerow class="" suppressoutput="0" wordwrap="0">
+          <tablecell class="" contents="    u_thr1" halign="0" type="string"/>
+          <tablecell class="" contents="    0.004" halign="0" type="string"/>
+        </tablerow>
+      </table>
+    </section>
+  </section>
+
+</RptDoc>

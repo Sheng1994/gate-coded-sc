@@ -1,0 +1,11 @@
+skip conv U16
+skip conv I16_8
+skip conv U8
+skip conv I16_4
+skip conv U32
+skip conv I16_2
+conv I16_12: exact 91.38%  exact_test_a 91.28%  exact_test_b 91.48%
+conv U20: exact 91.61%  exact_test_a 91.32%  exact_test_b 91.90%
+conv U24: exact 91.59%  exact_test_a 91.18%  exact_test_b 92.00%
+conv U28: exact 91.69%  exact_test_a 91.58%  exact_test_b 91.80%
+LANE conv DONE

@@ -1,0 +1,73 @@
+model D  params=407306  device=mps
+ep00 train=0.2267 val=0.1373 acc=0.9584 headroom=0.396 L0|c|=0.03(-1:0.00,0:0.99,+1:0.00) L1|c|=0.04(-1:0.00,0:0.93,+1:0.00) [36s]
+ep01 train=0.0956 val=0.1043 acc=0.9682 headroom=0.370 L0|c|=0.04(-1:0.00,0:0.95,+1:0.00) L1|c|=0.07(-1:0.00,0:0.75,+1:0.00) [71s]
+ep02 train=0.0505 val=0.0812 acc=0.9747 headroom=0.358 L0|c|=0.05(-1:0.00,0:0.90,+1:0.00) L1|c|=0.09(-1:0.00,0:0.63,+1:0.00) [106s]
+ep03 train=0.0266 val=0.0755 acc=0.9763 headroom=0.348 L0|c|=0.05(-1:0.00,0:0.87,+1:0.00) L1|c|=0.10(-1:0.00,0:0.56,+1:0.00) [141s]
+ep04 train=0.0135 val=0.0727 acc=0.9777 headroom=0.342 L0|c|=0.05(-1:0.00,0:0.86,+1:0.00) L1|c|=0.11(-1:0.00,0:0.52,+1:0.00) [176s]
+ep05 train=0.0072 val=0.0744 acc=0.9773 headroom=0.337 L0|c|=0.05(-1:0.00,0:0.85,+1:0.00) L1|c|=0.12(-1:0.00,0:0.50,+1:0.00) [211s]
+ep06 train=0.0041 val=0.0683 acc=0.9796 headroom=0.333 L0|c|=0.05(-1:0.00,0:0.85,+1:0.00) L1|c|=0.12(-1:0.00,0:0.49,+1:0.00) [245s]
+ep07 train=0.0032 val=0.0692 acc=0.9787 headroom=0.332 L0|c|=0.05(-1:0.00,0:0.85,+1:0.00) L1|c|=0.12(-1:0.00,0:0.49,+1:0.00) [280s]
+ep08 train=0.0027 val=0.0696 acc=0.9790 headroom=0.331 L0|c|=0.05(-1:0.00,0:0.85,+1:0.00) L1|c|=0.12(-1:0.00,0:0.48,+1:0.00) [315s]
+ep09 train=0.0027 val=0.0693 acc=0.9793 headroom=0.331 L0|c|=0.05(-1:0.00,0:0.85,+1:0.00) L1|c|=0.12(-1:0.00,0:0.48,+1:0.00) [350s]
+saved ./results/mnist_D_h256_s1.json
+model B  params=204042  device=mps
+ep00 train=0.2895 val=0.2062 acc=0.9366 headroom=0.398  [29s]
+ep01 train=0.1540 val=0.1387 acc=0.9592 headroom=0.357  [58s]
+ep02 train=0.1020 val=0.1132 acc=0.9669 headroom=0.328  [87s]
+ep03 train=0.0710 val=0.0948 acc=0.9719 headroom=0.308  [116s]
+ep04 train=0.0488 val=0.0869 acc=0.9741 headroom=0.294  [145s]
+ep05 train=0.0340 val=0.0826 acc=0.9766 headroom=0.284  [174s]
+ep06 train=0.0251 val=0.0759 acc=0.9777 headroom=0.279  [203s]
+ep07 train=0.0192 val=0.0743 acc=0.9786 headroom=0.275  [232s]
+ep08 train=0.0163 val=0.0734 acc=0.9782 headroom=0.273  [261s]
+ep09 train=0.0151 val=0.0738 acc=0.9784 headroom=0.273  [290s]
+saved ./results/mnist_B_h256_s0_cf0.1.json
+model B  params=204042  device=mps
+ep00 train=0.3392 val=0.2092 acc=0.9369 headroom=0.408  [29s]
+ep01 train=0.1753 val=0.1604 acc=0.9527 headroom=0.378  [58s]
+ep02 train=0.1226 val=0.1269 acc=0.9603 headroom=0.351  [87s]
+ep03 train=0.0900 val=0.1086 acc=0.9684 headroom=0.330  [117s]
+ep04 train=0.0662 val=0.1006 acc=0.9698 headroom=0.315  [146s]
+ep05 train=0.0496 val=0.0947 acc=0.9721 headroom=0.305  [175s]
+ep06 train=0.0394 val=0.0891 acc=0.9735 headroom=0.298  [204s]
+ep07 train=0.0323 val=0.0882 acc=0.9744 headroom=0.294  [233s]
+ep08 train=0.0285 val=0.0869 acc=0.9743 headroom=0.292  [262s]
+ep09 train=0.0271 val=0.0869 acc=0.9752 headroom=0.292  [291s]
+saved ./results/mnist_B_h256_s0_cf0.2.json
+model B  params=204042  device=mps
+ep00 train=0.4237 val=0.2338 acc=0.9306 headroom=0.422  [29s]
+ep01 train=0.2033 val=0.1844 acc=0.9454 headroom=0.404  [58s]
+ep02 train=0.1505 val=0.1521 acc=0.9551 headroom=0.386  [87s]
+ep03 train=0.1178 val=0.1347 acc=0.9601 headroom=0.369  [116s]
+ep04 train=0.0924 val=0.1250 acc=0.9630 headroom=0.356  [145s]
+ep05 train=0.0742 val=0.1179 acc=0.9651 headroom=0.346  [174s]
+ep06 train=0.0628 val=0.1129 acc=0.9659 headroom=0.339  [203s]
+ep07 train=0.0544 val=0.1119 acc=0.9669 headroom=0.335  [232s]
+ep08 train=0.0503 val=0.1105 acc=0.9667 headroom=0.333  [261s]
+ep09 train=0.0484 val=0.1102 acc=0.9661 headroom=0.332  [290s]
+saved ./results/mnist_B_h256_s0_cf0.35.json
+model B  params=204042  device=mps
+ep00 train=0.5904 val=0.2842 acc=0.9171 headroom=0.438  [29s]
+ep01 train=0.2485 val=0.2221 acc=0.9341 headroom=0.436  [58s]
+ep02 train=0.1886 val=0.1911 acc=0.9418 headroom=0.432  [87s]
+ep03 train=0.1542 val=0.1744 acc=0.9478 headroom=0.425  [116s]
+ep04 train=0.1276 val=0.1644 acc=0.9514 headroom=0.418  [145s]
+ep05 train=0.1095 val=0.1586 acc=0.9546 headroom=0.412  [174s]
+ep06 train=0.0965 val=0.1528 acc=0.9561 headroom=0.408  [203s]
+ep07 train=0.0882 val=0.1516 acc=0.9565 headroom=0.405  [231s]
+ep08 train=0.0834 val=0.1497 acc=0.9561 headroom=0.404  [260s]
+ep09 train=0.0812 val=0.1497 acc=0.9568 headroom=0.403  [289s]
+saved ./results/mnist_B_h256_s0_cf0.6.json
+model B  params=204042  device=mps
+ep00 train=0.7773 val=0.3387 acc=0.9018 headroom=0.453  [29s]
+ep01 train=0.2915 val=0.2517 acc=0.9273 headroom=0.460  [58s]
+ep02 train=0.2190 val=0.2165 acc=0.9370 headroom=0.462  [86s]
+ep03 train=0.1798 val=0.1972 acc=0.9434 headroom=0.461  [115s]
+ep04 train=0.1504 val=0.1877 acc=0.9463 headroom=0.459  [144s]
+ep05 train=0.1308 val=0.1811 acc=0.9490 headroom=0.456  [172s]
+ep06 train=0.1171 val=0.1763 acc=0.9489 headroom=0.453  [201s]
+ep07 train=0.1087 val=0.1762 acc=0.9489 headroom=0.452  [230s]
+ep08 train=0.1041 val=0.1744 acc=0.9491 headroom=0.451  [259s]
+ep09 train=0.1011 val=0.1734 acc=0.9502 headroom=0.450  [287s]
+saved ./results/mnist_B_h256_s0_cf0.85.json
+PARETO_TRAIN_DONE

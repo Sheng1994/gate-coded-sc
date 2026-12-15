@@ -1,0 +1,30 @@
+Mode A (analytical) acc on 500: 0.9500
+L=   16  acc=0.8180  logit_mse=1474.7174  argmax-agreement=0.8260
+L=   32  acc=0.9060  logit_mse=694.7482  argmax-agreement=0.9240
+L=   64  acc=0.9400  logit_mse=382.1172  argmax-agreement=0.9500
+L=  128  acc=0.9360  logit_mse=228.9572  argmax-agreement=0.9700
+L=  256  acc=0.9420  logit_mse=96.0502  argmax-agreement=0.9740
+L=  512  acc=0.9520  logit_mse=45.7977  argmax-agreement=0.9780
+L= 1024  acc=0.9520  logit_mse=24.7510  argmax-agreement=0.9920
+Mode A (analytical) acc on 500: 0.9780
+L=   16  acc=0.3980  logit_mse=37.3675  argmax-agreement=0.4040
+L=   32  acc=0.6260  logit_mse=23.5712  argmax-agreement=0.6240
+L=   64  acc=0.8380  logit_mse=13.8103  argmax-agreement=0.8360
+L=  128  acc=0.9480  logit_mse=7.6706  argmax-agreement=0.9480
+L=  256  acc=0.9620  logit_mse=4.1715  argmax-agreement=0.9760
+L=  512  acc=0.9720  logit_mse=2.1230  argmax-agreement=0.9860
+L= 1024  acc=0.9800  logit_mse=1.0949  argmax-agreement=0.9940
+Traceback (most recent call last):
+  File "/Users/sheng/Downloads/vgg/cpsnn/experiments/stream_length.py", line 28, in <module>
+    model.load_state_dict(torch.load(args.ckpt, map_location="cpu")); model.eval()
+                          ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sheng/Downloads/vgg/cpsnn/.venv/lib/python3.14/site-packages/torch/serialization.py", line 1565, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Users/sheng/Downloads/vgg/cpsnn/.venv/lib/python3.14/site-packages/torch/serialization.py", line 795, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "/Users/sheng/Downloads/vgg/cpsnn/.venv/lib/python3.14/site-packages/torch/serialization.py", line 776, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/mnist_D_h256_s0_pos_ti0.1.pt'
+STAGE6B_DONE

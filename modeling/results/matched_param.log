@@ -1,0 +1,12 @@
+model B  params=408074  device=mps
+ep00 train=0.3266 val=0.2103 acc=0.9398 headroom=0.422  [60s]
+ep01 train=0.1683 val=0.1480 acc=0.9562 headroom=0.400  [120s]
+ep02 train=0.1169 val=0.1289 acc=0.9609 headroom=0.376  [180s]
+ep03 train=0.0802 val=0.1061 acc=0.9676 headroom=0.358  [239s]
+ep04 train=0.0558 val=0.0948 acc=0.9721 headroom=0.344  [299s]
+ep05 train=0.0385 val=0.0872 acc=0.9739 headroom=0.335  [359s]
+ep06 train=0.0284 val=0.0828 acc=0.9753 headroom=0.329  [419s]
+ep07 train=0.0218 val=0.0820 acc=0.9755 headroom=0.325  [479s]
+ep08 train=0.0187 val=0.0806 acc=0.9768 headroom=0.323  [539s]
+ep09 train=0.0173 val=0.0803 acc=0.9767 headroom=0.323  [599s]
+saved ./results/mnist_B_h512_s0_cf0.2.json

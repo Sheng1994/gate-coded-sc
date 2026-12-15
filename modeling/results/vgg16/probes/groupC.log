@@ -1,0 +1,41 @@
+hard=0.4038 hard_bn=0.4038 hard_bn_q=0.3818 deploy=0.3818 hard_bnq_q=0.3922 deploy_bnq=0.3922
+saved results/vgg16/probes/eval_pB0_cos_ste_best_val.json
+hard=0.4140 hard_bn=0.4140 hard_bn_q=0.3926 deploy=0.3928 hard_bnq_q=0.4110 deploy_bnq=0.4110
+saved results/vgg16/probes/eval_pB1_cutout_best_val.json
+hard=0.4694 hard_bn=0.4694 hard_bn_q=0.4586 deploy=0.4586 hard_bnq_q=0.4616 deploy_bnq=0.4616
+saved results/vgg16/probes/eval_pB2_ls_best_val.json
+hard=0.4628 hard_bn=0.4628 hard_bn_q=0.4480 deploy=0.4478 hard_bnq_q=0.4622 deploy_bnq=0.4622
+saved results/vgg16/probes/eval_pB3_kd_best_val.json
+=== pC0_gumbel  --gumbel 1.0  15:42:26
+pC0_gumbel  gate configurations=14715584  device=mps  batches/epoch=62  train images=8000  val=5000
+ep00 train=2.1912 lr=5.00e-03 soft=0.2432 tau=1.000 hard=0.1026 hard_bn=0.1434 q=0.1406 maxp=0.46 [78s]
+ep01 train=1.8960 lr=5.00e-03 soft=0.2806 tau=0.368 hard=0.0992 hard_bn=0.2226 q=0.2202 maxp=0.77 [157s]
+ep02 train=2.4707 lr=5.00e-03 soft=0.1608 tau=0.136 hard=0.1404 hard_bn=0.2068 q=0.2060 maxp=0.92 [243s]
+ep03 train=2.3901 lr=5.00e-03 soft=0.1076 tau=0.050 hard=0.0960 hard_bn=0.1806 q=0.1688 maxp=0.97 [331s]
+ep04 train=1.8090 lr=5.00e-03 soft=0.3110 STE tau=0.050 hard=0.3110 hard_bn=0.3532 q=0.3432 maxp=1.00 [415s]
+best epoch 4: val hard_bn_q 0.3432  integer closed form (deploy) 0.3434   saved results/vgg16/probes/pC0_gumbel_best.pt (BN re-estimated; build with --bn_batches 0)
+=== pC1_ent  --ent_reg 0.1  15:49:46
+pC1_ent  gate configurations=14715584  device=mps  batches/epoch=62  train images=8000  val=5000
+ep00 train=2.1912 lr=5.00e-03 soft=0.2432 tau=1.000 hard=0.1026 hard_bn=0.1434 q=0.1406 maxp=0.46 [79s]
+ep01 train=1.8960 lr=5.00e-03 soft=0.2806 tau=0.368 hard=0.0992 hard_bn=0.2226 q=0.2202 maxp=0.77 [158s]
+ep02 train=nan lr=5.00e-03 soft=0.1050 tau=0.136 hard=0.1050 hard_bn=0.1050 q=0.1050 maxp=nan [245s]
+ep03 train=nan lr=5.00e-03 soft=0.1050 tau=0.050 hard=0.1050 hard_bn=0.1050 q=0.1050 maxp=nan [331s]
+ep04 train=nan lr=5.00e-03 soft=0.1050 STE tau=0.050 hard=0.1050 hard_bn=0.1050 q=0.1050 maxp=nan [423s]
+best epoch 1: val hard_bn_q 0.2202  integer closed form (deploy) 0.2200   saved results/vgg16/probes/pC1_ent_best.pt (BN re-estimated; build with --bn_batches 0)
+=== pC2_ema  --ema 0.98 --ema_start 3  15:57:13
+pC2_ema  gate configurations=14715584  device=mps  batches/epoch=62  train images=8000  val=5000
+ep00 train=2.1912 lr=5.00e-03 soft=0.2432 tau=1.000 hard=0.1026 hard_bn=0.1434 q=0.1406 maxp=0.46 [98s]
+ep01 train=1.8960 lr=5.00e-03 soft=0.2806 tau=0.368 hard=0.0992 hard_bn=0.2226 q=0.2202 maxp=0.77 [175s]
+ep02 train=1.7535 lr=5.00e-03 soft=0.3464 tau=0.136 hard=0.1302 hard_bn=0.2926 q=0.3090 maxp=0.92 [261s]
+ep03 train=1.6611 lr=5.00e-03 soft=0.3904 tau=0.050 hard=0.3298 hard_bn=0.3916 q=0.3776 maxp=0.98 [361s]
+ep04 train=1.5313 lr=5.00e-03 soft=0.4206 STE tau=0.050 hard=0.4206 hard_bn=0.4438 q=0.4294 maxp=1.00 [469s]
+best epoch 4: val hard_bn_q 0.4294  integer closed form (deploy) 0.4294   saved results/vgg16/probes/pC2_ema_best.pt (BN re-estimated; build with --bn_batches 0)
+=== pC3_autoaug  --aug autoaug  16:05:39
+pC3_autoaug  gate configurations=14715584  device=mps  batches/epoch=62  train images=8000  val=5000
+ep00 train=2.2961 lr=5.00e-03 soft=0.1816 tau=1.000 hard=0.1066 hard_bn=0.1066 q=0.1066 maxp=0.46 [101s]
+ep01 train=2.1284 lr=5.00e-03 soft=0.2054 tau=0.368 hard=0.0998 hard_bn=0.1600 q=0.1570 maxp=0.77 [201s]
+ep02 train=2.0644 lr=5.00e-03 soft=0.2044 tau=0.136 hard=0.1452 hard_bn=0.2068 q=0.2082 maxp=0.92 [301s]
+ep03 train=1.9679 lr=5.00e-03 soft=0.3042 tau=0.050 hard=0.2540 hard_bn=0.3500 q=0.3384 maxp=0.98 [401s]
+ep04 train=1.8777 lr=5.00e-03 soft=0.3384 STE tau=0.050 hard=0.3384 hard_bn=0.3788 q=0.3662 maxp=1.00 [510s]
+best epoch 4: val hard_bn_q 0.3662  integer closed form (deploy) 0.3662   saved results/vgg16/probes/pC3_autoaug_best.pt (BN re-estimated; build with --bn_batches 0)
+=== group C done 16:14:42

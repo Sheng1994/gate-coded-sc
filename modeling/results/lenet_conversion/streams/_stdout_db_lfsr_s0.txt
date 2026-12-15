@@ -1,0 +1,83 @@
+layer_recon_n1024_db_lfsr_s0: method=layer_recon calibration images=1024 (labels not used)  soft device=mps
+streams db_lfsr, seed 0: per layer n11(m), m = 0..16 (deployed: min(m, 8)); cm(m) = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  C1: r = 7, n11 = [0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 2.0, 2.0, 3.0, 3.0, 4.0, 5.0, 5.0, 5.0, 5.0, 6.0, 7.0]
+  C3: r = 8, n11 = [0.0, 1.0, 1.0, 2.0, 3.0, 3.0, 4.0, 5.0, 5.0, 5.0, 6.0, 7.0, 8.0, 8.0, 8.0, 8.0, 8.0]
+  C5: r = 7, n11 = [0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 2.0, 3.0, 4.0, 5.0, 5.0, 5.0, 6.0, 6.0, 7.0, 7.0]
+  F6: r = 7, n11 = [0.0, 0.0, 0.0, 1.0, 1.0, 1.0, 1.0, 2.0, 2.0, 3.0, 3.0, 4.0, 5.0, 5.0, 6.0, 7.0, 7.0]
+  OUT: r = 8, n11 = [0.0, 0.0, 0.0, 0.0, 1.0, 2.0, 2.0, 3.0, 3.0, 4.0, 5.0, 5.0, 6.0, 7.0, 7.0, 7.0, 8.0]
+FP32 99.13%   FP32 with 17-level input/activations 99.00%
+activation statistics of the teacher (levels at a = 1, calibration images):
+input     min=-1.000 max=+1.000 mean=-0.739 std=0.616 L0= 81.4% L16=  7.5% sat= 88.9% H=1.30b
+          hist% [81.4  1.1  0.8  0.7  0.7  0.6  0.6  0.6  0.7  0.6  0.6  0.7  0.7  0.7  0.9  1.1  7.5]
+C1_out    min=-0.999 max=+1.000 mean=+0.001 std=0.459 L0=  2.4% L16=  6.0% sat=  8.4% H=3.54b
+          hist% [ 2.4  2.4  1.9  1.6  1.7 11.0 11.5 21.8 12.3  2.5 12.4  2.2  2.3  2.5  2.4  3.1  6.0]
+C3_out    min=-0.998 max=+1.000 mean=+0.352 std=0.555 L0=  0.5% L16= 14.5% sat= 15.0% H=3.81b
+          hist% [ 0.5  1.9  2.7  3.2  3.9  4.3  4.8  4.7  4.6  4.9  5.4  5.9  6.5  8.1 10.0 14.2 14.5]
+C5_out    min=-1.000 max=+1.000 mean=+0.005 std=0.698 L0=  8.0% L16=  7.6% sat= 15.6% H=3.98b
+          hist% [ 8.0 10.6  7.3  5.7  4.8  4.1  3.7  3.5  3.5  3.7  3.8  4.2  4.9  5.9  7.4 11.1  7.6]
+F6_out    min=-1.000 max=+1.000 mean=-0.000 std=0.792 L0= 14.3% L16= 13.9% sat= 28.2% H=3.65b
+          hist% [14.3 14.4  6.7  4.1  3.1  2.4  2.0  1.9  1.8  1.9  2.1  2.5  3.1  4.2  7.0 14.4 13.9]
+
+[C1] fan-in 25, 6 outputs, 802816 calibration positions, input scale a=1
+    scale iter 1: mse=0.00567 nmse_z=0.0224 cos=0.9887 nmse_h=0.0347 s=[0.2088, 0.2685]
+    scale iter 2: mse=0.00614 nmse_z=0.0254 cos=0.9872 nmse_h=0.0391 s=[0.2088, 0.2685]
+    scale iter 3: mse=0.00640 nmse_z=0.0267 cos=0.9866 nmse_h=0.0436 s=[0.2088, 0.2685]
+    recon iter 1: 12 gate changes in 5 sweeps  mse=0.00324 nmse_z=0.0134 cos=0.9933 nmse_h=0.0179 s=[0.2102, 0.2677]
+    recon iter 2: 2 gate changes in 2 sweeps  mse=0.00313 nmse_z=0.0127 cos=0.9937 nmse_h=0.0169 s=[0.2138, 0.2677]
+    recon iter 3: 0 gate changes in 1 sweeps  mse=0.00313 nmse_z=0.0127 cos=0.9937 nmse_h=0.0169 s=[0.2138, 0.2677]
+  final: mse=0.00313 nmse_z=0.0127 cos=0.9937 nmse_h=0.0169 s=[0.2138, 0.2677]
+
+[C3] fan-in 150, 16 outputs, 102400 calibration positions, input scale a=1
+    scale iter 1: mse=0.01733 nmse_z=0.0541 cos=0.9726 nmse_h=0.0684 s=[0.0949, 0.1231]
+    scale iter 2: mse=0.01753 nmse_z=0.0555 cos=0.9719 nmse_h=0.0699 s=[0.0955, 0.1309]
+    scale iter 3: mse=0.01788 nmse_z=0.0560 cos=0.9716 nmse_h=0.0706 s=[0.0968, 0.1408]
+    recon iter 1: 154 gate changes in 17 sweeps  mse=0.01112 nmse_z=0.0342 cos=0.9827 nmse_h=0.0415 s=[0.0960, 0.1226]
+    recon iter 2: 12 gate changes in 6 sweeps  mse=0.01092 nmse_z=0.0337 cos=0.9830 nmse_h=0.0408 s=[0.0960, 0.1227]
+    recon iter 3: 1 gate changes in 2 sweeps  mse=0.01092 nmse_z=0.0336 cos=0.9830 nmse_h=0.0408 s=[0.0960, 0.1227]
+  final: mse=0.01092 nmse_z=0.0336 cos=0.9830 nmse_h=0.0408 s=[0.0960, 0.1227]
+
+[C5] fan-in 400, 120 outputs, 1024 calibration positions, input scale a=1
+    scale iter 1: mse=0.03566 nmse_z=0.0544 cos=0.9724 nmse_h=0.0598 s=[0.0764, 0.1079]
+    scale iter 2: mse=0.03666 nmse_z=0.0557 cos=0.9718 nmse_h=0.0616 s=[0.0764, 0.1200]
+    scale iter 3: mse=0.03646 nmse_z=0.0552 cos=0.9720 nmse_h=0.0610 s=[0.0764, 0.1322]
+    recon iter 1: 10274 gate changes in 50 sweeps  mse=0.01776 nmse_z=0.0269 cos=0.9865 nmse_h=0.0292 s=[0.0771, 0.1067]
+    recon iter 2: 504 gate changes in 26 sweeps  mse=0.01760 nmse_z=0.0266 cos=0.9866 nmse_h=0.0289 s=[0.0775, 0.1064]
+    recon iter 3: 127 gate changes in 23 sweeps  mse=0.01756 nmse_z=0.0266 cos=0.9866 nmse_h=0.0288 s=[0.0775, 0.1064]
+  final: mse=0.01756 nmse_z=0.0266 cos=0.9866 nmse_h=0.0288 s=[0.0775, 0.1064]
+
+[F6] fan-in 120, 84 outputs, 1024 calibration positions, input scale a=1
+    scale iter 1: mse=0.03301 nmse_z=0.0540 cos=0.9726 nmse_h=0.0464 s=[0.0903, 0.1318]
+    scale iter 2: mse=0.03323 nmse_z=0.0542 cos=0.9725 nmse_h=0.0468 s=[0.0900, 0.1373]
+    scale iter 3: mse=0.03351 nmse_z=0.0545 cos=0.9724 nmse_h=0.0470 s=[0.0900, 0.1408]
+    recon iter 1: 2234 gate changes in 28 sweeps  mse=0.02119 nmse_z=0.0343 cos=0.9827 nmse_h=0.0288 s=[0.0902, 0.1318]
+    recon iter 2: 162 gate changes in 8 sweeps  mse=0.02112 nmse_z=0.0342 cos=0.9827 nmse_h=0.0287 s=[0.0902, 0.1321]
+    recon iter 3: 29 gate changes in 4 sweeps  mse=0.02111 nmse_z=0.0342 cos=0.9827 nmse_h=0.0287 s=[0.0902, 0.1321]
+  final: mse=0.02111 nmse_z=0.0342 cos=0.9827 nmse_h=0.0287 s=[0.0902, 0.1321]
+
+[OUT] fan-in 84, 10 outputs, 1024 calibration positions, input scale a=1
+    scale iter 1: mse=0.64414 nmse_z=0.0248 cos=0.9875 s=[0.2504, 0.2504]
+    scale iter 2: mse=0.63466 nmse_z=0.0245 cos=0.9877 s=[0.2520, 0.2520]
+    scale iter 3: mse=0.63850 nmse_z=0.0246 cos=0.9876 s=[0.2530, 0.2530]
+    recon iter 1: 133 gate changes in 13 sweeps  mse=0.35762 nmse_z=0.0138 cos=0.9931 s=[0.2564, 0.2564]
+    recon iter 2: 15 gate changes in 4 sweeps  mse=0.35588 nmse_z=0.0137 cos=0.9931 s=[0.2574, 0.2574]
+    recon iter 3: 4 gate changes in 3 sweeps  mse=0.35578 nmse_z=0.0137 cos=0.9931 s=[0.2575, 0.2575]
+  final: mse=0.35578 nmse_z=0.0137 cos=0.9931 s=[0.2575, 0.2575]
+
+activation statistics of the converted network (calibration images):
+input     min=-1.000 max=+1.000 mean=-0.739 std=0.616 L0= 81.4% L16=  7.5% sat= 88.9% H=1.30b
+          hist% [81.4  1.1  0.8  0.7  0.7  0.6  0.6  0.6  0.7  0.6  0.6  0.7  0.7  0.7  0.9  1.1  7.5]
+C1_out    min=-0.999 max=+1.000 mean=+0.002 std=0.460 L0=  2.3% L16=  6.0% sat=  8.2% H=3.54b
+          hist% [ 2.3  2.5  1.9  1.7  1.7 10.9 11.9 21.7 11.9  2.2 12.7  2.1  2.3  2.7  2.4  3.1  6.0]
+C3_out    min=-0.997 max=+1.000 mean=+0.340 std=0.552 L0=  0.5% L16= 13.4% sat= 13.9% H=3.83b
+          hist% [ 0.5  1.8  2.7  3.4  3.8  4.5  5.0  4.9  4.8  5.1  5.3  6.0  6.6  8.5  9.8 14.0 13.4]
+C5_out    min=-1.000 max=+1.000 mean=+0.004 std=0.695 L0=  7.7% L16=  7.4% sat= 15.1% H=3.98b
+          hist% [ 7.7 10.8  7.3  5.6  4.8  4.2  3.8  3.6  3.5  3.7  3.9  4.3  4.9  5.9  7.5 11.1  7.4]
+F6_out    min=-1.000 max=+1.000 mean=-0.002 std=0.790 L0= 13.6% L16= 13.2% sat= 26.8% H=3.65b
+          hist% [13.6 14.9  7.0  4.2  3.1  2.4  2.0  1.9  1.8  1.9  2.1  2.6  3.2  4.4  7.0 14.8 13.2]
+
+layer_recon_n1024_db_lfsr_s0
+  fp32 99.13%  fp32_act_q 99.00%  cpc_hard_q 98.86%  exact 98.86%  deploy 98.10%
+  consistency: {'hardq_vs_exact_levels': 0, 'hardq_vs_exact_out_counts': 0, 'exact_vs_deploy_values': 0, 'values_compared': 13026000, 'hardq_vs_exact_predictions': 0}   integer eval 7s
+  gate usage: FALSE 11.4% X 11.2% ~X 11.0% NOR 7.4% TRUE 7.2% ~X&Y 6.6% X&~Y 6.3% OR 6.1% Y 5.8% AND 5.5% X|~Y 5.3% ~X|Y 5.3% NAND 4.4% ~Y 3.8% XNOR 1.5% XOR 1.3%
+  total 18s
+saved results/lenet_conversion/streams/layer_recon_n1024_db_lfsr_s0.pt/.json/.log

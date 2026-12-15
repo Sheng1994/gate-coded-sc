@@ -1,0 +1,26 @@
+images 20/20  batch cycles 33792685 (1689634 per image)  packet wait 5539525 cycles  wall 33802966 cycles
+ddr beats 13053600 (104 MB)  axi error 0
+  layer  0 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  1 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  2 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  3 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  4 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  5 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  6 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  7 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  8 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer  9 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer 10 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer 11 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer 12 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer 13 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+  layer 14 bad words per image: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+checked: layer words 229760 (0 bad)  OUT counts 200 (0 bad)  pred 0 bad
+PASS tb_vgg_top N=20
+- ../fixture_completed_cpsnn_vgg16_converted/../../sim/tb_vgg_top.v:179: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.050 2026-07-01
+- Verilator: $finish at 338ms; walltime 272.294 s; speed 1.241 ms/s
+- Verilator: cpu 270.677 s on 1 threads; allocated 31 MB
+real 272.56
+user 268.75
+sys 1.98

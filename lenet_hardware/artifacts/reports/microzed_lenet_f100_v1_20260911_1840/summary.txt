@@ -1,0 +1,13 @@
+part xc7z020clg400-1
+top cpsnn_lenet_axil_top
+freq_mhz 100
+tag v1_20260911_1840
+lut 26167
+lutram 1521
+ff 46633
+dsp 0
+bram36 24
+wns_ns 0.307828
+whs_ns 0.006555
+tns_ns 0.000000
+status write_bitstream Complete!

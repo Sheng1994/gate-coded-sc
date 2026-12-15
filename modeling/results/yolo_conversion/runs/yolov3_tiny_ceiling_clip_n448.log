@@ -1,0 +1,10 @@
+yolov3_tiny_ceiling_clip_n448: stage ceiling, 448 calibration + 64 holdout test2017 images (labels not used), 5000 val2017 images, device mps
+  17-level input + activations, zero level k = 1, range mse0.85: AP50 30.33  AP 13.09  AP75 9.56  APs/m/l 3.9/13.7/22.6  [5000 images, 293258 detections, 121s]
+  17-level input + activations, zero level k = 2, range mse0.85: AP50 28.97  AP 12.72  AP75 9.41  APs/m/l 3.8/13.2/21.8  [5000 images, 309761 detections, 160s]
+  per-channel best k by activation MSE, range mse0.85 (layer: {k: channels}): {0: {2: 5, 1: 11}, 2: {2: 27, 1: 5}, 4: {2: 39, 1: 25}, 6: {2: 102, 1: 26}, 8: {2: 232, 1: 24}, 10: {2: 496, 1: 16}, 12: {2: 914, 1: 110}, 13: {1: 93, 2: 163}, 14: {1: 325, 2: 187}, 18: {2: 23, 1: 105}, 21: {1: 189, 2: 67}}
+  17-level input + activations, best k per channel: AP50 29.53  AP 12.87  AP75 9.45  APs/m/l 4.0/13.5/21.8  [5000 images, 308932 detections, 178s]
+  17-level input + activations, zero level k = 1, range mse0.7: AP50 28.15  AP 11.77  AP75 7.95  APs/m/l 3.1/12.7/20.2  [5000 images, 259449 detections, 144s]
+  17-level input + activations, zero level k = 2, range mse0.7: AP50 25.55  AP 10.99  AP75 7.87  APs/m/l 3.3/11.4/19.1  [5000 images, 284793 detections, 160s]
+
+yolov3_tiny_ceiling_clip_n448: act_q_k1_mse0.85 AP50 30.33 / AP 13.09  act_q_k2_mse0.85 AP50 28.97 / AP 12.72  act_q_kbest AP50 29.53 / AP 12.87  act_q_k1_mse0.7 AP50 28.15 / AP 11.77  act_q_k2_mse0.7 AP50 25.55 / AP 10.99
+  total 951s

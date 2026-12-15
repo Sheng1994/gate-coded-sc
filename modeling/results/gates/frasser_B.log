@@ -1,0 +1,23 @@
+analytic acc on 2000: 0.9705
+rng=iid  L=   16  acc=0.1230  agree-with-analytic=0.1220
+rng=iid  L=   32  acc=0.1485  agree-with-analytic=0.1490
+rng=iid  L=   64  acc=0.1795  agree-with-analytic=0.1800
+rng=iid  L=  128  acc=0.2050  agree-with-analytic=0.2050
+rng=iid  L=  256  acc=0.2570  agree-with-analytic=0.2555
+rng=iid  L=  512  acc=0.3250  agree-with-analytic=0.3275
+rng=iid  L= 1024  acc=0.3950  agree-with-analytic=0.4040
+rng=lds  L=   16  acc=0.4915  agree-with-analytic=0.4990
+rng=lds  L=   32  acc=0.6375  agree-with-analytic=0.6475
+rng=lds  L=   64  acc=0.7755  agree-with-analytic=0.7870
+rng=lds  L=  128  acc=0.8665  agree-with-analytic=0.8810
+rng=lds  L=  256  acc=0.9315  agree-with-analytic=0.9480
+rng=lds  L=  512  acc=0.9595  agree-with-analytic=0.9810
+rng=lds  L= 1024  acc=0.9670  agree-with-analytic=0.9870
+rng=lfsr  L=   16  acc=0.1655  agree-with-analytic=0.1670
+rng=lfsr  L=   32  acc=0.2735  agree-with-analytic=0.2790
+rng=lfsr  L=   64  acc=0.5060  agree-with-analytic=0.5140
+rng=lfsr  L=  128  acc=0.7175  agree-with-analytic=0.7295
+rng=lfsr  L=  256  acc=0.8900  agree-with-analytic=0.9010
+rng=lfsr  L=  512  acc=0.9480  agree-with-analytic=0.9665
+rng=lfsr  L= 1024  acc=0.9630  agree-with-analytic=0.9815
+FRASSER_DONE

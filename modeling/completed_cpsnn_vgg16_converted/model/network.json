@@ -1,0 +1,528 @@
+{
+ "name": "CPSNN gate VGG16 (13 conv + fc1 + fc2 + readout), converted post-training from the FP32 CIFAR-10 VGG16-BN",
+ "stream_length_L": 16,
+ "layers": [
+  {
+   "name": "conv0",
+   "type": "conv",
+   "n_in": 27,
+   "n_out": 64,
+   "kernel": 3,
+   "in_channels": 3,
+   "padding_level0": 1,
+   "pool_after": null,
+   "neuron": "thresholds",
+   "gate_file": "conv0_gates.hex",
+   "threshold_file": "conv0_thresholds.csv",
+   "output_shape_after_pool": [
+    64,
+    32,
+    32
+   ],
+   "note": null
+  },
+  {
+   "name": "conv1",
+   "type": "conv",
+   "n_in": 576,
+   "n_out": 64,
+   "kernel": 3,
+   "in_channels": 64,
+   "padding_level0": 1,
+   "pool_after": "2x2 OR",
+   "neuron": "thresholds",
+   "gate_file": "conv1_gates.hex",
+   "threshold_file": "conv1_thresholds.csv",
+   "output_shape_after_pool": [
+    64,
+    16,
+    16
+   ],
+   "note": null
+  },
+  {
+   "name": "conv2",
+   "type": "conv",
+   "n_in": 576,
+   "n_out": 128,
+   "kernel": 3,
+   "in_channels": 64,
+   "padding_level0": 1,
+   "pool_after": null,
+   "neuron": "thresholds",
+   "gate_file": "conv2_gates.hex",
+   "threshold_file": "conv2_thresholds.csv",
+   "output_shape_after_pool": [
+    128,
+    16,
+    16
+   ],
+   "note": null
+  },
+  {
+   "name": "conv3",
+   "type": "conv",
+   "n_in": 1152,
+   "n_out": 128,
+   "kernel": 3,
+   "in_channels": 128,
+   "padding_level0": 1,
+   "pool_after": "2x2 OR",
+   "neuron": "thresholds",
+   "gate_file": "conv3_gates.hex",
+   "threshold_file": "conv3_thresholds.csv",
+   "output_shape_after_pool": [
+    128,
+    8,
+    8
+   ],
+   "note": null
+  },
+  {
+   "name": "conv4",
+   "type": "conv",
+   "n_in": 1152,
+   "n_out": 256,
+   "kernel": 3,
+   "in_channels": 128,
+   "padding_level0": 1,
+   "pool_after": null,
+   "neuron": "thresholds",
+   "gate_file": "conv4_gates.hex",
+   "threshold_file": "conv4_thresholds.csv",
+   "output_shape_after_pool": [
+    256,
+    8,
+    8
+   ],
+   "note": null
+  },
+  {
+   "name": "conv5",
+   "type": "conv",
+   "n_in": 2304,
+   "n_out": 256,
+   "kernel": 3,
+   "in_channels": 256,
+   "padding_level0": 1,
+   "pool_after": null,
+   "neuron": "thresholds",
+   "gate_file": "conv5_gates.hex",
+   "threshold_file": "conv5_thresholds.csv",
+   "output_shape_after_pool": [
+    256,
+    8,
+    8
+   ],
+   "note": null
+  },
+  {
+   "name": "conv6",
+   "type": "conv",
+   "n_in": 2304,
+   "n_out": 256,
+   "kernel": 3,
+   "in_channels": 256,
+   "padding_level0": 1,
+   "pool_after": "2x2 OR",
+   "neuron": "thresholds",
+   "gate_file": "conv6_gates.hex",
+   "threshold_file": "conv6_thresholds.csv",
+   "output_shape_after_pool": [
+    256,
+    4,
+    4
+   ],
+   "note": null
+  },
+  {
+   "name": "conv7",
+   "type": "conv",
+   "n_in": 2304,
+   "n_out": 512,
+   "kernel": 3,
+   "in_channels": 256,
+   "padding_level0": 1,
+   "pool_after": null,
+   "neuron": "thresholds",
+   "gate_file": "conv7_gates.hex",
+   "threshold_file": "conv7_thresholds.csv",
+   "output_shape_after_pool": [
+    512,
+    4,
+    4
+   ],
+   "note": null
+  },
+  {
+   "name": "conv8",
+   "type": "conv",
+   "n_in": 4608,
+   "n_out": 512,
+   "kernel": 3,
+   "in_channels": 512,
+   "padding_level0": 1,
+   "pool_after": null,
+   "neuron": "thresholds",
+   "gate_file": "conv8_gates.hex",
+   "threshold_file": "conv8_thresholds.csv",
+   "output_shape_after_pool": [
+    512,
+    4,
+    4
+   ],
+   "note": null
+  },
+  {
+   "name": "conv9",
+   "type": "conv",
+   "n_in": 4608,
+   "n_out": 512,
+   "kernel": 3,
+   "in_channels": 512,
+   "padding_level0": 1,
+   "pool_after": "2x2 OR",
+   "neuron": "thresholds",
+   "gate_file": "conv9_gates.hex",
+   "threshold_file": "conv9_thresholds.csv",
+   "output_shape_after_pool": [
+    512,
+    2,
+    2
+   ],
+   "note": null
+  },
+  {
+   "name": "conv10",
+   "type": "conv",
+   "n_in": 4608,
+   "n_out": 512,
+   "kernel": 3,
+   "in_channels": 512,
+   "padding_level0": 1,
+   "pool_after": null,
+   "neuron": "thresholds",
+   "gate_file": "conv10_gates.hex",
+   "threshold_file": "conv10_thresholds.csv",
+   "output_shape_after_pool": [
+    512,
+    2,
+    2
+   ],
+   "note": null
+  },
+  {
+   "name": "conv11",
+   "type": "conv",
+   "n_in": 4608,
+   "n_out": 512,
+   "kernel": 3,
+   "in_channels": 512,
+   "padding_level0": 1,
+   "pool_after": null,
+   "neuron": "thresholds",
+   "gate_file": "conv11_gates.hex",
+   "threshold_file": "conv11_thresholds.csv",
+   "output_shape_after_pool": [
+    512,
+    2,
+    2
+   ],
+   "note": null
+  },
+  {
+   "name": "conv12",
+   "type": "conv",
+   "n_in": 4608,
+   "n_out": 512,
+   "kernel": 3,
+   "in_channels": 512,
+   "padding_level0": 1,
+   "pool_after": "2x2 OR",
+   "neuron": "thresholds",
+   "gate_file": "conv12_gates.hex",
+   "threshold_file": "conv12_thresholds.csv",
+   "output_shape_after_pool": [
+    512,
+    1,
+    1
+   ],
+   "note": null
+  },
+  {
+   "name": "fc1",
+   "type": "conv",
+   "n_in": 4608,
+   "n_out": 512,
+   "kernel": 3,
+   "in_channels": 512,
+   "padding_level0": 1,
+   "pool_after": null,
+   "neuron": "thresholds",
+   "gate_file": "fc1_gates.hex",
+   "threshold_file": "fc1_thresholds.csv",
+   "output_shape_after_pool": [
+    512,
+    1,
+    1
+   ],
+   "note": "FC 512->512 written as 3x3 conv on the 1x1 map: centre tap = FC gate, other taps FALSE"
+  },
+  {
+   "name": "fc2",
+   "type": "conv",
+   "n_in": 4608,
+   "n_out": 512,
+   "kernel": 3,
+   "in_channels": 512,
+   "padding_level0": 1,
+   "pool_after": null,
+   "neuron": "thresholds",
+   "gate_file": "fc2_gates.hex",
+   "threshold_file": "fc2_thresholds.csv",
+   "output_shape_after_pool": [
+    512,
+    1,
+    1
+   ],
+   "note": "FC 512->512 written as 3x3 conv on the 1x1 map: centre tap = FC gate, other taps FALSE"
+  },
+  {
+   "name": "OUT",
+   "type": "fc",
+   "n_in": 512,
+   "n_out": 10,
+   "kernel": null,
+   "in_channels": 512,
+   "padding_level0": 0,
+   "pool_after": null,
+   "neuron": "readout argmax",
+   "gate_file": "OUT_gates.hex",
+   "threshold_file": null,
+   "output_shape_after_pool": null,
+   "note": null
+  }
+ ],
+ "sequence": {
+  "type": "de Bruijn: 4-bit Fibonacci LFSR with NOR zero-state insertion, period 16",
+  "n_bits": 4,
+  "taps": [
+   4,
+   1
+  ],
+  "start_state": 1,
+  "states": [
+   1,
+   3,
+   7,
+   15,
+   14,
+   13,
+   10,
+   5,
+   11,
+   6,
+   12,
+   9,
+   2,
+   4,
+   8,
+   0
+  ]
+ },
+ "source": "R(t) = [s(t) < 8]  (= NOT state[3]), shared by every synapse of the layer",
+ "input_quantizer": "per colour channel: m0 = #{k in 0..15 : 255*(2k+1) < 32*pixel}, pixel = raw uint8",
+ "neuron": "m = #{k : c >= T_k} if dir = +1, #{k : c <= T_k} if dir = -1, per output channel",
+ "pooling": "2x2 max-pool = 4-input OR of the B2S bits (exact on levels)",
+ "padding": "every conv input padded by 1 with level 0",
+ "readout": "prediction = argmax of the OUT counts, lowest index on ties",
+ "gates": {
+  "0": {
+   "name": "FALSE",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "function_of_x_with_shared_source": "-1",
+   "fraction_of_gate_configurations": 0.38718286795385615
+  },
+  "1": {
+   "name": "AND",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    0,
+    1
+   ],
+   "function_of_x_with_shared_source": "-ReLU(-x)",
+   "fraction_of_gate_configurations": 0.0200446368294699
+  },
+  "2": {
+   "name": "X&~Y",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "function_of_x_with_shared_source": "ReLU(x)-1",
+   "fraction_of_gate_configurations": 0.04791188471278638
+  },
+  "3": {
+   "name": "X",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "function_of_x_with_shared_source": "x",
+   "fraction_of_gate_configurations": 0.034660023661409675
+  },
+  "4": {
+   "name": "~X&Y",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    0,
+    0
+   ],
+   "function_of_x_with_shared_source": "ReLU(-x)-1",
+   "fraction_of_gate_configurations": 0.027214943406913675
+  },
+  "5": {
+   "name": "Y",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "function_of_x_with_shared_source": "0",
+   "fraction_of_gate_configurations": 0.0982373525895824
+  },
+  "6": {
+   "name": "XOR",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "function_of_x_with_shared_source": "|x|-1",
+   "fraction_of_gate_configurations": 0.0029379686589233317
+  },
+  "7": {
+   "name": "OR",
+   "truth_table_f00_f01_f10_f11": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "function_of_x_with_shared_source": "ReLU(x)",
+   "fraction_of_gate_configurations": 0.047143393164701196
+  },
+  "8": {
+   "name": "NOR",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "function_of_x_with_shared_source": "-ReLU(x)",
+   "fraction_of_gate_configurations": 0.06172157749317491
+  },
+  "9": {
+   "name": "XNOR",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "function_of_x_with_shared_source": "1-|x|",
+   "fraction_of_gate_configurations": 0.003025597792260397
+  },
+  "10": {
+   "name": "~Y",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    1,
+    0
+   ],
+   "function_of_x_with_shared_source": "0",
+   "fraction_of_gate_configurations": 0.0
+  },
+  "11": {
+   "name": "X|~Y",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    0,
+    1,
+    1
+   ],
+   "function_of_x_with_shared_source": "1-ReLU(-x)",
+   "fraction_of_gate_configurations": 0.0207804025238837
+  },
+  "12": {
+   "name": "~X",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "function_of_x_with_shared_source": "-x",
+   "fraction_of_gate_configurations": 0.040115567544515396
+  },
+  "13": {
+   "name": "~X|Y",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    0,
+    1
+   ],
+   "function_of_x_with_shared_source": "1-ReLU(x)",
+   "fraction_of_gate_configurations": 0.06283893899077583
+  },
+  "14": {
+   "name": "NAND",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "function_of_x_with_shared_source": "ReLU(-x)",
+   "fraction_of_gate_configurations": 0.02632059110713004
+  },
+  "15": {
+   "name": "TRUE",
+   "truth_table_f00_f01_f10_f11": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "function_of_x_with_shared_source": "+1",
+   "fraction_of_gate_configurations": 0.11986425357061704
+  }
+ },
+ "gate_configurations": 19434176,
+ "accuracy_on_10000_test_images": {
+  "exact_integer": 0.9135000109672546
+ },
+ "converted_from": {
+  "checkpoint": "results/vgg_conversion/runs/E_layer_recon.pt",
+  "teacher": "~/.cache/torch/hub/checkpoints/cifar10_vgg16_bn-6ee7ea24.pt",
+  "conversion": "E_layer_recon",
+  "calibration_images": 4096,
+  "labels_used": false
+ }
+}

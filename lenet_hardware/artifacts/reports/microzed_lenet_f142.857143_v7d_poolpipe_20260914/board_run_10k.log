@@ -1,0 +1,41 @@
+=== reboot
+reboot; rc=$?; echo __SCNN_UART_DONE__:$rc
+Password: timeout waiting for __SCNN_UART_DONE__
+=== login
+['root@zynq:~# ', 'root@zynq:~#']
+=== program PL
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported soft debug core(s) in it.
+INFO: [Labtools 27-1434] Device xc7z020 (JTAG device index = 1) is programmed with a design that has no supported soft debug core(s) in it.
+DONE_STATUS 1
+programmed /home/sheng/Work/cpsnn_lenet/artifacts/reports/microzed_lenet_f142.857143_v7d_poolpipe_20260914/cpsnn_lenet.bit
+=== bundle
+upload driver and model
+sh /run/lst.sh; rc=$?; echo __SCNN_UART_DONE__:$rc
+drwxr-xr-x    2 root     root          4096 Jan  1  1980 .
+drwxr-xr-x   10 root     root          4096 Jan  1 00:00 ..
+-rwxr-xr-x    1 root     root        494068 Jan  1 00:16 cpsnn_run_arm
+-rwxr-xr-x    1 root     root        261040 Jan  1 00:16 cpsnn_run_arm.gz
+-rwxr-xr-x    1 root     root        220000 Jan  1  1980 golden.bin
+-rwxr-xr-x    1 root     root        154947 Jan  1  1980 golden.bin.gz
+-rwxr-xr-x    1 root     root       7840000 Jan  1  1980 images.bin
+-rwxr-xr-x    1 root     root       1602041 Jan  1  1980 images.bin.gz
+-rwxr-xr-x    1 root     root         10000 Jan  1  1980 labels.bin
+-rwxr-xr-x    1 root     root          4506 Jan  1  1980 labels.bin.gz
+-rwxr-xr-x    1 root     root         73264 Jan  1 00:16 model.bin
+-rwxr-xr-x    1 root     root         39137 Jan  1 00:16 model.bin.gz
+1819b37e89723ca1def2f6951c690c133a513ff735662176e9fc24660c53c3ec  golden.bin
+6d87418db22cc8025d05968bec9bd5c3932904b23485740db143a061a2c9d161  images.bin
+ddeff807876a9661a1110d45c266c86239a3a1b7d37da0c3716a7a683c852ff5  labels.bin
+65e24ed38a4f8b86af5ac2ba81ea850d5d6a2c527536c69335e4b9e7a393cde3  model.bin
+0953da714900d4f3212b0900673022d12f98f42e009dad92bb825e4125729e4a  cpsnn_run_arm
+__SCNN_UART_DONE__:0
+=== run
+sh /run/run_lenet.sh; rc=$?; echo __SCNN_UART_DONE__:$rc
+FCLK0_CTRL 0x00100700
+capability 0x4c4e3504 (LN5 v4, batch DMA, LUTRAM gates, FC 24)
+model: 18304 words in 2.9 ms
+images: 10000 x 896 B into DDR at 0x30000000 in 167.6 ms
+10000 images (batch DMA): 46.0 ms wall (217375 img/s end to end); DMA status 0x0 (rd err 0, wr err 0)
+accelerator: 6571412 batch cycles = 4.60 us/img at 142.857 MHz (217392 img/s); 0 result records malformed
+accuracy 9896/10000 = 98.96%   predictions differing from golden: 0   count vectors differing: 0
+__SCNN_UART_DONE__:0

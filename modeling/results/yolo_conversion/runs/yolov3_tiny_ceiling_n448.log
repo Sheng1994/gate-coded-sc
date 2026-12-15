@@ -1,0 +1,13 @@
+yolov3_tiny_ceiling_n448: stage ceiling, 448 calibration + 64 holdout test2017 images (labels not used), 5000 val2017 images, device mps
+  FP32 teacher: AP50 37.09  AP 17.05  AP75 13.72  APs/m/l 5.3/18.5/28.5  [5000 images, 317543 detections, 107s]
+  17-level input: AP50 35.88  AP 16.45  AP75 13.06  APs/m/l 4.9/17.6/27.9  [5000 images, 312674 detections, 90s]
+  17-level input + activations, zero level k = 0: AP50 1.14  AP 0.41  AP75 0.17  APs/m/l 0.1/0.8/0.4  [5000 images, 2336 detections, 100s]
+  17-level input + activations, zero level k = 1: AP50 30.31  AP 13.27  AP75 9.67  APs/m/l 3.9/14.0/22.7  [5000 images, 285101 detections, 112s]
+  17-level input + activations, zero level k = 2: AP50 29.93  AP 13.31  AP75 10.18  APs/m/l 3.9/13.9/22.5  [5000 images, 292111 detections, 163s]
+  17-level input + activations, zero level k = 3: AP50 27.77  AP 12.24  AP75 9.18  APs/m/l 3.8/12.5/21.2  [5000 images, 266045 detections, 202s]
+  17-level input + activations, zero level k = 4: AP50 26.92  AP 11.66  AP75 8.61  APs/m/l 3.6/12.1/20.2  [5000 images, 238044 detections, 308s]
+  per-channel best k by activation MSE (layer: {k: channels}): {0: {3: 1, 4: 2, 1: 9, 0: 3, 2: 1}, 2: {2: 4, 3: 8, 4: 13, 1: 5, 0: 2}, 4: {2: 26, 3: 7, 0: 3, 1: 21, 4: 7}, 6: {3: 35, 4: 5, 2: 64, 1: 23, 0: 1}, 8: {2: 185, 1: 24, 3: 46, 4: 1}, 10: {2: 159, 3: 247, 4: 88, 1: 18}, 12: {2: 641, 3: 261, 4: 28, 1: 94}, 13: {2: 140, 1: 85, 3: 26, 4: 1, 0: 4}, 14: {1: 373, 2: 133, 3: 4, 0: 1, 4: 1}, 18: {1: 109, 2: 11, 0: 8}, 21: {1: 197, 2: 46, 0: 13}}
+  17-level input + activations, best k per channel: AP50 30.19  AP 13.35  AP75 10.14  APs/m/l 4.2/13.8/22.6  [5000 images, 282451 detections, 225s]
+
+yolov3_tiny_ceiling_n448: fp32 AP50 37.09 / AP 17.05  input_q AP50 35.88 / AP 16.45  act_q_k0 AP50 1.14 / AP 0.41  act_q_k1 AP50 30.31 / AP 13.27  act_q_k2 AP50 29.93 / AP 13.31  act_q_k3 AP50 27.77 / AP 12.24  act_q_k4 AP50 26.92 / AP 11.66  act_q_kbest AP50 30.19 / AP 13.35
+  total 1402s

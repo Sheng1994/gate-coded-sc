@@ -1,0 +1,63 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sun Sep 13 20:15:30 2026
+| Host         : sheng-MS-7E06 running 64-bit Ubuntu 26.04 LTS
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file artifacts/reports/eval_lg_top_ram32m2_20260913_201408/utilization_hier.rpt
+| Design       : lg_top_ram32m2
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++---------------------------+-------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|          Instance         |       Module      | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++---------------------------+-------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| lg_top_ram32m2            |             (top) |       7015 |       4263 |    2752 |    0 | 10448 |      0 |      0 |          0 |
+|   u                       |          lg_array |       7015 |       4263 |    2752 |    0 | 10448 |      0 |      0 |          0 |
+|     (u)                   |          lg_array |         23 |         23 |       0 |    0 |  3264 |      0 |      0 |          0 |
+|     pr.pair[0].u_pair     |    lg_ram32m_pair |        877 |        533 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       (pr.pair[0].u_pair) |    lg_ram32m_pair |        344 |          0 |     344 |    0 |   512 |      0 |      0 |          0 |
+|       u_pc0               | cpsnn_popcount_20 |        265 |        265 |       0 |    0 |   193 |      0 |      0 |          0 |
+|       u_pc1               | cpsnn_popcount_21 |        268 |        268 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     pr.pair[1].u_pair     |  lg_ram32m_pair_0 |        877 |        533 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       (pr.pair[1].u_pair) |  lg_ram32m_pair_0 |        345 |          1 |     344 |    0 |   512 |      0 |      0 |          0 |
+|       u_pc0               | cpsnn_popcount_18 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|       u_pc1               | cpsnn_popcount_19 |        268 |        268 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     pr.pair[2].u_pair     |  lg_ram32m_pair_1 |        872 |        528 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       (pr.pair[2].u_pair) |  lg_ram32m_pair_1 |        344 |          0 |     344 |    0 |   512 |      0 |      0 |          0 |
+|       u_pc0               | cpsnn_popcount_16 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|       u_pc1               | cpsnn_popcount_17 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     pr.pair[3].u_pair     |  lg_ram32m_pair_2 |        873 |        529 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       (pr.pair[3].u_pair) |  lg_ram32m_pair_2 |        345 |          1 |     344 |    0 |   512 |      0 |      0 |          0 |
+|       u_pc0               | cpsnn_popcount_14 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|       u_pc1               | cpsnn_popcount_15 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     pr.pair[4].u_pair     |  lg_ram32m_pair_3 |        874 |        530 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       (pr.pair[4].u_pair) |  lg_ram32m_pair_3 |        344 |          0 |     344 |    0 |   512 |      0 |      0 |          0 |
+|       u_pc0               | cpsnn_popcount_12 |        266 |        266 |       0 |    0 |   193 |      0 |      0 |          0 |
+|       u_pc1               | cpsnn_popcount_13 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     pr.pair[5].u_pair     |  lg_ram32m_pair_4 |        874 |        530 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       (pr.pair[5].u_pair) |  lg_ram32m_pair_4 |        345 |          1 |     344 |    0 |   512 |      0 |      0 |          0 |
+|       u_pc0               | cpsnn_popcount_10 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|       u_pc1               | cpsnn_popcount_11 |        265 |        265 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     pr.pair[6].u_pair     |  lg_ram32m_pair_5 |        875 |        531 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       (pr.pair[6].u_pair) |  lg_ram32m_pair_5 |        345 |          1 |     344 |    0 |   512 |      0 |      0 |          0 |
+|       u_pc0               |  cpsnn_popcount_8 |        264 |        264 |       0 |    0 |   193 |      0 |      0 |          0 |
+|       u_pc1               |  cpsnn_popcount_9 |        266 |        266 |       0 |    0 |   193 |      0 |      0 |          0 |
+|     pr.pair[7].u_pair     |  lg_ram32m_pair_6 |        875 |        531 |     344 |    0 |   898 |      0 |      0 |          0 |
+|       (pr.pair[7].u_pair) |  lg_ram32m_pair_6 |        345 |          1 |     344 |    0 |   512 |      0 |      0 |          0 |
+|       u_pc0               |    cpsnn_popcount |        265 |        265 |       0 |    0 |   193 |      0 |      0 |          0 |
+|       u_pc1               |  cpsnn_popcount_7 |        265 |        265 |       0 |    0 |   193 |      0 |      0 |          0 |
++---------------------------+-------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

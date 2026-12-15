@@ -1,0 +1,17 @@
+synced -> sheng@build-host:/home/sheng/Work/cpsnn_vgg
+fetched -> /Users/sheng/Downloads/vgg/cpsnn/vgg_hardware/artifacts
+== P=32
+SANITY engine_array_ffs 288
+SUMMARY part xc7z020clg400-1
+SUMMARY top cpsnn_vgg_axil_top
+SUMMARY period_ns 7.0
+SUMMARY generic P=32,ENGINE=1
+SUMMARY stage route
+SUMMARY lut ?
+SUMMARY lutram 517
+SUMMARY ff 17947
+SUMMARY dsp 0
+SUMMARY bram36 124
+SUMMARY wns_ns 0.122
+SUMMARY fmax_mhz 145.391
+finished

@@ -1,0 +1,33 @@
+stage 1: 3125 length choices, FP teacher with every boundary on its levels, 10k validation images (16s)
+  FP32 100.00%   16 everywhere 100.00%   clocks 3792
+  one boundary changed, the others 16 (ceiling %):
+    boundary  L=2      L=4      L=8      L=16     L=32     
+    in C1     99.90    99.99    100.00   100.00   100.00   
+    in C3     90.73    99.24    99.85    100.00   100.00   
+    in C5     98.44    99.81    99.99    100.00   100.00   
+    in F6     99.95    99.97    99.98    100.00   99.99    
+    in OUT    99.98    99.99    99.99    100.00   100.00   
+  271 length choices cheaper than 16 everywhere within 0.15 pt of its ceiling; Pareto front:
+    2-16-8-32-8      clocks  2252 ( 59.4%)  ceiling 99.85%
+    4-16-8-2-4       clocks  2264 ( 59.7%)  ceiling 99.89%
+    4-16-8-4-2       clocks  2274 ( 60.0%)  ceiling 99.94%
+    4-16-8-8-4       clocks  2300 ( 60.7%)  ceiling 99.95%
+    4-16-8-8-16      clocks  2312 ( 61.0%)  ceiling 99.96%
+    4-16-8-8-32      clocks  2328 ( 61.4%)  ceiling 99.97%
+    4-16-16-4-8      clocks  2536 ( 66.9%)  ceiling 99.98%
+    4-16-16-16-8     clocks  2608 ( 68.8%)  ceiling 100.00%
+
+stage 2: layer_recon conversions, integer closed form on the validation images; all-16 99.58% (ceiling 100.00%), pass >= 99.53%
+  2-16-8-32-8      clocks  2252  ceiling 99.85%  converted 99.34%  fail  (28s)
+  4-16-8-2-4       clocks  2264  ceiling 99.89%  converted 99.26%  fail  (42s)
+  4-16-8-4-2       clocks  2274  ceiling 99.94%  converted 99.33%  fail  (55s)
+  4-16-8-8-4       clocks  2300  ceiling 99.95%  converted 99.45%  fail  (69s)
+  4-16-8-8-16      clocks  2312  ceiling 99.96%  converted 99.43%  fail  (83s)
+  4-16-8-8-32      clocks  2328  ceiling 99.97%  converted 99.45%  fail  (96s)
+  4-16-16-4-8      clocks  2536  ceiling 99.98%  converted 99.54%  PASS  (111s)
+
+stage 3: MNIST test set, clock-by-clock check of every image
+  16-16-16-16-16   clocks  3792 (RTL threshold bound 3792)  FP32 99.13%  ceiling 99.00%  exact 98.70%  deploy 98.70%  mismatches 0 of 130260000
+  4-16-16-4-8      clocks  2536 (RTL threshold bound 3736)  FP32 99.13%  ceiling 98.85%  exact 98.73%  deploy 98.73%  mismatches 0 of 130260000
+
+total 261s

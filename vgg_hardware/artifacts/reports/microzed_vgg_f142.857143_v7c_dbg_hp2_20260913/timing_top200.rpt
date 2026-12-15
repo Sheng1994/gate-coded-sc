@@ -1,0 +1,619 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Sun Sep 13 22:15:20 2026
+| Host         : sheng-MS-7E06 running 64-bit Ubuntu 26.04 LTS
+| Command      : report_timing -max_paths 200 -nworst 1 -unique_pins -path_type summary -file /home/sheng/Work/cpsnn_vgg/artifacts/reports/microzed_vgg_f142.857143_v7c_dbg_hp2_20260913/timing_top200.rpt
+| Design       : system_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Startpoint                     Endpoint                       Slack(ns)     
+----------------------------------------------------------------------------
+system_i/accel/inst/u_core/u_eng/a_x_reg[1]/C
+                               system_i/accel/inst/u_core/u_act/bank[2].ra_reg[12]/D
+                                                              -0.005        
+system_i/gp_ic/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/SI_REG/ar.ar_pipe/m_payload_i_reg[9]/C
+                               system_i/accel/inst/s_axi_rdata_reg[16]/D
+                                                              0.040         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/prim[79].u_ram/RAMA/WE
+                                                              0.054         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/prim[79].u_ram/RAMA_D1/WE
+                                                              0.054         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/prim[79].u_ram/RAMB/WE
+                                                              0.054         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/prim[79].u_ram/RAMB_D1/WE
+                                                              0.054         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/prim[79].u_ram/RAMC/WE
+                                                              0.054         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/prim[79].u_ram/RAMC_D1/WE
+                                                              0.054         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/prim[79].u_ram/RAMD/WE
+                                                              0.054         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/prim[79].u_ram/RAMD_D1/WE
+                                                              0.054         
+system_i/accel/inst/u_core/u_eng/a_x_reg[1]/C
+                               system_i/accel/inst/u_core/u_act/raddr_reg[10]/D
+                                                              0.057         
+system_i/accel/inst/u_core/u_eng/pair[11].u_pair/u_pc1/s2_reg[3][3]/C
+                               system_i/accel/inst/u_core/u_eng/pair[11].u_pair/u_pc1/count_reg[8]/D
+                                                              0.064         
+system_i/accel/inst/u_core/u_eng/pair[14].u_pair/u_pc1/s2_reg[3][3]/C
+                               system_i/accel/inst/u_core/u_eng/pair[14].u_pair/u_pc1/count_reg[8]/D
+                                                              0.077         
+system_i/accel/inst/u_core/u_eng/a_x_reg[1]/C
+                               system_i/accel/inst/u_core/u_act/bank[2].ra_reg[11]/D
+                                                              0.086         
+system_i/accel/inst/u_core/u_eng/a_x_reg[1]/C
+                               system_i/accel/inst/u_core/u_act/bank[1].ra_reg[12]/D
+                                                              0.088         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[75].u_ram/RAMA/WE
+                                                              0.102         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[75].u_ram/RAMA_D1/WE
+                                                              0.102         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[75].u_ram/RAMB/WE
+                                                              0.102         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[75].u_ram/RAMB_D1/WE
+                                                              0.102         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[75].u_ram/RAMC/WE
+                                                              0.102         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[75].u_ram/RAMC_D1/WE
+                                                              0.102         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[75].u_ram/RAMD/WE
+                                                              0.102         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[75].u_ram/RAMD_D1/WE
+                                                              0.102         
+system_i/accel/inst/u_core/u_eng/pair[3].u_pair/u_pc1/s2_reg[7][2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/u_pc1/count_reg[8]/D
+                                                              0.103         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[65].u_ram/RAMA/WE
+                                                              0.110         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[65].u_ram/RAMA_D1/WE
+                                                              0.110         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[65].u_ram/RAMB/WE
+                                                              0.110         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[65].u_ram/RAMB_D1/WE
+                                                              0.110         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[65].u_ram/RAMC/WE
+                                                              0.110         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[65].u_ram/RAMC_D1/WE
+                                                              0.110         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[65].u_ram/RAMD/WE
+                                                              0.110         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[65].u_ram/RAMD_D1/WE
+                                                              0.110         
+system_i/accel/inst/u_core/u_eng/rslot_reg_replica_3/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/z_reg[1][176]/D
+                                                              0.122         
+system_i/gp_ic/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/SI_REG/ar.ar_pipe/m_payload_i_reg[3]/C
+                               system_i/accel/inst/s_axi_rdata_reg[10]/D
+                                                              0.126         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/z_reg[1][135]/D
+                                                              0.127         
+system_i/accel/inst/u_core/u_eng/a_x_reg[1]/C
+                               system_i/accel/inst/u_core/u_act/raddr_reg[12]/D
+                                                              0.131         
+system_i/accel/inst/u_core/u_eng/rslot_reg_replica_3/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/z_reg[0][176]/D
+                                                              0.132         
+system_i/accel/inst/u_core/u_eng/a_x_reg[1]/C
+                               system_i/accel/inst/u_core/u_act/raddr_reg[8]/D
+                                                              0.132         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[5].u_ram/RAMA/WE
+                                                              0.133         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[5].u_ram/RAMA_D1/WE
+                                                              0.133         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[5].u_ram/RAMB/WE
+                                                              0.133         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[5].u_ram/RAMB_D1/WE
+                                                              0.133         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[5].u_ram/RAMC/WE
+                                                              0.133         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[5].u_ram/RAMC_D1/WE
+                                                              0.133         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[5].u_ram/RAMD/WE
+                                                              0.133         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[5].u_ram/RAMD_D1/WE
+                                                              0.133         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/z_reg[1][136]/D
+                                                              0.133         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/z_reg[1][147]/D
+                                                              0.144         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/z_reg[0][135]/D
+                                                              0.144         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/z_reg[0][136]/D
+                                                              0.144         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/z_reg[1][147]/D
+                                                              0.146         
+system_i/accel/inst/u_core/u_eng/pair[1].u_pair/u_pc0/s2_reg[5][4]/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/u_pc0/count_reg[8]/D
+                                                              0.147         
+system_i/accel/inst/u_core/u_eng/a_x_reg[1]/C
+                               system_i/accel/inst/u_core/u_act/bank[2].ra_reg[9]/D
+                                                              0.149         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/z_reg[1][148]/D
+                                                              0.150         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/z_reg[1][148]/D
+                                                              0.152         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[1][156]/D
+                                                              0.155         
+system_i/gp_ic/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/SI_REG/ar.ar_pipe/m_payload_i_reg[9]/C
+                               system_i/accel/inst/s_axi_rdata_reg[3]/D
+                                                              0.157         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[70].u_ram/RAMA/WE
+                                                              0.158         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[70].u_ram/RAMA_D1/WE
+                                                              0.158         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[70].u_ram/RAMB/WE
+                                                              0.158         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[70].u_ram/RAMB_D1/WE
+                                                              0.158         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[70].u_ram/RAMC/WE
+                                                              0.158         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[70].u_ram/RAMC_D1/WE
+                                                              0.158         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[70].u_ram/RAMD/WE
+                                                              0.158         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[3].u_pair/prim[70].u_ram/RAMD_D1/WE
+                                                              0.158         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[13].u_pair/z_reg[1][165]/D
+                                                              0.159         
+system_i/gp_ic/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/SI_REG/ar.ar_pipe/m_payload_i_reg[9]/C
+                               system_i/accel/inst/s_axi_rdata_reg[11]/D
+                                                              0.159         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[5].u_pair/z_reg[1][165]/D
+                                                              0.160         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[13].u_pair/z_reg[1][162]/D
+                                                              0.161         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/z_reg[0][147]/D
+                                                              0.161         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/z_reg[0][148]/D
+                                                              0.161         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[1][157]/D
+                                                              0.161         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[1][150]/D
+                                                              0.161         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/z_reg[0][148]/D
+                                                              0.163         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/z_reg[0][147]/D
+                                                              0.163         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[6].u_ram/RAMA/WE
+                                                              0.163         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[6].u_ram/RAMA_D1/WE
+                                                              0.163         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[6].u_ram/RAMB/WE
+                                                              0.163         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[6].u_ram/RAMB_D1/WE
+                                                              0.163         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[6].u_ram/RAMC/WE
+                                                              0.163         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[6].u_ram/RAMC_D1/WE
+                                                              0.163         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[6].u_ram/RAMD/WE
+                                                              0.163         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[6].u_ram/RAMD_D1/WE
+                                                              0.163         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/z_reg[1][156]/D
+                                                              0.164         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[13].u_pair/z_reg[1][166]/D
+                                                              0.165         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[2].u_pair/prim[64].u_ram/RAMA/WE
+                                                              0.165         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[2].u_pair/prim[64].u_ram/RAMA_D1/WE
+                                                              0.165         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[2].u_pair/prim[64].u_ram/RAMB/WE
+                                                              0.165         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[2].u_pair/prim[64].u_ram/RAMB_D1/WE
+                                                              0.165         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[2].u_pair/prim[64].u_ram/RAMC/WE
+                                                              0.165         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[2].u_pair/prim[64].u_ram/RAMC_D1/WE
+                                                              0.165         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[2].u_pair/prim[64].u_ram/RAMD/WE
+                                                              0.165         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[2].u_pair/prim[64].u_ram/RAMD_D1/WE
+                                                              0.165         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[5].u_pair/z_reg[1][166]/D
+                                                              0.166         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[13].u_pair/z_reg[1][163]/D
+                                                              0.167         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[1][151]/D
+                                                              0.167         
+system_i/accel/inst/u_core/u_eng/pair[13].u_pair/u_pc1/s2_reg[8][3]/C
+                               system_i/accel/inst/u_core/u_eng/pair[13].u_pair/u_pc1/count_reg[8]/D
+                                                              0.167         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[1][159]/D
+                                                              0.168         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/z_reg[1][157]/D
+                                                              0.170         
+system_i/accel/inst/u_core/u_eng/a_x_reg[1]/C
+                               system_i/accel/inst/u_core/u_act/raddr_reg[9]/D
+                                                              0.172         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[78].u_ram/RAMA/WE
+                                                              0.172         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[78].u_ram/RAMA_D1/WE
+                                                              0.172         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[78].u_ram/RAMB/WE
+                                                              0.172         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[78].u_ram/RAMB_D1/WE
+                                                              0.172         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[78].u_ram/RAMC/WE
+                                                              0.172         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[78].u_ram/RAMC_D1/WE
+                                                              0.172         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[78].u_ram/RAMD/WE
+                                                              0.172         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[8].u_pair/prim[78].u_ram/RAMD_D1/WE
+                                                              0.172         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[0][156]/D
+                                                              0.172         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[0][157]/D
+                                                              0.172         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[1][160]/D
+                                                              0.174         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[13].u_pair/z_reg[0][165]/D
+                                                              0.176         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[13].u_pair/z_reg[0][166]/D
+                                                              0.176         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/z_reg[1][144]/D
+                                                              0.177         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[5].u_pair/z_reg[0][166]/D
+                                                              0.177         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[5].u_pair/z_reg[0][165]/D
+                                                              0.177         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[13].u_pair/z_reg[0][162]/D
+                                                              0.178         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[13].u_pair/z_reg[0][163]/D
+                                                              0.178         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[0][150]/D
+                                                              0.178         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[0][151]/D
+                                                              0.178         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[5].u_pair/z_reg[1][167]/D
+                                                              0.179         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/z_reg[1][144]/D
+                                                              0.180         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/z_reg[1][161]/D
+                                                              0.181         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/z_reg[0][156]/D
+                                                              0.181         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/z_reg[0][157]/D
+                                                              0.181         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[1][153]/D
+                                                              0.181         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/z_reg[1][145]/D
+                                                              0.183         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[78].u_ram/RAMA/WE
+                                                              0.183         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[78].u_ram/RAMA_D1/WE
+                                                              0.183         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[78].u_ram/RAMB/WE
+                                                              0.183         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[78].u_ram/RAMB_D1/WE
+                                                              0.183         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[78].u_ram/RAMC/WE
+                                                              0.183         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[78].u_ram/RAMC_D1/WE
+                                                              0.183         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[78].u_ram/RAMD/WE
+                                                              0.183         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[78].u_ram/RAMD_D1/WE
+                                                              0.183         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/z_reg[1][146]/D
+                                                              0.183         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[69].u_ram/RAMA/WE
+                                                              0.184         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[69].u_ram/RAMA_D1/WE
+                                                              0.184         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[69].u_ram/RAMB/WE
+                                                              0.184         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[69].u_ram/RAMB_D1/WE
+                                                              0.184         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[69].u_ram/RAMC/WE
+                                                              0.184         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[69].u_ram/RAMC_D1/WE
+                                                              0.184         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[69].u_ram/RAMD/WE
+                                                              0.184         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[1]/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/prim[69].u_ram/RAMD_D1/WE
+                                                              0.184         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[0][159]/D
+                                                              0.185         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[0][160]/D
+                                                              0.185         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/z_reg[1][145]/D
+                                                              0.186         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[1][154]/D
+                                                              0.187         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[5].u_pair/z_reg[0][167]/D
+                                                              0.189         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/z_reg[0][161]/D
+                                                              0.191         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/z_reg[1][161]/D
+                                                              0.191         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[70].u_ram/RAMA/WE
+                                                              0.192         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[70].u_ram/RAMA_D1/WE
+                                                              0.192         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[70].u_ram/RAMB/WE
+                                                              0.192         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[70].u_ram/RAMB_D1/WE
+                                                              0.192         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[70].u_ram/RAMC/WE
+                                                              0.192         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[70].u_ram/RAMC_D1/WE
+                                                              0.192         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[70].u_ram/RAMD/WE
+                                                              0.192         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[0]/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/prim[70].u_ram/RAMD_D1/WE
+                                                              0.192         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/z_reg[0][146]/D
+                                                              0.193         
+system_i/gp_ic/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/SI_REG/ar.ar_pipe/m_payload_i_reg[9]/C
+                               system_i/accel/inst/s_axi_rdata_reg[0]/D
+                                                              0.193         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/z_reg[0][144]/D
+                                                              0.194         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/z_reg[0][145]/D
+                                                              0.194         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[1][158]/D
+                                                              0.194         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[3]/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/prim[77].u_ram/RAMA/WE
+                                                              0.196         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[3]/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/prim[77].u_ram/RAMA_D1/WE
+                                                              0.196         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[3]/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/prim[77].u_ram/RAMB/WE
+                                                              0.196         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[3]/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/prim[77].u_ram/RAMB_D1/WE
+                                                              0.196         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[3]/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/prim[77].u_ram/RAMC/WE
+                                                              0.196         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[3]/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/prim[77].u_ram/RAMC_D1/WE
+                                                              0.196         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[3]/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/prim[77].u_ram/RAMD/WE
+                                                              0.196         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[3]/C
+                               system_i/accel/inst/u_core/u_eng/pair[12].u_pair/prim[77].u_ram/RAMD_D1/WE
+                                                              0.196         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[1][69]/D
+                                                              0.196         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[9].u_pair/z_reg[1][155]/D
+                                                              0.196         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/z_reg[0][145]/D
+                                                              0.197         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[0].u_pair/z_reg[0][144]/D
+                                                              0.197         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[9].u_pair/z_reg[1][185]/D
+                                                              0.198         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[0][153]/D
+                                                              0.198         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[0][154]/D
+                                                              0.198         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[1][147]/D
+                                                              0.199         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/z_reg[0][161]/D
+                                                              0.201         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[1][70]/D
+                                                              0.202         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[1][141]/D
+                                                              0.204         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[0][158]/D
+                                                              0.204         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[11].u_pair/prim[56].u_ram/RAMA/WE
+                                                              0.205         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[11].u_pair/prim[56].u_ram/RAMA_D1/WE
+                                                              0.205         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[11].u_pair/prim[56].u_ram/RAMB/WE
+                                                              0.205         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[11].u_pair/prim[56].u_ram/RAMB_D1/WE
+                                                              0.205         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[11].u_pair/prim[56].u_ram/RAMC/WE
+                                                              0.205         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[11].u_pair/prim[56].u_ram/RAMC_D1/WE
+                                                              0.205         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[11].u_pair/prim[56].u_ram/RAMD/WE
+                                                              0.205         
+system_i/accel/inst/u_core/u_eng/gw_grp_reg[2]/C
+                               system_i/accel/inst/u_core/u_eng/pair[11].u_pair/prim[56].u_ram/RAMD_D1/WE
+                                                              0.205         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[1][148]/D
+                                                              0.205         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[9].u_pair/z_reg[0][155]/D
+                                                              0.206         
+system_i/accel/inst/u_core/u_eng/rslot_reg_replica_15/C
+                               system_i/accel/inst/u_core/u_eng/pair[4].u_pair/z_reg[1][107]/D
+                                                              0.207         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[9].u_pair/z_reg[0][185]/D
+                                                              0.208         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[1][142]/D
+                                                              0.210         
+system_i/gp_ic/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.ar_channel_0/cmd_translator_0/incr_cmd_0/sel_first_reg/C
+                               system_i/accel/inst/s_axi_rdata_reg[12]/D
+                                                              0.212         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[9].u_pair/z_reg[1][165]/D
+                                                              0.212         
+system_i/accel/inst/u_core/u_eng/rslot_reg/C
+                               system_i/accel/inst/u_core/u_eng/pair[1].u_pair/z_reg[0][69]/D
+                                                              0.213         
+
+
+

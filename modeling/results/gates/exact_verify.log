@@ -1,0 +1,13 @@
+checkpoint results/gates/mnist_Gshr_h256_s0_hft3_is0.3_lr0.02.pt
+float analytic (hard gates) accuracy on 10000: 0.9740
+
+L=   16  acc full-period=0.9747  acc LFSR=0.9518  agree-with-analytic=0.9977  mismatches={'mism_pred_lds': 0, 'mism_count_fact_counter': 0, 'mism_count_fact_lfsr': 0, 'mism_count_bit_counter': 0, 'mism_count_bit_perm': 0, 'mism_count_bit_debruijn': 0, 'mism_count_bit_lfsr': 0}  [1.9s]
+L=   32  acc full-period=0.9746  acc LFSR=0.9725  agree-with-analytic=0.9988  mismatches={'mism_pred_lds': 0, 'mism_count_fact_counter': 0, 'mism_count_fact_lfsr': 0}  [1.0s]
+L=   64  acc full-period=0.9748  acc LFSR=0.9748  agree-with-analytic=0.9983  mismatches={'mism_pred_lds': 0, 'mism_count_fact_counter': 0, 'mism_count_fact_lfsr': 0, 'mism_count_bit_counter': 0, 'mism_count_bit_perm': 0, 'mism_count_bit_debruijn': 0, 'mism_count_bit_lfsr': 0}  [5.1s]
+L=  128  acc full-period=0.9741  acc LFSR=0.9746  agree-with-analytic=0.9988  mismatches={'mism_pred_lds': 0, 'mism_count_fact_counter': 0, 'mism_count_fact_lfsr': 0}  [1.6s]
+L=  256  acc full-period=0.9740  acc LFSR=0.9744  agree-with-analytic=1.0000  mismatches={'mism_pred_lds': 0, 'mism_count_fact_counter': 0, 'mism_count_fact_lfsr': 0, 'mism_count_bit_counter': 0, 'mism_count_bit_perm': 0, 'mism_count_bit_debruijn': 0, 'mism_count_bit_lfsr': 0}  [19.0s]
+L=  512  acc full-period=0.9740  acc LFSR=0.9742  agree-with-analytic=1.0000  mismatches={'mism_pred_lds': 0, 'mism_count_fact_counter': 0, 'mism_count_fact_lfsr': 0}  [4.2s]
+L= 1024  acc full-period=0.9740  acc LFSR=0.9740  agree-with-analytic=1.0000  mismatches={'mism_pred_lds': 0, 'mism_count_fact_counter': 0, 'mism_count_fact_lfsr': 0}  [7.6s]
+
+TOTAL MISMATCHES ACROSS ALL CHECKS: 0
+VERIFY_DONE

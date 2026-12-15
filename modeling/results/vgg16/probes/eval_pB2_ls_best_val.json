@@ -1,0 +1,11 @@
+{
+ "ckpt": "results/vgg16/probes/pB2_ls_best.pt",
+ "split": "val",
+ "images": 5000,
+ "hard": 0.4694,
+ "hard_bn": 0.4694,
+ "hard_bn_q": 0.4586,
+ "deploy": 0.4586,
+ "hard_bnq_q": 0.4616,
+ "deploy_bnq": 0.4616
+}

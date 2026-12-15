@@ -1,0 +1,67 @@
+{
+ "args": {
+  "grids": "int4,int3",
+  "methods": "rtn+affine,gptq+affine",
+  "calib_samples": 4096,
+  "calib_seed": 0,
+  "max_positions": 262144,
+  "damp": 0.01,
+  "data": "../../python_scnn/data",
+  "device": null,
+  "out": "results/rebuttal_L/ptq/U32",
+  "stream_lengths": "32,32,32,32,32,32,32,32,32,32,32,32,32,32,32,32"
+ },
+ "stream_lengths": [
+  32,
+  32,
+  32,
+  32,
+  32,
+  32,
+  32,
+  32,
+  32,
+  32,
+  32,
+  32,
+  32,
+  32,
+  32,
+  32
+ ],
+ "fp32_act_q": 93.47000122070312,
+ "rows": [
+  {
+   "grid": "int4",
+   "method": "rtn+affine",
+   "test": 93.09999942779541,
+   "test_a": 92.6800012588501,
+   "test_b": 93.51999759674072,
+   "seconds": 16.3
+  },
+  {
+   "grid": "int4",
+   "method": "gptq+affine",
+   "test": 93.48000288009644,
+   "test_a": 93.18000078201294,
+   "test_b": 93.77999901771545,
+   "seconds": 28.5
+  },
+  {
+   "grid": "int3",
+   "method": "rtn+affine",
+   "test": 92.12999939918518,
+   "test_a": 91.97999835014343,
+   "test_b": 92.28000044822693,
+   "seconds": 16.3
+  },
+  {
+   "grid": "int3",
+   "method": "gptq+affine",
+   "test": 93.2099997997284,
+   "test_a": 92.77999997138977,
+   "test_b": 93.63999962806702,
+   "seconds": 28.3
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+part xc7z020clg400-1
+top lg_top_ram32m2
+period_ns 7.0
+lut 7015
+lut_logic 4263
+lutram 2752
+ff 10448
+f7mux 0
+bram36 0
+slices 2347
+dmem_cells RAM32M 688 RAMD32 4128 RAMS32 1376
+wns_ns 0.274
+fmax_mhz 148.7
