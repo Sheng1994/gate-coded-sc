@@ -130,7 +130,3 @@ Not provided: golden vectors (`*.npz`) and the other model checkpoints, which th
 ## License
 
 MIT (see `LICENSE`).
-
-## Contact
-
-Sheng Lu (sxl2408@mavs.uta.edu), Chenyun Pan (chenyun.pan@uta.edu), The University of Texas at Arlington.
